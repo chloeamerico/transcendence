@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+
+body {
+  min-height: 100vh;
+  /* font-family: Arial, sans-serif; */
+  /* background: #fafafe; */
+  background: linear-gradient(
+    135deg,
+    #fafafe,
+    #ededf7
+  );
+  color: #111;
+  /* margin-bottom: 80px; */
+}
+
+#root {
+  min-height: 100vh;
+}
+

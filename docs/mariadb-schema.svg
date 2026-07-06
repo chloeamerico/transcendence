@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" role="img" aria-labelledby="title desc">
+  <title id="title">AI Match MariaDB schema</title>
+  <desc id="desc">Database schema showing User, Api, UserApiTool, GdprRequest, Llm_chats, Message and Data tables with their relations.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; }
+      .head { fill: #3157f6; }
+      .head-alt { fill: #475569; }
+      .title { fill: #ffffff; font: 700 21px Arial, sans-serif; }
+      .field { fill: #111827; font: 16px Arial, sans-serif; }
+      .muted { fill: #64748b; font: 15px Arial, sans-serif; }
+      .label { fill: #334155; font: 700 16px Arial, sans-serif; }
+      .line { stroke: #3157f6; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .note { fill: #334155; font: 16px Arial, sans-serif; }
+    </style>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M2,2 L12,7 L2,12 Z" fill="#3157f6"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="920" rx="20"/>
+  <text x="56" y="62" class="label" style="font-size: 32px;">MariaDB / Prisma Schema</text>
+  <text x="56" y="94" class="muted">Main persistent data model used by AI Match.</text>
+
+  <g transform="translate(520 130)">
+    <rect class="card" width="360" height="385" rx="14"/>
+    <rect class="head" width="360" height="54" rx="14"/>
+    <path d="M0 40 H360 V54 H0 Z" class="head"/>
+    <text x="22" y="35" class="title">User</text>
+    <text x="22" y="88" class="field">id Int PK</text>
+    <text x="22" y="120" class="field">email String UNIQUE</text>
+    <text x="22" y="152" class="field">password String?</text>
+    <text x="22" y="184" class="field">first_name String?</text>
+    <text x="22" y="216" class="field">last_name String?</text>
+    <text x="22" y="248" class="field">type String?</text>
+    <text x="22" y="280" class="field">sub String?</text>
+    <text x="22" y="312" class="field">sessionId String?</text>
+    <text x="22" y="344" class="field">gamesXP / langId / cursusId</text>
+    <text x="22" y="376" class="field">createdAt DateTime</text>
+  </g>
+
+  <g transform="translate(85 150)">
+    <rect class="card" width="300" height="170" rx="14"/>
+    <rect class="head-alt" width="300" height="52" rx="14"/>
+    <path d="M0 38 H300 V52 H0 Z" class="head-alt"/>
+    <text x="20" y="34" class="title">Api</text>
+    <text x="20" y="86" class="field">id Int PK</text>
+    <text x="20" y="118" class="field">apikey String UNIQUE</text>
+    <text x="20" y="150" class="field">userId Int FK</text>
+  </g>
+
+  <g transform="translate(85 405)">
+    <rect class="card" width="300" height="190" rx="14"/>
+    <rect class="head-alt" width="300" height="52" rx="14"/>
+    <path d="M0 38 H300 V52 H0 Z" class="head-alt"/>
+    <text x="20" y="34" class="title">UserApiTool</text>
+    <text x="20" y="86" class="field">id Int PK</text>
+    <text x="20" y="118" class="field">userId Int FK</text>
+    <text x="20" y="150" class="field">slug String</text>
+    <text x="20" y="182" class="field">metadata Json / deleted Bool</text>
+  </g>
+
+  <g transform="translate(85 680)">
+    <rect class="card" width="300" height="155" rx="14"/>
+    <rect class="head-alt" width="300" height="52" rx="14"/>
+    <path d="M0 38 H300 V52 H0 Z" class="head-alt"/>
+    <text x="20" y="34" class="title">Data</text>
+    <text x="20" y="86" class="field">id Int PK</text>
+    <text x="20" y="118" class="field">type String? UNIQUE</text>
+    <text x="20" y="150" class="field">metadata Json</text>
+  </g>
+
+  <g transform="translate(1015 150)">
+    <rect class="card" width="300" height="190" rx="14"/>
+    <rect class="head-alt" width="300" height="52" rx="14"/>
+    <path d="M0 38 H300 V52 H0 Z" class="head-alt"/>
+    <text x="20" y="34" class="title">GdprRequest</text>
+    <text x="20" y="86" class="field">id Int PK</text>
+    <text x="20" y="118" class="field">token String UNIQUE</text>
+    <text x="20" y="150" class="field">type String / userId FK</text>
+    <text x="20" y="182" class="field">expiresAt / createdAt</text>
+  </g>
+
+  <g transform="translate(1015 430)">
+    <rect class="card" width="300" height="190" rx="14"/>
+    <rect class="head-alt" width="300" height="52" rx="14"/>
+    <path d="M0 38 H300 V52 H0 Z" class="head-alt"/>
+    <text x="20" y="34" class="title">Llm_chats</text>
+    <text x="20" y="86" class="field">id Int PK</text>
+    <text x="20" y="118" class="field">title String</text>
+    <text x="20" y="150" class="field">userId Int? FK</text>
+    <text x="20" y="182" class="field">type_id / createdAt</text>
+  </g>
+
+  <g transform="translate(1015 700)">
+    <rect class="card" width="300" height="155" rx="14"/>
+    <rect class="head-alt" width="300" height="52" rx="14"/>
+    <path d="M0 38 H300 V52 H0 Z" class="head-alt"/>
+    <text x="20" y="34" class="title">Message</text>
+    <text x="20" y="86" class="field">id Int PK</text>
+    <text x="20" y="118" class="field">message LongText / role</text>
+    <text x="20" y="150" class="field">chatId Int FK</text>
+  </g>
+
+  <path class="line" d="M520 235 C465 235 445 235 385 235"/>
+  <path class="line" d="M520 420 C455 420 445 500 385 500"/>
+  <path class="line" d="M880 245 C930 245 950 245 1015 245"/>
+  <path class="line" d="M880 450 C930 450 950 525 1015 525"/>
+  <path class="line" d="M1165 620 L1165 700"/>
+
+  <g transform="translate(468 585)">
+    <rect x="0" y="0" width="464" height="150" rx="14" fill="#eef3ff" stroke="#c7d2fe" stroke-width="2"/>
+    <text x="22" y="38" class="label">Relations</text>
+    <text x="22" y="72" class="note">User -> Api, UserApiTool, GdprRequest, Llm_chats</text>
+    <text x="22" y="104" class="note">Llm_chats -> Message</text>
+    <text x="22" y="136" class="note">Data stores shared JSON datasets independently.</text>
+  </g>
+
+  <text x="470" y="812" class="note">Passwords and API keys are stored as hashes, not as raw secrets.</text>
+</svg>

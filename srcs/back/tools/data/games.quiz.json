@@ -1,0 +1,16 @@
+[
+  {
+    "id": "q1",
+    "question": "What is a good AI prompt?",
+    "options": ["Very vague", "Clear and specific", "Only one word", "No context"],
+    "correctAnswer": "Clear and specific",
+    "explanation": "A good prompt gives context, objective, format and constraints."
+  },
+  {
+    "id": "q2",
+    "question": "What does AI stand for?",
+    "options": ["Artificial Intelligence", "Automatic Internet", "Advanced Interface", "Active Input"],
+    "correctAnswer": "Artificial Intelligence",
+    "explanation": "AI means Artificial Intelligence."
+  }
+]

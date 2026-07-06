@@ -1,0 +1,625 @@
+[
+  {
+    "id": "chapitre-1",
+    "title": "Comprendre l'IA : ce qu'elle peut et ne peut pas faire",
+    "level": "débutant",
+    "estimatedMinutes": 90,
+    "objectives": [
+      "Comprendre le fonctionnement des systèmes d'IA modernes",
+      "Identifier les principales catégories d'outils IA",
+      "Reconnaître les forces et les faiblesses de l'IA",
+      "Comprendre les hallucinations et la fausse confiance",
+      "Apprendre une utilisation responsable et professionnelle de l'IA"
+    ],
+    "intro": "L'intelligence artificielle est l'une des technologies les plus transformatrices de l'histoire moderne. Les outils IA peuvent générer du texte, créer des visuels, écrire du code, résumer des informations, automatiser des tâches répétitives et accélérer la créativité. Cependant, l'IA n'est pas de la magie et ne remplace pas le jugement humain. Comprendre à la fois les capacités et les limites de l'IA est essentiel pour l'utiliser efficacement. L'objectif de ce chapitre est de construire une compréhension réaliste de ce que l'IA fait réellement, de son fonctionnement en pratique et des domaines où la supervision humaine reste indispensable.",
+    "sections": [
+      {
+        "title": "1. Ce qu'est réellement l'IA",
+        "content": "Les systèmes d'IA modernes sont des moteurs de prédiction entraînés sur des quantités massives de données. Ils analysent des schémas issus de livres, de sites web, de dépôts de code, de conversations, d'images et d'autres sources pour générer des sorties probables en réponse à des requêtes. L'IA ne pense pas, ne ressent pas et ne comprend pas la réalité comme les humains. Elle prédit plutôt quelle séquence de mots, de pixels ou d'actions est statistiquement la plus probable en fonction du contexte. Cette distinction est extrêmement importante car de nombreux débutants croient à tort que l'IA possède un raisonnement ou une conscience humaine. En réalité, les systèmes d'IA simulent l'intelligence par la reconnaissance de schémas et le calcul de probabilités."
+      },
+      {
+        "title": "2. L'évolution des outils IA",
+        "content": "L'IA a évolué de simples systèmes d'automatisation vers des systèmes génératifs avancés capables de créer du contenu. Les anciens systèmes d'IA se concentraient sur des tâches étroites comme les algorithmes de recommandation ou les filtres antispam. Les modèles d'IA générative modernes peuvent produire des essais, des plans d'affaires, du code logiciel, des campagnes marketing, des vidéos et des illustrations. Cette évolution a transformé l'IA d'une technologie de fond en un outil de productivité direct accessible à tous."
+      },
+      {
+        "title": "3. Les principales catégories d'IA",
+        "content": "Il existe plusieurs catégories d'outils IA. L'IA de génération de texte aide à la rédaction, à la synthèse, au brainstorming et à la communication. L'IA de codage accélère le développement logiciel et le débogage. L'IA visuelle génère des images, des éléments de marque et des designs. L'IA audio peut générer des voix, de la musique et des podcasts. L'IA vidéo peut automatiser le montage et la création de contenu. L'IA d'automatisation connecte les systèmes et exécute des workflows répétitifs. Chaque catégorie se spécialise dans différents types de tâches, et comprendre ces catégories aide les utilisateurs à choisir le bon outil pour le bon problème."
+      },
+      {
+        "title": "4. Ce que l'IA fait extrêmement bien",
+        "content": "L'IA performe extrêmement bien lorsque la tâche implique de la structure, des schémas ou de la répétition. Elle peut résumer de longs textes en quelques secondes, générer des premières ébauches, organiser des informations, créer des modèles, classer des idées et expliquer des concepts rapidement. L'IA est également très efficace pour accélérer les workflows car elle réduit le temps nécessaire aux tâches cognitives répétitives. De nombreux professionnels utilisent l'IA pour gagner des heures chaque semaine sur la rédaction, l'analyse, le codage et la documentation."
+      },
+      {
+        "title": "5. Ce avec quoi l'IA a du mal",
+        "content": "L'IA peine avec la compréhension profonde, le raisonnement complexe et la conscience du monde réel. Elle peut mal interpréter des instructions ambiguës, inventer des faits ou générer des sorties qui semblent convaincantes mais sont inexactes. L'IA manque souvent de contexte sur les événements récents, les nuances émotionnelles et les contraintes pratiques des affaires. Elle peut aussi échouer silencieusement en produisant des réponses incorrectes avec une grande confiance. Les utilisateurs doivent comprendre qu'une langue fluide ne garantit pas l'exactitude."
+      },
+      {
+        "title": "6. Hallucinations et désinformation",
+        "content": "L'une des limitations les plus importantes de l'IA est l'hallucination. Une hallucination se produit lorsqu'une IA génère des informations fausses ou fabriquées présentées comme vraies. Cela peut inclure de fausses statistiques, des études inventées, des lois inexistantes, du code incorrect ou des références imaginaires. Les hallucinations se produisent parce que l'IA prédit des sorties probables plutôt que de vérifier la vérité. Les débutants font souvent confiance aux réponses confiantes automatiquement, ce qui peut mener à des erreurs dangereuses en affaires, en éducation, en droit, en finance ou en médecine."
+      },
+      {
+        "title": "7. Jugement humain et vérification",
+        "content": "L'utilisation professionnelle de l'IA inclut toujours une vérification humaine. L'IA doit être perçue comme un collaborateur ou un assistant, pas comme une autorité incontestable. Les utilisateurs doivent vérifier les faits, les statistiques, les sorties de code, les informations financières et les affirmations juridiques avant d'agir dessus. Les utilisateurs avancés de l'IA développent des habitudes de pensée critique et remettent activement en question les réponses générées par l'IA plutôt que de les accepter aveuglément."
+      },
+      {
+        "title": "8. L'avenir du travail assisté par l'IA",
+        "content": "L'avenir du travail impliquera probablement une collaboration entre humains et IA. L'IA automatisera les tâches répétitives et accélérera le travail intellectuel, tandis que les humains se concentreront sur la stratégie, la créativité, la prise de décision et l'éthique. Les professionnels qui apprennent à travailler efficacement avec l'IA obtiendront des avantages de productivité majeurs dans tous les secteurs."
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Le cadre de vérification IA",
+        "steps": [
+          "Vérifier les affirmations factuelles",
+          "Vérifier les sources et les références",
+          "Vérifier les informations numériques",
+          "Tester le code généré",
+          "Relire les sorties de manière critique avant de les publier"
+        ]
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Prompt d'explication de l'IA",
+        "template": "Explique comment fonctionne l'IA à un débutant. Inclus des exemples pratiques, des forces, des faiblesses, les risques d'hallucination et des cas d'usage professionnels."
+      },
+      {
+        "name": "Prompt de pensée critique",
+        "template": "Relis ta réponse et identifie quelles affirmations pourraient être incertaines, obsolètes ou nécessiter une vérification externe."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Parle-moi de l'IA.",
+        "good": "Explique comment fonctionnent les systèmes d'IA modernes pour un débutant. Inclus les catégories d'outils IA, les cas d'usage pratiques, les limitations et 5 risques majeurs.",
+        "why": "Le prompt amélioré définit le public, la structure et la profondeur."
+      }
+    ],
+    "commonMistakes": [
+      "Faire confiance à l'IA aveuglément",
+      "Supposer que l'IA comprend la réalité",
+      "Utiliser les sorties IA sans vérification",
+      "Confondre confiance et exactitude",
+      "Ignorer les risques d'hallucination"
+    ],
+    "exercises": [
+      "Lister 10 tâches répétitives que l'IA pourrait automatiser.",
+      "Identifier 5 exemples de risques d'hallucination.",
+      "Comparer les forces humaines versus les forces de l'IA.",
+      "Écrire un prompt demandant à l'IA d'expliquer simplement un concept difficile."
+    ],
+    "keyTakeaways": [
+      "L'IA est un système de prédiction, pas une intelligence humaine.",
+      "L'IA accélère la productivité mais nécessite une supervision.",
+      "Les hallucinations sont une limitation critique.",
+      "La vérification et la pensée critique restent essentielles."
+    ]
+  },
+  {
+    "id": "chapitre-2",
+    "title": "Ingénierie des prompts : maîtriser la communication avec l'IA",
+    "level": "débutant",
+    "estimatedMinutes": 100,
+    "objectives": [
+      "Comprendre pourquoi les prompts sont importants",
+      "Apprendre des frameworks de prompts avancés",
+      "Améliorer la qualité des sorties IA",
+      "Maîtriser le prompting itératif",
+      "Construire des systèmes de prompting réutilisables"
+    ],
+    "intro": "L'ingénierie des prompts est l'art de communiquer efficacement avec les systèmes d'IA. Le même modèle IA peut produire des sorties faibles ou exceptionnelles selon la clarté et la structure du prompt. Apprendre à guider correctement l'IA est l'une des compétences les plus rentables de l'ère IA car elle améliore directement la productivité, la qualité et la cohérence.",
+    "sections": [
+      {
+        "title": "1. Pourquoi le prompting change tout",
+        "content": "Les systèmes d'IA dépendent entièrement des instructions et du contexte. Une demande vague produit généralement des résultats vagues, tandis qu'une demande structurée génère des résultats ciblés et utiles. L'ingénierie des prompts n'est pas une question d'astuces. Il s'agit de réduire l'ambiguïté et de guider clairement l'IA vers le résultat souhaité."
+      },
+      {
+        "title": "2. La psychologie du prompting IA",
+        "content": "L'IA répond au contexte et aux schémas. Lorsque les prompts définissent clairement les rôles, les objectifs, les publics et les formats, l'IA peut inférer les attentes plus précisément. Le prompting fonctionne mieux lorsque les utilisateurs pensent comme des communicateurs plutôt que de simplement taper des questions aléatoires."
+      },
+      {
+        "title": "3. Le cadre RTFCC",
+        "content": "L'une des structures de prompt les plus puissantes est RÔLE + TÂCHE + FORMAT + CONTEXTE + CONTRAINTES. Le rôle définit l'expertise, la tâche définit l'objectif, le format définit la structure, le contexte améliore la pertinence et les contraintes définissent les limites."
+      },
+      {
+        "title": "4. Définir des rôles forts",
+        "content": "Les rôles façonnent la perspective de la réponse. Par exemple, demander à l'IA de se comporter comme un architecte logiciel senior produit des résultats très différents de lui demander de se comporter comme un enseignant débutant. Les rôles aident à aligner le style, le vocabulaire et la profondeur du raisonnement."
+      },
+      {
+        "title": "5. Créer des tâches précises",
+        "content": "Les prompts forts définissent un objectif clair à la fois. Les bonnes tâches incluent : résumer, comparer, expliquer, générer, optimiser, réécrire ou analyser. Plus la tâche est précise, meilleure est la qualité de la sortie."
+      },
+      {
+        "title": "6. Contrôler les formats de sortie",
+        "content": "Spécifier les formats rend les sorties IA plus faciles à utiliser directement. Les formats professionnels incluent des tableaux, des points, des structures JSON, des rapports, des modèles d'e-mail, des scripts, des plans de diapositives et des listes de contrôle."
+      },
+      {
+        "title": "7. Ajouter du contexte métier",
+        "content": "Le contexte améliore considérablement la pertinence. Le contexte important peut inclure le public, le secteur, le niveau d'expérience, les objectifs du projet, les contraintes commerciales, la pile technologique ou le ton de communication."
+      },
+      {
+        "title": "8. Utiliser les contraintes efficacement",
+        "content": "Les contraintes réduisent les sorties non souhaitées et améliorent la concentration. Des exemples incluent le nombre maximal de mots, les exigences de ton, les limitations techniques, les restrictions de public ou les directives de style."
+      },
+      {
+        "title": "9. Le prompting itératif",
+        "content": "La première réponse de l'IA est rarement parfaite. Les professionnels améliorent les sorties par un raffinement itératif en demandant des exemples, une simplification, une analyse plus profonde, une structure plus solide ou des approches alternatives."
+      },
+      {
+        "title": "10. Techniques de prompting avancées",
+        "content": "Les méthodes avancées incluent le chaînage de prompts, le prompting few-shot, le prompting d'autocritique, l'empilement de rôles et le méta-prompting. Ces techniques augmentent la cohérence et la profondeur dans les workflows complexes."
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Cadre de prompt RTFCC",
+        "steps": [
+          "Rôle",
+          "Tâche",
+          "Format",
+          "Contexte",
+          "Contraintes"
+        ]
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Prompt professionnel universel",
+        "template": "Tu es [rôle]. Ta tâche est de [tâche]. Contexte : [contexte]. Format : [format]. Contraintes : [contraintes]."
+      },
+      {
+        "name": "Prompt d'amélioration de prompt",
+        "template": "Améliore ce prompt en le rendant plus spécifique, structuré et professionnel."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Écris un e-mail.",
+        "good": "Écris un e-mail professionnel concis à un recruteur pour demander des détails sur un entretien. Maximum 120 mots. Ton : confiant et poli.",
+        "why": "Le prompt amélioré définit le public, l'objectif, la longueur et le ton."
+      }
+    ],
+    "commonMistakes": [
+      "Donner des instructions vagues",
+      "Pas de format de sortie",
+      "Pas de contexte",
+      "Combiner trop de tâches",
+      "Ignorer les contraintes"
+    ],
+    "exercises": [
+      "Réécrire des prompts faibles avec le cadre RTFCC.",
+      "Construire une chaîne de prompts pour créer un article de blog.",
+      "Demander à l'IA de critiquer et d'améliorer l'un de vos prompts."
+    ],
+    "keyTakeaways": [
+      "La qualité du prompt détermine la qualité de la sortie.",
+      "Les prompts structurés améliorent considérablement la fiabilité.",
+      "Le prompting professionnel est itératif.",
+      "Le contexte et les contraintes sont importants."
+    ]
+  },
+  {
+    "id": "chapitre-3",
+    "title": "Utiliser l'IA pour la rédaction, les e-mails et les résumés",
+    "level": "débutant",
+    "estimatedMinutes": 25,
+    "objectives": [
+      "Utiliser l'IA pour mieux écrire",
+      "Contrôler le ton et le public",
+      "Résumer des documents efficacement",
+      "Éviter l'écriture IA générique"
+    ],
+    "intro": "L'IA est excellente pour rédiger des premières ébauches, améliorer la clarté, changer le ton et résumer du contenu. Mais l'utilisateur doit la guider précisément.",
+    "sections": [
+      {
+        "title": "1. Écrire avec l'IA",
+        "content": "L'IA peut générer des e-mails, des résumés, des rapports, des articles, des messages, des publications sur les réseaux sociaux et des explications. La meilleure utilisation n'est pas de copier aveuglément, mais d'utiliser l'IA comme partenaire de rédaction."
+      },
+      {
+        "title": "2. Contrôle du ton",
+        "content": "Le ton change tout. Vous pouvez demander un ton formel, amical, concis, persuasif, neutre, chaleureux ou direct."
+      },
+      {
+        "title": "3. Public",
+        "content": "Une réponse pour un débutant n'est pas la même que pour un expert. Précisez toujours qui lira le texte."
+      },
+      {
+        "title": "4. Résumés",
+        "content": "Pour les résumés, précisez la longueur et le format : 5 points clés, résumé exécutif, actions à prendre, risques principaux ou tableau."
+      },
+      {
+        "title": "5. Réécriture",
+        "content": "Pour améliorer un texte existant, demandez à l'IA de préserver votre sens tout en changeant la clarté, le ton, la structure ou la longueur."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "E-mail professionnel",
+        "template": "Écris un e-mail [ton] à [destinataire] à propos de [sujet]. Contexte : [contexte]. Maximum [nombre] mots."
+      },
+      {
+        "name": "Résumé",
+        "template": "Résume ce texte en [nombre] points clés. Ajoute 3 points à retenir et 3 actions à prendre."
+      },
+      {
+        "name": "Réécriture",
+        "template": "Réécris ce texte pour le rendre plus clair et professionnel. Préserve le sens. Maximum [nombre] mots."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Améliore ça.",
+        "good": "Réécris ce message pour le rendre plus poli et professionnel, tout en le gardant court et amical.",
+        "why": "Le bon prompt explique ce que 'améliorer' signifie."
+      }
+    ],
+    "commonMistakes": [
+      "Ne pas préciser le ton",
+      "Ne pas préciser le public",
+      "Demander un résumé sans longueur",
+      "Utiliser du texte IA générique sans personnalisation"
+    ],
+    "exercises": [
+      "Écrire un prompt pour transformer un message WhatsApp brut en e-mail professionnel.",
+      "Écrire un prompt pour résumer un article pour un manager occupé.",
+      "Écrire un prompt pour raccourcir un texte sans en perdre le sens."
+    ],
+    "keyTakeaways": [
+      "Le ton, le public et le format sont essentiels.",
+      "L'IA est excellente pour les ébauches et les réécritures.",
+      "Toujours relire avant d'envoyer."
+    ]
+  },
+  {
+    "id": "chapitre-4",
+    "title": "Utiliser l'IA pour le codage, le débogage et les scripts",
+    "level": "intermédiaire",
+    "estimatedMinutes": 35,
+    "objectives": [
+      "Utiliser l'IA pour générer des scripts",
+      "Déboguer plus efficacement",
+      "Demander des tests et des cas limites",
+      "Éviter de copier du code généré aveuglément"
+    ],
+    "intro": "L'IA peut accélérer le codage, mais le code doit être compris et testé. Les bons prompts de codage nécessitent des entrées, des sorties et des contraintes.",
+    "sections": [
+      {
+        "title": "1. Ce que l'IA peut faire pour le code",
+        "content": "L'IA peut écrire des fonctions, expliquer du code, déboguer des erreurs, générer des tests, refactoriser, traduire la logique entre langages et créer des scripts."
+      },
+      {
+        "title": "2. Structure d'un bon prompt de codage",
+        "content": "Incluez le langage, l'objectif, l'entrée, la sortie, les contraintes, les dépendances, les cas limites et le comportement attendu."
+      },
+      {
+        "title": "3. Débogage",
+        "content": "Un bon prompt de débogage inclut le message d'erreur, le code, ce que vous attendiez et ce qui s'est réellement passé."
+      },
+      {
+        "title": "4. Tests",
+        "content": "Le code généré doit être testé avec des cas normaux, des cas limites et des entrées invalides."
+      },
+      {
+        "title": "5. Sécurité",
+        "content": "L'IA peut générer du code non sécurisé. Vérifiez l'authentification, la validation des entrées, les secrets, les clés API et l'accès aux fichiers."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Générer un script",
+        "template": "Écris un script [langage] qui [objectif]. Entrée : [entrée]. Sortie : [sortie]. Contraintes : [contraintes]. Ajoute des commentaires et explique comment l'exécuter."
+      },
+      {
+        "name": "Déboguer du code",
+        "template": "Voici mon erreur : [erreur]. Voici mon code : [code]. Comportement attendu : [attendu]. Comportement réel : [réel]. Explique le bug et corrige-le."
+      },
+      {
+        "name": "Génération de tests",
+        "template": "Génère des cas de test pour cette fonction, incluant des cas normaux, des cas limites et des entrées invalides."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Corrige mon code.",
+        "good": "J'obtiens cette erreur en Node.js : [erreur]. Voici la fonction : [code]. Sortie attendue : [sortie]. Explique la cause et donne une version corrigée.",
+        "why": "Le bon prompt donne à l'IA suffisamment de contexte pour raisonner."
+      }
+    ],
+    "commonMistakes": [
+      "Copier du code sans le comprendre",
+      "Ne pas tester les cas limites",
+      "Ne pas fournir le message d'erreur",
+      "Ignorer les contraintes du projet"
+    ],
+    "exercises": [
+      "Écrire un prompt pour générer un validateur JSON.",
+      "Écrire un prompt pour déboguer une erreur d'import Node.js.",
+      "Demander à l'IA d'expliquer une fonction ligne par ligne."
+    ],
+    "keyTakeaways": [
+      "Les prompts de codage nécessitent des entrées et des sorties précises.",
+      "Toujours tester le code généré.",
+      "L'IA est un assistant de codage, pas un substitut à la compréhension."
+    ]
+  },
+  {
+    "id": "chapitre-5",
+    "title": "Utiliser l'IA pour la recherche et la vérification des faits",
+    "level": "intermédiaire",
+    "estimatedMinutes": 30,
+    "objectives": [
+      "Utiliser l'IA pour l'exploration de sujets",
+      "Détecter les hallucinations",
+      "Demander une vérification",
+      "Séparer les faits des opinions"
+    ],
+    "intro": "L'IA est utile pour explorer rapidement un sujet, mais la recherche nécessite une vérification. C'est particulièrement vrai pour les informations récentes ou à enjeux élevés.",
+    "sections": [
+      {
+        "title": "1. Exploration de la recherche",
+        "content": "L'IA peut expliquer un sujet, identifier les concepts clés, comparer des points de vue et résumer des documents."
+      },
+      {
+        "title": "2. Hallucinations",
+        "content": "Une hallucination est une fausse réponse présentée avec confiance. L'IA peut inventer des sources, des statistiques, des noms, des dates ou des lois."
+      },
+      {
+        "title": "3. Conscience des sources",
+        "content": "Demandez à l'IA de mentionner ce qui devrait être vérifié et quel type de source est approprié : documentation officielle, article académique, source juridique, site d'entreprise ou actualité fiable."
+      },
+      {
+        "title": "4. Fait vs opinion",
+        "content": "Demandez à l'IA de séparer les faits confirmés, les hypothèses, les opinions et les recommandations."
+      },
+      {
+        "title": "5. Workflow de vérification",
+        "content": "Utilisez l'IA pour une vue d'ensemble, extrayez les affirmations, vérifiez les affirmations clés, puis demandez à l'IA de mettre à jour la réponse."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Vue d'ensemble de la recherche",
+        "template": "Donne-moi une vue d'ensemble de [sujet]. Sépare les faits, les hypothèses et les opinions. Liste les affirmations à vérifier."
+      },
+      {
+        "name": "Vérification des faits",
+        "template": "Pour chaque affirmation ci-dessous, indique-moi si elle est factuelle, incertaine, basée sur une opinion ou nécessite une vérification."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Quel est le meilleur outil IA ?",
+        "good": "Compare 5 outils IA pour la recherche. Inclus les forces, les faiblesses, la fiabilité des sources et le profil d'utilisateur idéal.",
+        "why": "Le bon prompt définit les critères de comparaison."
+      }
+    ],
+    "commonMistakes": [
+      "Faire confiance à des sources inventées",
+      "Ne pas vérifier les dates",
+      "Mélanger faits et opinions",
+      "Utiliser l'IA seule pour des décisions à enjeux élevés"
+    ],
+    "exercises": [
+      "Écrire un prompt pour vérifier des statistiques.",
+      "Demander à l'IA de séparer faits et hypothèses dans un paragraphe.",
+      "Créer un workflow de recherche pour une présentation."
+    ],
+    "keyTakeaways": [
+      "L'IA est excellente pour l'exploration, pas pour la vérité finale.",
+      "Les affirmations récentes ou à enjeux élevés doivent être vérifiées.",
+      "Séparer les faits des opinions."
+    ]
+  },
+  {
+    "id": "chapitre-6",
+    "title": "Générer des visuels, des graphiques et des présentations avec l'IA",
+    "level": "intermédiaire",
+    "estimatedMinutes": 35,
+    "objectives": [
+      "Écrire de bons prompts d'image",
+      "Utiliser l'IA pour les graphiques et la visualisation de données",
+      "Créer de meilleures présentations",
+      "Évaluer les sorties visuelles de manière critique"
+    ],
+    "intro": "L'IA peut aider à générer des images, des diapositives, des graphiques et des concepts visuels. De bonnes sorties visuelles nécessitent des instructions précises.",
+    "sections": [
+      {
+        "title": "1. Structure d'un prompt d'image",
+        "content": "Un prompt d'image fort inclut le sujet, le style, la composition, les couleurs, l'éclairage, l'angle de caméra et les contraintes."
+      },
+      {
+        "title": "2. Style visuel",
+        "content": "Exemples de styles visuels : design plat moderne, SaaS premium, photoréaliste, cinématographique, minimaliste, rendu 3D, illustration éditoriale."
+      },
+      {
+        "title": "3. Graphiques et diagrammes",
+        "content": "Utilisez des graphiques à barres pour la comparaison, des graphiques en ligne pour les tendances, des nuages de points pour les relations et des tableaux pour les valeurs précises."
+      },
+      {
+        "title": "4. Présentations",
+        "content": "Un prompt de présentation doit inclure le public, l'objectif, le nombre de diapositives, le ton, les messages clés et le style visuel."
+      },
+      {
+        "title": "5. Vérifier la sortie visuelle",
+        "content": "Vérifiez le texte dans les images, l'exactitude des données, la cohérence de la marque, la lisibilité des graphiques et si le visuel soutient le message."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Génération d'image",
+        "template": "Crée une image de [sujet]. Style : [style]. Composition : [composition]. Couleurs : [couleurs]. Ambiance : [ambiance]. Éviter : [contraintes]."
+      },
+      {
+        "name": "Recommandation de graphique",
+        "template": "Avec ces données, recommande le meilleur type de graphique. Explique pourquoi et avertis des visualisations potentiellement trompeuses."
+      },
+      {
+        "name": "Plan de présentation",
+        "template": "Crée une présentation de [nombre] diapositives pour [public] sur [sujet]. Pour chaque diapositive, donne le titre, le message clé, 3 points et une idée visuelle."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Fais une image IA.",
+        "good": "Crée une illustration plate moderne d'un étudiant utilisant des outils IA sur un ordinateur portable, palette bleu et blanc, style SaaS propre, image hero pour plateforme éducative.",
+        "why": "Le bon prompt définit le sujet, le style, les couleurs et l'objectif."
+      }
+    ],
+    "commonMistakes": [
+      "Ne pas préciser le style",
+      "Utiliser le mauvais type de graphique",
+      "Faire confiance à la sortie du graphique sans vérifier les données",
+      "Rendre les diapositives trop chargées en texte"
+    ],
+    "exercises": [
+      "Écrire un prompt pour un visuel de page d'accueil d'éducation IA.",
+      "Demander à l'IA de choisir le meilleur graphique pour comparer 5 outils.",
+      "Créer un plan de 7 diapositives pour un cours sur l'ingénierie des prompts."
+    ],
+    "keyTakeaways": [
+      "Les prompts visuels nécessitent des directives détaillées.",
+      "Les graphiques doivent correspondre à l'histoire des données.",
+      "Les diapositives nécessitent un public, un message et une structure."
+    ]
+  },
+  {
+    "id": "chapitre-7",
+    "title": "Évaluer les réponses de l'IA comme un professionnel",
+    "level": "intermédiaire",
+    "estimatedMinutes": 30,
+    "objectives": [
+      "Évaluer la qualité des réponses IA",
+      "Détecter les réponses faibles",
+      "Utiliser des prompts de suivi",
+      "Développer une habitude de vérification"
+    ],
+    "intro": "Un utilisateur professionnel de l'IA ne se contente pas de poser des questions. Il évalue, remet en question et améliore la réponse.",
+    "sections": [
+      {
+        "title": "1. Critères de qualité",
+        "content": "Une bonne réponse est pertinente, précise, spécifique, structurée, adaptée au public et honnête sur les incertitudes."
+      },
+      {
+        "title": "2. Signaux d'alarme",
+        "content": "Les signaux d'alarme incluent des affirmations vagues, l'absence d'exemples, une fausse confiance, des contraintes manquantes, une logique floue et des faits non étayés."
+      },
+      {
+        "title": "3. Prompts de suivi",
+        "content": "Utilisez des suivis comme : ajouter des exemples, simplifier, expliquer étape par étape, comparer des alternatives, identifier les risques, ajouter des limitations."
+      },
+      {
+        "title": "4. Liste de contrôle d'évaluation",
+        "content": "Demandez : Répond-il à la question ? Est-il spécifique ? Les faits sont-ils vérifiables ? Le format est-il correct ? Les limitations sont-elles mentionnées ?"
+      },
+      {
+        "title": "5. Utilisation professionnelle",
+        "content": "Avant d'utiliser une sortie IA professionnellement, révisez-la et adaptez-la. L'IA peut rédiger, mais vous êtes responsable de la qualité finale."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Critiquer une réponse",
+        "template": "Revois cette réponse. Identifie les faiblesses, le contexte manquant, les affirmations non étayées et les améliorations possibles."
+      },
+      {
+        "name": "Améliorer une réponse",
+        "template": "Réécris cette réponse pour la rendre plus précise, mieux structurée et étayée par des exemples."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Ça a l'air bien, je vais l'utiliser.",
+        "good": "Avant de l'utiliser, vérifiez si ça répond à la question, inclut des exemples et évite les affirmations non étayées.",
+        "why": "La bonne approche inclut un contrôle qualité."
+      }
+    ],
+    "commonMistakes": [
+      "Confondre confiance et exactitude",
+      "Ne pas poser de questions de suivi",
+      "Ignorer le contexte manquant",
+      "Utiliser des réponses vagues professionnellement"
+    ],
+    "exercises": [
+      "Évaluer une réponse IA sur la pertinence, l'exactitude, la clarté et l'utilité.",
+      "Écrire 3 prompts de suivi pour améliorer une réponse faible.",
+      "Demander à l'IA de lister ce qui pourrait être incorrect dans sa propre réponse."
+    ],
+    "keyTakeaways": [
+      "L'évaluation fait partie de l'utilisation de l'IA.",
+      "Les réponses confiantes peuvent être incorrectes.",
+      "Les suivis améliorent la qualité."
+    ]
+  },
+  {
+    "id": "chapitre-8",
+    "title": "Construire des workflows IA avec plusieurs outils",
+    "level": "avancé",
+    "estimatedMinutes": 40,
+    "objectives": [
+      "Concevoir des workflows IA multi-outils",
+      "Choisir les outils selon leurs forces",
+      "Combiner recherche, rédaction, visuels et automatisation",
+      "Éviter la complexité inutile"
+    ],
+    "intro": "Les utilisateurs avancés ne pensent pas en prompts isolés. Ils pensent en workflows : une séquence d'étapes où chaque outil IA est utilisé pour ce qu'il fait le mieux.",
+    "sections": [
+      {
+        "title": "1. Pourquoi les workflows sont importants",
+        "content": "Un seul outil est rarement le meilleur pour tout. Un workflow permet de combiner des outils de recherche, de rédaction, de design, de codage et d'automatisation."
+      },
+      {
+        "title": "2. Workflow de recherche",
+        "content": "Exemple : Perplexity pour la recherche, ChatGPT ou Claude pour la synthèse, Gamma pour les diapositives, Canva pour les visuels."
+      },
+      {
+        "title": "3. Workflow de codage",
+        "content": "Exemple : ChatGPT pour comprendre le problème, Copilot ou Cursor pour écrire le code, IA pour générer des tests, révision manuelle pour valider."
+      },
+      {
+        "title": "4. Workflow marketing",
+        "content": "Exemple : ChatGPT pour les idées de campagne, Jasper ou Copy.ai pour la rédaction, Midjourney ou Canva pour les visuels, Zapier pour l'automatisation."
+      },
+      {
+        "title": "5. Workflow d'automatisation",
+        "content": "Exemple : résumer les notes de réunion, extraire les actions à prendre, générer un e-mail de suivi, l'envoyer via une plateforme d'automatisation."
+      },
+      {
+        "title": "6. Rester simple",
+        "content": "Trop d'outils peut rendre le workflow lent et confus. Un bon workflow est simple, reproductible et facile à expliquer."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Construire un workflow",
+        "template": "J'ai besoin d'atteindre [objectif]. Suggère un workflow utilisant des outils IA. Pour chaque étape, donne l'objectif, le meilleur type d'outil et un exemple de prompt."
+      },
+      {
+        "name": "Améliorer un workflow",
+        "template": "Revois ce workflow. Identifie les étapes inutiles, la vérification manquante et les opportunités d'automatisation possibles."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Utilise l'IA pour ma présentation.",
+        "good": "Crée un workflow pour construire une présentation : recherche, plan, rédaction des diapositives, génération de visuels et révision finale. Recommande un outil IA pour chaque étape.",
+        "why": "Le bon prompt demande un processus structuré."
+      }
+    ],
+    "commonMistakes": [
+      "Utiliser trop d'outils",
+      "Sauter la révision",
+      "Choisir les outils au hasard",
+      "Ne pas adapter l'outil à la tâche"
+    ],
+    "exercises": [
+      "Concevoir un workflow en 4 étapes pour une présentation scolaire.",
+      "Concevoir un workflow de codage pour déboguer un projet.",
+      "Concevoir un workflow marketing pour lancer un produit."
+    ],
+    "keyTakeaways": [
+      "L'utilisation avancée de l'IA est basée sur les workflows.",
+      "Chaque outil doit avoir un rôle clair.",
+      "La révision et la vérification restent essentielles."
+    ]
+  }
+]

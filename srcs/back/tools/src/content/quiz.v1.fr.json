@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "q1",
+    "chapterId": "chapitre-1",
+    "level": "facile",
+    "question": "À quoi l’IA est-elle principalement utile ?",
+    "answers": [
+      "La reconnaissance et la génération de modèles",
+      "Les travaux de construction physique",
+      "La préparation des repas",
+      "La conduite autonome de tous les véhicules"
+    ],
+    "correctAnswer": "La reconnaissance et la génération de modèles",
+    "explanation": "L’IA est principalement utile pour la génération, la reconnaissance, l’analyse et les tâches d’assistance."
+  },
+  {
+    "id": "q2",
+    "chapterId": "chapitre-1",
+    "level": "facile",
+    "question": "Les réponses produites par l’IA doivent-elles toujours être vérifiées ?",
+    "answers": [
+      "Oui, surtout pour les sujets importants",
+      "Non, l’IA a toujours raison",
+      "Uniquement pour les images",
+      "Uniquement pour le code"
+    ],
+    "correctAnswer": "Oui, surtout pour les sujets importants",
+    "explanation": "L’IA peut halluciner ou faire des erreurs, il est donc important de vérifier ses réponses."
+  },
+  {
+    "id": "q3",
+    "chapterId": "chapitre-1",
+    "level": "moyen",
+    "question": "Quelle tâche est un bon cas d’utilisation de l’IA ?",
+    "answers": [
+      "Résumer un long rapport",
+      "Réparer un moteur physique",
+      "Cuisiner automatiquement sans matériel",
+      "Conduire une voiture manuellement"
+    ],
+    "correctAnswer": "Résumer un long rapport",
+    "explanation": "L’IA est très efficace pour le résumé et l’analyse de texte."
+  },
+  {
+    "id": "q4",
+    "chapterId": "chapitre-2",
+    "level": "facile",
+    "question": "Qu’est-ce qui rend un prompt meilleur ?",
+    "answers": [
+      "Ajouter du contexte et des contraintes",
+      "Être le plus vague possible",
+      "Utiliser un seul mot",
+      "Supprimer toute mise en forme"
+    ],
+    "correctAnswer": "Ajouter du contexte et des contraintes",
+    "explanation": "Un bon prompt inclut un objectif, du contexte, un format et des contraintes."
+  },
+  {
+    "id": "q5",
+    "chapterId": "chapitre-2",
+    "level": "moyen",
+    "question": "Quel prompt est le plus efficace ?",
+    "answers": [
+      "Écris quelque chose",
+      "Aide-moi",
+      "Rédige un e-mail professionnel de 100 mots pour demander un rendez-vous",
+      "Explique"
+    ],
+    "correctAnswer": "Rédige un e-mail professionnel de 100 mots pour demander un rendez-vous",
+    "explanation": "Les prompts précis produisent des résultats plus utiles."
+  },
+  {
+    "id": "q6",
+    "chapterId": "chapitre-2",
+    "level": "difficile",
+    "question": "Quelle combinaison crée la meilleure structure de prompt ?",
+    "answers": [
+      "Rôle + tâche + contexte + format + contraintes",
+      "Seulement le sujet",
+      "Question + emoji",
+      "Mots-clés aléatoires"
+    ],
+    "correctAnswer": "Rôle + tâche + contexte + format + contraintes",
+    "explanation": "Une structure de prompt organisée améliore la cohérence et la qualité des réponses."
+  },
+  {
+    "id": "q7",
+    "chapterId": "chapitre-3",
+    "level": "facile",
+    "question": "Pourquoi préciser un ton dans un prompt de rédaction ?",
+    "answers": [
+      "Pour adapter le style au public",
+      "Pour perturber l’IA",
+      "Pour rendre les réponses plus longues",
+      "Cela n’a aucun impact"
+    ],
+    "correctAnswer": "Pour adapter le style au public",
+    "explanation": "Le ton influence fortement la manière dont le texte final sera perçu."
+  },
+  {
+    "id": "q8",
+    "chapterId": "chapitre-3",
+    "level": "moyen",
+    "question": "Quelle est une bonne manière d’améliorer un texte existant ?",
+    "answers": [
+      "Demander à l’IA de le réécrire avec des contraintes",
+      "Supprimer aléatoirement la moitié du texte",
+      "Ne donner aucun contexte",
+      "Éviter de préciser les objectifs"
+    ],
+    "correctAnswer": "Demander à l’IA de le réécrire avec des contraintes",
+    "explanation": "Donner des contraintes et des objectifs aide à améliorer la qualité du texte."
+  },
+  {
+    "id": "q9",
+    "chapterId": "chapitre-3",
+    "level": "difficile",
+    "question": "Pourquoi les textes générés par l’IA paraissent-ils souvent génériques ?",
+    "answers": [
+      "Par manque de contexte et de précision",
+      "À cause de trop nombreux détails",
+      "À cause de trop de mise en forme",
+      "Parce que l’IA ne sait pas écrire"
+    ],
+    "correctAnswer": "Par manque de contexte et de précision",
+    "explanation": "Les prompts génériques produisent généralement des réponses génériques."
+  },
+  {
+    "id": "q10",
+    "chapterId": "chapitre-4",
+    "level": "facile",
+    "question": "Que faut-il inclure dans un prompt de programmation ?",
+    "answers": [
+      "Les entrées, les sorties et les contraintes",
+      "Uniquement le langage",
+      "Uniquement le message d’erreur",
+      "Rien de précis"
+    ],
+    "correctAnswer": "Les entrées, les sorties et les contraintes",
+    "explanation": "Un bon prompt de programmation définit clairement le comportement attendu."
+  },
+  {
+    "id": "q11",
+    "chapterId": "chapitre-4",
+    "level": "moyen",
+    "question": "Pourquoi est-il important de tester le code généré ?",
+    "answers": [
+      "Le code généré par l’IA peut contenir des bugs",
+      "Le code généré par l’IA est toujours parfait",
+      "Les tests sont facultatifs",
+      "Le code généré ne peut pas s’exécuter"
+    ],
+    "correctAnswer": "Le code généré par l’IA peut contenir des bugs",
+    "explanation": "Le code généré par l’IA doit toujours être vérifié et testé."
+  },
+  {
+    "id": "q12",
+    "chapterId": "chapitre-4",
+    "level": "difficile",
+    "question": "Quel est le meilleur prompt de débogage ?",
+    "answers": [
+      "Ça ne marche pas",
+      "Corrige mon code",
+      "Voici l’erreur, le comportement attendu et le code concerné",
+      "Peux-tu m’aider ?"
+    ],
+    "correctAnswer": "Voici l’erreur, le comportement attendu et le code concerné",
+    "explanation": "Les prompts de débogage nécessitent du contexte et de la précision."
+  },
+  {
+    "id": "q13",
+    "chapterId": "chapitre-5",
+    "level": "facile",
+    "question": "Qu’est-ce qu’une hallucination ?",
+    "answers": [
+      "Une information fausse inventée par l’IA",
+      "Un mode de génération d’image",
+      "Un langage de programmation",
+      "Un type de base de données"
+    ],
+    "correctAnswer": "Une information fausse inventée par l’IA",
+    "explanation": "Les hallucinations sont des réponses incorrectes présentées avec assurance."
+  },
+  {
+    "id": "q14",
+    "chapterId": "chapitre-5",
+    "level": "moyen",
+    "question": "Quel est un bon processus de recherche avec l’IA ?",
+    "answers": [
+      "Demander à l’IA → vérifier les affirmations importantes → améliorer",
+      "Tout copier directement",
+      "Ne jamais rien vérifier",
+      "Utiliser une seule source"
+    ],
+    "correctAnswer": "Demander à l’IA → vérifier les affirmations importantes → améliorer",
+    "explanation": "La vérification est essentielle dans les processus de recherche."
+  },
+  {
+    "id": "q15",
+    "chapterId": "chapitre-5",
+    "level": "difficile",
+    "question": "Pourquoi les réponses de l’IA devraient-elles séparer les faits des opinions ?",
+    "answers": [
+      "Pour améliorer la clarté et la fiabilité",
+      "Pour augmenter la confusion",
+      "Parce que les opinions sont toujours des faits",
+      "Cela n’a aucune valeur"
+    ],
+    "correctAnswer": "Pour améliorer la clarté et la fiabilité",
+    "explanation": "Séparer les faits de l’interprétation aide à développer l’esprit critique."
+  },
+  {
+    "id": "q16",
+    "chapterId": "chapitre-6",
+    "level": "facile",
+    "question": "Qu’est-ce qui améliore un prompt visuel pour l’IA ?",
+    "answers": [
+      "Le style, le sujet et les contraintes",
+      "Un seul adjectif",
+      "Aucun contexte",
+      "Des mots-clés aléatoires"
+    ],
+    "correctAnswer": "Le style, le sujet et les contraintes",
+    "explanation": "Les prompts visuels nécessitent des descriptions détaillées."
+  },
+  {
+    "id": "q17",
+    "chapterId": "chapitre-6",
+    "level": "moyen",
+    "question": "Quel graphique est généralement le meilleur pour comparer des catégories ?",
+    "answers": [
+      "Un diagramme en barres",
+      "Un graphique aléatoire",
+      "Un camembert 3D éclaté",
+      "Un nuage de points sans labels"
+    ],
+    "correctAnswer": "Un diagramme en barres",
+    "explanation": "Les diagrammes en barres sont généralement les plus clairs pour les comparaisons."
+  },
+  {
+    "id": "q18",
+    "chapterId": "chapitre-6",
+    "level": "difficile",
+    "question": "Pourquoi faut-il relire attentivement les productions visuelles de l’IA ?",
+    "answers": [
+      "Elles peuvent contenir des erreurs ou des incohérences",
+      "Les visuels générés par l’IA sont toujours parfaits",
+      "Les images ne peuvent pas contenir d’erreurs",
+      "Relire fait perdre du temps"
+    ],
+    "correctAnswer": "Elles peuvent contenir des erreurs ou des incohérences",
+    "explanation": "Les visuels peuvent contenir du texte incorrect, de mauvaises proportions ou des problèmes de marque."
+  },
+  {
+    "id": "q19",
+    "chapterId": "chapitre-7",
+    "level": "facile",
+    "question": "Quel est un signal d’alerte courant dans les réponses de l’IA ?",
+    "answers": [
+      "Une grande assurance sans preuve",
+      "Des explications claires",
+      "Des exemples",
+      "Une logique structurée"
+    ],
+    "correctAnswer": "Une grande assurance sans preuve",
+    "explanation": "Les réponses confiantes mais non justifiées doivent être vérifiées attentivement."
+  },
+  {
+    "id": "q20",
+    "chapterId": "chapitre-7",
+    "level": "moyen",
+    "question": "Qu’est-ce qui peut améliorer une réponse faible de l’IA ?",
+    "answers": [
+      "Des prompts de suivi",
+      "Une confiance aveugle",
+      "Ignorer les erreurs",
+      "Supprimer le contexte"
+    ],
+    "correctAnswer": "Des prompts de suivi",
+    "explanation": "Le prompting itératif améliore la qualité des réponses."
+  },
+  {
+    "id": "q21",
+    "chapterId": "chapitre-8",
+    "level": "facile",
+    "question": "Pourquoi combiner plusieurs outils d’IA ?",
+    "answers": [
+      "Parce que différents outils ont des forces différentes",
+      "Parce qu’un seul outil ne peut pas générer de texte",
+      "Pour rendre les processus plus lents",
+      "Il n’y a aucune raison"
+    ],
+    "correctAnswer": "Parce que différents outils ont des forces différentes",
+    "explanation": "Combiner des outils spécialisés améliore la qualité globale du travail."
+  },
+  {
+    "id": "q22",
+    "chapterId": "chapitre-8",
+    "level": "moyen",
+    "question": "Quel processus est logique pour créer une présentation ?",
+    "answers": [
+      "Recherche → Rédaction → Génération des visuels",
+      "Visuels → Ignorer la recherche → Diapositives aléatoires",
+      "Utiliser un seul outil sans planification",
+      "Commencer uniquement par les animations"
+    ],
+    "correctAnswer": "Recherche → Rédaction → Génération des visuels",
+    "explanation": "Un processus structuré améliore l’efficacité et la qualité."
+  },
+  {
+    "id": "q23",
+    "chapterId": "chapitre-8",
+    "level": "difficile",
+    "question": "Pourquoi les workflows doivent-ils rester simples ?",
+    "answers": [
+      "Trop d’outils peuvent réduire l’efficacité",
+      "La complexité améliore toujours la qualité",
+      "Plus d’outils signifie toujours un meilleur résultat",
+      "Les workflows simples sont impossibles"
+    ],
+    "correctAnswer": "Trop d’outils peuvent réduire l’efficacité",
+    "explanation": "Un bon workflow doit être reproductible et facile à comprendre."
+  },
+  {
+    "id": "q24",
+    "chapterId": "chapitre-4",
+    "level": "moyen",
+    "question": "Quel est un risque important lors de l’utilisation de code généré par l’IA ?",
+    "answers": [
+      "Des failles de sécurité",
+      "Trop d’originalité",
+      "Un code toujours trop court",
+      "Une exécution parfaite"
+    ],
+    "correctAnswer": "Des failles de sécurité",
+    "explanation": "Le code généré peut contenir des pratiques dangereuses ou non sécurisées."
+  },
+  {
+    "id": "q25",
+    "chapterId": "chapitre-4",
+    "level": "difficile",
+    "question": "Quelle est une bonne façon de demander à l’IA d’expliquer du code ?",
+    "answers": [
+      "Explique cette fonction ligne par ligne et identifie les cas limites",
+      "Qu’est-ce que le code ?",
+      "Corrige tout",
+      "Améliore ceci"
+    ],
+    "correctAnswer": "Explique cette fonction ligne par ligne et identifie les cas limites",
+    "explanation": "Les prompts pédagogiques précis favorisent la compréhension."
+  },
+  {
+    "id": "q26",
+    "chapterId": "chapitre-5",
+    "level": "moyen",
+    "question": "Pourquoi la vérification des sources est-elle importante ?",
+    "answers": [
+      "L’IA peut inventer des faits",
+      "Les sources ralentissent l’IA",
+      "La vérification est inutile",
+      "Seuls les étudiants vérifient les sources"
+    ],
+    "correctAnswer": "L’IA peut inventer des faits",
+    "explanation": "Les hallucinations de l’IA peuvent produire des informations incorrectes."
+  },
+  {
+    "id": "q27",
+    "chapterId": "chapitre-5",
+    "level": "difficile",
+    "question": "Quel type de source est généralement le plus fiable ?",
+    "answers": [
+      "La documentation officielle",
+      "Un commentaire aléatoire sur les réseaux sociaux",
+      "Un forum inconnu sans preuve",
+      "Une capture d’écran anonyme"
+    ],
+    "correctAnswer": "La documentation officielle",
+    "explanation": "Les sources officielles sont généralement les plus fiables."
+  },
+  {
+    "id": "q28",
+    "chapterId": "chapitre-2",
+    "level": "facile",
+    "question": "Pourquoi les contraintes sont-elles utiles dans les prompts ?",
+    "answers": [
+      "Elles guident le résultat",
+      "Elles perturbent l’IA",
+      "Elles suppriment la structure",
+      "Elles réduisent la qualité"
+    ],
+    "correctAnswer": "Elles guident le résultat",
+    "explanation": "Les contraintes améliorent la pertinence et la précision."
+  },
+  {
+    "id": "q29",
+    "chapterId": "chapitre-2",
+    "level": "difficile",
+    "question": "Quel prompt est le plus complet ?",
+    "answers": [
+      "Tu es un expert marketing. Crée un plan de présentation de 5 diapositives pour des investisseurs de startup. Ton professionnel. Inclure un KPI par diapositive.",
+      "Fais des diapositives",
+      "Aide-moi à présenter",
+      "Fais du marketing"
+    ],
+    "correctAnswer": "Tu es un expert marketing. Crée un plan de présentation de 5 diapositives pour des investisseurs de startup. Ton professionnel. Inclure un KPI par diapositive.",
+    "explanation": "Les prompts détaillés améliorent la pertinence et la structure."
+  },
+  {
+    "id": "q30",
+    "chapterId": "chapitre-3",
+    "level": "moyen",
+    "question": "Pourquoi préciser le public cible dans un prompt ?",
+    "answers": [
+      "Pour adapter la complexité et le ton",
+      "Cela n’a aucun effet",
+      "Uniquement pour les prompts visuels",
+      "Pour réduire la qualité"
+    ],
+    "correctAnswer": "Pour adapter la complexité et le ton",
+    "explanation": "Le public influence fortement le style de communication."
+  },
+  {
+    "id": "q31",
+    "chapterId": "chapitre-6",
+    "level": "moyen",
+    "question": "Qu’est-ce qui améliore une présentation générée par l’IA ?",
+    "answers": [
+      "Un public cible et un objectif clairement définis",
+      "Un ordre de diapositives aléatoire",
+      "Aucune structure",
+      "Uniquement des animations"
+    ],
+    "correctAnswer": "Un public cible et un objectif clairement définis",
+    "explanation": "Les présentations sont meilleures lorsque les objectifs sont clairement définis."
+  },
+  {
+    "id": "q32",
+    "chapterId": "chapitre-7",
+    "level": "difficile",
+    "question": "Quel comportement démontre un fort esprit critique ?",
+    "answers": [
+      "Vérifier les hypothèses et les affirmations",
+      "Copier-coller immédiatement",
+      "Ignorer les incertitudes",
+      "Faire automatiquement confiance aux réponses confiantes"
+    ],
+    "correctAnswer": "Vérifier les hypothèses et les affirmations",
+    "explanation": "L’esprit critique est essentiel lors de l’utilisation de l’IA."
+  },
+  {
+    "id": "q33",
+    "chapterId": "chapitre-8",
+    "level": "moyen",
+    "question": "Quel est le rôle de l’IA dans les workflows d’automatisation ?",
+    "answers": [
+      "Réduire le travail manuel répétitif",
+      "Remplacer toutes les décisions humaines",
+      "Ralentir les systèmes",
+      "Supprimer toute vérification"
+    ],
+    "correctAnswer": "Réduire le travail manuel répétitif",
+    "explanation": "L’IA est très utile pour les tâches répétitives et structurées."
+  },
+  {
+    "id": "q34",
+    "chapterId": "chapitre-8",
+    "level": "difficile",
+    "question": "Quel workflow est le plus solide pour le développement logiciel ?",
+    "answers": [
+      "Analyse du problème → Codage → Tests → Documentation",
+      "Coder sans comprendre",
+      "Ignorer les tests",
+      "Générer uniquement du code automatiquement"
+    ],
+    "correctAnswer": "Analyse du problème → Codage → Tests → Documentation",
+    "explanation": "Les bons processus d’ingénierie incluent la vérification et la documentation."
+  },
+  {
+    "id": "q35",
+    "chapterId": "chapitre-5",
+    "level": "facile",
+    "question": "Les réponses de l’IA peuvent-elles contenir des informations obsolètes ?",
+    "answers": [
+      "Oui",
+      "Non"
+    ],
+    "correctAnswer": "Oui",
+    "explanation": "Certains modèles ne disposent pas d’informations en temps réel."
+  },
+  {
+    "id": "q36",
+    "chapterId": "chapitre-6",
+    "level": "difficile",
+    "question": "Pourquoi les graphiques générés par l’IA doivent-ils être relus ?",
+    "answers": [
+      "Un mauvais type de graphique peut induire les utilisateurs en erreur",
+      "Les graphiques sont toujours parfaits",
+      "La visualisation de données n’a aucune importance",
+      "La relecture fait perdre du temps"
+    ],
+    "correctAnswer": "Un mauvais type de graphique peut induire les utilisateurs en erreur",
+    "explanation": "Une bonne visualisation améliore la compréhension et évite les confusions."
+  },
+  {
+    "id": "q37",
+    "chapterId": "chapitre-3",
+    "level": "moyen",
+    "question": "Quel est un bon prompt de résumé ?",
+    "answers": [
+      "Résume cet article en 5 points clés et 3 enseignements principaux",
+      "Résume",
+      "Raccourcis",
+      "Explique rapidement"
+    ],
+    "correctAnswer": "Résume cet article en 5 points clés et 3 enseignements principaux",
+    "explanation": "Des formats précis améliorent la qualité des résumés."
+  },
+  {
+    "id": "q38",
+    "chapterId": "chapitre-7",
+    "level": "moyen",
+    "question": "Que faire si une réponse de l’IA semble trop sûre d’elle ?",
+    "answers": [
+      "Vérifier les affirmations",
+      "Lui faire confiance automatiquement",
+      "Ignorer le sujet",
+      "Tout supprimer"
+    ],
+    "correctAnswer": "Vérifier les affirmations",
+    "explanation": "La confiance n’est pas une preuve d’exactitude."
+  },
+  {
+    "id": "q39",
+    "chapterId": "chapitre-4",
+    "level": "difficile",
+    "question": "Pourquoi expliquer les contraintes dans un prompt de programmation ?",
+    "answers": [
+      "Pour rendre le code compatible avec les exigences du projet",
+      "Pour perturber l’IA",
+      "Les contraintes sont inutiles",
+      "Pour réduire la lisibilité"
+    ],
+    "correctAnswer": "Pour rendre le code compatible avec les exigences du projet",
+    "explanation": "Les contraintes sont essentielles en ingénierie logicielle."
+  },
+  {
+    "id": "q40",
+    "chapterId": "chapitre-8",
+    "level": "difficile",
+    "question": "Quel est l’état d’esprit d’un utilisateur avancé de l’IA ?",
+    "answers": [
+      "Penser en termes de systèmes et de workflows",
+      "Utiliser uniquement des prompts aléatoires",
+      "Dépendre d’un seul outil",
+      "Éviter toute vérification"
+    ],
+    "correctAnswer": "Penser en termes de systèmes et de workflows",
+    "explanation": "Les utilisateurs avancés optimisent des processus complets plutôt que des prompts isolés."
+  },
+  {
+    "id": "q41",
+    "chapterId": "chapitre-1",
+    "level": "facile",
+    "question": "Quelle est la manière la plus sûre d’utiliser l’IA pour des informations importantes ?",
+    "answers": [
+      "Vérifier les résultats",
+      "Lui faire confiance aveuglément",
+      "Ignorer les sources",
+      "Tout copier"
+    ],
+    "correctAnswer": "Vérifier les résultats",
+    "explanation": "Les informations importantes générées par l’IA doivent toujours être vérifiées."
+  },
+  {
+    "id": "q42",
+    "chapterId": "chapitre-1",
+    "level": "moyen",
+    "question": "Pourquoi l’IA peut-elle donner de mauvaises réponses ?",
+    "answers": [
+      "Parce qu’elle prédit les réponses les plus probables",
+      "Parce qu’elle connaît toujours les faits",
+      "Parce qu’elle ne fait jamais d’hypothèses",
+      "Parce qu’elle utilise uniquement des sources vérifiées"
+    ],
+    "correctAnswer": "Parce qu’elle prédit les réponses les plus probables",
+    "explanation": "L’IA génère des réponses probables qui peuvent parfois être incorrectes."
+  },
+  {
+    "id": "q43",
+    "chapterId": "chapitre-1",
+    "level": "difficile",
+    "question": "Quel est le meilleur état d’esprit lorsque l’on utilise l’IA ?",
+    "answers": [
+      "Assistant + vérification",
+      "Confiance aveugle",
+      "Aucune relecture",
+      "Copier-coller uniquement"
+    ],
+    "correctAnswer": "Assistant + vérification",
+    "explanation": "L’IA doit être considérée comme un assistant et non comme une autorité absolue."
+  },
+  {
+    "id": "q44",
+    "chapterId": "chapitre-2",
+    "level": "facile",
+    "question": "Que signifie le ROLE en prompt engineering ?",
+    "answers": [
+      "Le personnage ou la fonction attribuée à l’IA",
+      "Le prix de l’outil",
+      "La longueur de la réponse",
+      "La version du modèle"
+    ],
+    "correctAnswer": "Le personnage ou la fonction attribuée à l’IA",
+    "explanation": "Le rôle indique à l’IA comment elle doit se comporter : professeur, développeur, consultant, recruteur, etc."
+  },
+  {
+    "id": "q45",
+    "chapterId": "chapitre-2",
+    "level": "moyen",
+    "question": "Quel prompt définit la tâche le plus clairement ?",
+    "answers": [
+      "Explique ce code ligne par ligne",
+      "Aide",
+      "Fais-le",
+      "Améliore"
+    ],
+    "correctAnswer": "Explique ce code ligne par ligne",
+    "explanation": "Une tâche claire améliore la qualité de la réponse."
+  },
+  {
+    "id": "q46",
+    "chapterId": "chapitre-2",
+    "level": "difficile",
+    "question": "Pourquoi ajouter des contraintes est-il utile ?",
+    "answers": [
+      "Cela réduit l’ambiguïté",
+      "Cela rend les prompts moins bons",
+      "Cela supprime le contexte",
+      "Cela empêche la structure"
+    ],
+    "correctAnswer": "Cela réduit l’ambiguïté",
+    "explanation": "Les contraintes permettent à l’IA de produire des résultats plus précis et exploitables."
+  },
+  {
+    "id": "q47",
+    "chapterId": "chapitre-3",
+    "level": "facile",
+    "question": "Que faut-il préciser lorsque l’on demande à l’IA d’écrire un e-mail ?",
+    "answers": [
+      "Le ton et le public cible",
+      "Uniquement le mot e-mail",
+      "Rien",
+      "Des mots-clés aléatoires"
+    ],
+    "correctAnswer": "Le ton et le public cible",
+    "explanation": "Le ton et le public permettent à l’IA d’adapter le message."
+  },
+  {
+    "id": "q48",
+    "chapterId": "chapitre-3",
+    "level": "moyen",
+    "question": "Quel prompt est le meilleur pour améliorer un texte ?",
+    "answers": [
+      "Réécris ce texte pour le rendre plus clair et plus professionnel",
+      "Change-le",
+      "Fais mieux",
+      "Fais du texte"
+    ],
+    "correctAnswer": "Réécris ce texte pour le rendre plus clair et plus professionnel",
+    "explanation": "Des consignes précises permettent d’obtenir de meilleures réécritures."
+  },
+  {
+    "id": "q49",
+    "chapterId": "chapitre-3",
+    "level": "difficile",
+    "question": "Qu’est-ce qui rend un texte généré par l’IA moins générique ?",
+    "answers": [
+      "Le contexte, le public cible et des exemples",
+      "Aucun contexte",
+      "Un prompt vague et très court",
+      "Un seul mot"
+    ],
+    "correctAnswer": "Le contexte, le public cible et des exemples",
+    "explanation": "Le contexte et les exemples permettent de personnaliser davantage les réponses."
+  },
+  {
+    "id": "q50",
+    "chapterId": "chapitre-4",
+    "level": "facile",
+    "question": "Le code généré doit-il être testé ?",
+    "answers": [
+      "Oui",
+      "Non"
+    ],
+    "correctAnswer": "Oui",
+    "explanation": "Le code généré par l’IA peut contenir des bugs, des failles de sécurité ou des erreurs logiques."
+  },
+  {
+    "id": "q51",
+    "chapterId": "chapitre-4",
+    "level": "moyen",
+    "question": "Que doit contenir un prompt de débogage ?",
+    "answers": [
+      "L’erreur, le code et le comportement attendu",
+      "Uniquement « corrige-le »",
+      "Uniquement le langage",
+      "Rien"
+    ],
+    "correctAnswer": "L’erreur, le code et le comportement attendu",
+    "explanation": "Le débogage nécessite un contexte précis."
+  },
+  {
+    "id": "q52",
+    "chapterId": "chapitre-4",
+    "level": "difficile",
+    "question": "Pourquoi demander à l’IA d’identifier les cas limites ?",
+    "answers": [
+      "Pour améliorer la fiabilité",
+      "Pour raccourcir le code",
+      "Pour éviter les tests",
+      "Pour supprimer la logique"
+    ],
+    "correctAnswer": "Pour améliorer la fiabilité",
+    "explanation": "Les cas limites permettent de découvrir des situations où le programme pourrait échouer."
+  },
+  {
+    "id": "q53",
+    "chapterId": "chapitre-5",
+    "level": "facile",
+    "question": "Que devriez-vous demander à l’IA dans une tâche de recherche ?",
+    "answers": [
+      "Des sources ou des indications de vérification",
+      "Uniquement des opinions",
+      "Aucune date",
+      "Des réponses aléatoires"
+    ],
+    "correctAnswer": "Des sources ou des indications de vérification",
+    "explanation": "Les recherches nécessitent des sources et une vérification des informations."
+  },
+  {
+    "id": "q54",
+    "chapterId": "chapitre-5",
+    "level": "moyen",
+    "question": "Quelle est une bonne manière de gérer les affirmations de l’IA ?",
+    "answers": [
+      "Identifier et vérifier les affirmations importantes",
+      "Tout accepter",
+      "Ignorer les incertitudes",
+      "Supprimer le contexte"
+    ],
+    "correctAnswer": "Identifier et vérifier les affirmations importantes",
+    "explanation": "Les affirmations importantes doivent être contrôlées."
+  },
+  {
+    "id": "q55",
+    "chapterId": "chapitre-5",
+    "level": "difficile",
+    "question": "Pourquoi séparer les faits, les hypothèses et les opinions ?",
+    "answers": [
+      "Pour améliorer la fiabilité",
+      "Pour rallonger la réponse",
+      "Pour embrouiller les utilisateurs",
+      "Pour réduire la clarté"
+    ],
+    "correctAnswer": "Pour améliorer la fiabilité",
+    "explanation": "Cette distinction améliore l’esprit critique et la qualité de l’analyse."
+  },
+  {
+    "id": "q56",
+    "chapterId": "chapitre-6",
+    "level": "facile",
+    "question": "Que doit contenir un prompt de génération d’image ?",
+    "answers": [
+      "Le sujet, le style et la composition",
+      "Un seul mot",
+      "Aucun détail",
+      "Uniquement un prix"
+    ],
+    "correctAnswer": "Le sujet, le style et la composition",
+    "explanation": "Les prompts visuels nécessitent une direction créative détaillée."
+  },
+  {
+    "id": "q57",
+    "chapterId": "chapitre-6",
+    "level": "moyen",
+    "question": "Quel graphique est le plus adapté pour montrer une évolution dans le temps ?",
+    "answers": [
+      "Un graphique en courbes",
+      "Un graphique aléatoire",
+      "Toujours un camembert",
+      "Aucun graphique"
+    ],
+    "correctAnswer": "Un graphique en courbes",
+    "explanation": "Les graphiques en courbes sont généralement les meilleurs pour représenter des tendances."
+  },
+  {
+    "id": "q58",
+    "chapterId": "chapitre-6",
+    "level": "difficile",
+    "question": "Pourquoi un mauvais graphique peut-il être dangereux ?",
+    "answers": [
+      "Il peut induire une mauvaise interprétation",
+      "Il améliore toujours la clarté",
+      "Il supprime les biais",
+      "Il garantit la vérité"
+    ],
+    "correctAnswer": "Il peut induire une mauvaise interprétation",
+    "explanation": "Un mauvais choix de visualisation peut déformer la compréhension des données."
+  },
+  {
+    "id": "q59",
+    "chapterId": "chapitre-7",
+    "level": "facile",
+    "question": "Quel est le signe d’une réponse faible de l’IA ?",
+    "answers": [
+      "Des affirmations vagues",
+      "Des exemples clairs",
+      "Une incertitude honnête",
+      "Une bonne structure"
+    ],
+    "correctAnswer": "Des affirmations vagues",
+    "explanation": "Les affirmations vagues sont souvent moins utiles et plus difficiles à vérifier."
+  },
+  {
+    "id": "q60",
+    "chapterId": "chapitre-7",
+    "level": "moyen",
+    "question": "Quel suivi peut améliorer une réponse ?",
+    "answers": [
+      "Ajouter des exemples et des limites",
+      "Être moins précis",
+      "Ignorer la question",
+      "Supprimer la structure"
+    ],
+    "correctAnswer": "Ajouter des exemples et des limites",
+    "explanation": "Les prompts de suivi permettent d’approfondir et d’améliorer les réponses."
+  },
+  {
+    "id": "q61",
+    "chapterId": "chapitre-7",
+    "level": "difficile",
+    "question": "Que devez-vous faire avant d’utiliser un contenu généré par l’IA dans un contexte professionnel ?",
+    "answers": [
+      "Le relire et le valider",
+      "Le publier immédiatement",
+      "Ignorer les erreurs",
+      "Supprimer les sources"
+    ],
+    "correctAnswer": "Le relire et le valider",
+    "explanation": "Toute utilisation professionnelle nécessite un contrôle qualité."
+  },
+  {
+    "id": "q62",
+    "chapterId": "chapitre-8",
+    "level": "facile",
+    "question": "Qu’est-ce qu’un workflow IA ?",
+    "answers": [
+      "Une suite d’étapes assistées par des outils",
+      "Un prompt aléatoire unique",
+      "Une page de connexion",
+      "Une table de base de données"
+    ],
+    "correctAnswer": "Une suite d’étapes assistées par des outils",
+    "explanation": "Un workflow combine plusieurs étapes et outils pour atteindre un objectif."
+  },
+  {
+    "id": "q63",
+    "chapterId": "chapitre-8",
+    "level": "moyen",
+    "question": "Quel workflow est le plus adapté pour rédiger un article de blog ?",
+    "answers": [
+      "Recherche → Plan → Rédaction → Révision",
+      "Publication → Recherche",
+      "Ignorer les sources",
+      "Générer uniquement des images"
+    ],
+    "correctAnswer": "Recherche → Plan → Rédaction → Révision",
+    "explanation": "Un workflow structuré améliore la qualité du contenu."
+  },
+  {
+    "id": "q64",
+    "chapterId": "chapitre-8",
+    "level": "difficile",
+    "question": "Quel est le principal risque lié à l’utilisation d’un trop grand nombre d’outils ?",
+    "answers": [
+      "La complexité du workflow",
+      "Une meilleure clarté",
+      "Moins de confusion",
+      "Une précision automatique"
+    ],
+    "correctAnswer": "La complexité du workflow",
+    "explanation": "Trop d’outils peuvent rendre un processus difficile à gérer."
+  },
+  {
+    "id": "q65",
+    "chapterId": "chapitre-2",
+    "level": "moyen",
+    "question": "Quel est le meilleur prompt pour obtenir une explication destinée à un débutant ?",
+    "answers": [
+      "Explique ceci comme à un débutant et donne un exemple",
+      "Explique",
+      "Détails",
+      "Dis quelque chose"
+    ],
+    "correctAnswer": "Explique ceci comme à un débutant et donne un exemple",
+    "explanation": "Ce prompt définit le niveau du public et demande un exemple concret."
+  },
+  {
+    "id": "q66",
+    "chapterId": "chapitre-4",
+    "level": "difficile",
+    "question": "Pourquoi le code généré doit-il respecter les contraintes du projet ?",
+    "answers": [
+      "Pour s’intégrer correctement",
+      "Pour être aléatoire",
+      "Pour éviter la compatibilité",
+      "Pour supprimer la logique"
+    ],
+    "correctAnswer": "Pour s’intégrer correctement",
+    "explanation": "Les contraintes garantissent que le code fonctionne dans le contexte du projet."
+  },
+  {
+    "id": "q67",
+    "chapterId": "chapitre-6",
+    "level": "moyen",
+    "question": "Que doit contenir un prompt de génération de présentation ?",
+    "answers": [
+      "Le public cible, l’objectif et le nombre de diapositives",
+      "Uniquement le mot « diapositives »",
+      "Aucun public cible",
+      "Uniquement des couleurs"
+    ],
+    "correctAnswer": "Le public cible, l’objectif et le nombre de diapositives",
+    "explanation": "Une présentation efficace nécessite une structure et un public clairement définis."
+  },
+  {
+    "id": "q68",
+    "chapterId": "chapitre-5",
+    "level": "difficile",
+    "question": "Quand les recherches réalisées avec l’IA sont-elles les plus risquées ?",
+    "answers": [
+      "Lorsque les faits sont récents ou à forts enjeux",
+      "Lors du résumé d’une œuvre de fiction",
+      "Lors d’un brainstorming de noms",
+      "Lors d’un changement de ton"
+    ],
+    "correctAnswer": "Lorsque les faits sont récents ou à forts enjeux",
+    "explanation": "Les informations récentes ou sensibles nécessitent une vérification particulièrement rigoureuse."
+  },
+  {
+    "id": "q69",
+    "chapterId": "chapitre-8",
+    "level": "moyen",
+    "question": "Quelle combinaison d’outils est pertinente ?",
+    "answers": [
+      "Perplexity pour la recherche, ChatGPT pour la rédaction, Canva pour les visuels",
+      "Canva pour compiler du code",
+      "Midjourney pour la vérification juridique",
+      "DeepL pour héberger une base de données"
+    ],
+    "correctAnswer": "Perplexity pour la recherche, ChatGPT pour la rédaction, Canva pour les visuels",
+    "explanation": "Chaque outil est utilisé selon ses points forts."
+  },
+  {
+    "id": "q70",
+    "chapterId": "chapitre-3",
+    "level": "facile",
+    "question": "De quoi l’IA a-t-elle besoin pour adapter son style d’écriture ?",
+    "answers": [
+      "D’instructions sur le ton",
+      "Du silence",
+      "D’aucun prompt",
+      "Uniquement d’emojis"
+    ],
+    "correctAnswer": "D’instructions sur le ton",
+    "explanation": "Les indications de ton guident le style de rédaction."
+  },
+  {
+    "id": "q71",
+    "chapterId": "chapitre-1",
+    "level": "moyen",
+    "question": "Pourquoi l’IA est-elle utile pour la productivité ?",
+    "answers": [
+      "Elle accélère les tâches répétitives et structurées",
+      "Elle supprime tout travail humain",
+      "Elle garantit la vérité",
+      "Elle remplace le jugement humain"
+    ],
+    "correctAnswer": "Elle accélère les tâches répétitives et structurées",
+    "explanation": "L’IA permet de gagner du temps sur les tâches répétitives, mais le jugement humain reste indispensable."
+  },
+  {
+    "id": "q72",
+    "chapterId": "chapitre-2",
+    "level": "difficile",
+    "question": "Quel prompt contrôle le mieux la qualité du résultat ?",
+    "answers": [
+      "Tu es un enseignant. Explique les hallucinations de l’IA en 5 points avec 2 exemples et 1 avertissement.",
+      "Explique les hallucinations",
+      "Truc sur l’IA",
+      "Dis-moi"
+    ],
+    "correctAnswer": "Tu es un enseignant. Explique les hallucinations de l’IA en 5 points avec 2 exemples et 1 avertissement.",
+    "explanation": "Ce prompt inclut un rôle, une tâche, un format et des contraintes."
+  },
+  {
+    "id": "q73",
+    "chapterId": "chapitre-4",
+    "level": "moyen",
+    "question": "Que devriez-vous demander à l’IA après qu’elle a généré du code ?",
+    "answers": [
+      "Explique comment il fonctionne et comment le tester",
+      "Oublie-le",
+      "Rends-le plus long",
+      "Supprime les commentaires"
+    ],
+    "correctAnswer": "Explique comment il fonctionne et comment le tester",
+    "explanation": "Comprendre et tester le code généré est essentiel."
+  },
+  {
+    "id": "q74",
+    "chapterId": "chapitre-7",
+    "level": "difficile",
+    "question": "Quelle est la meilleure manière d’évaluer une réponse de l’IA ?",
+    "answers": [
+      "Vérifier sa pertinence, son exactitude, sa structure et ses limites",
+      "Vérifier uniquement sa longueur",
+      "Faire confiance à son assurance",
+      "Ignorer le format"
+    ],
+    "correctAnswer": "Vérifier sa pertinence, son exactitude, sa structure et ses limites",
+    "explanation": "Une bonne évaluation prend en compte plusieurs critères de qualité."
+  },
+  {
+    "id": "q75",
+    "chapterId": "chapitre-6",
+    "level": "facile",
+    "question": "Qu’est-ce qu’une instruction de style visuel ?",
+    "answers": [
+      "Design plat moderne",
+      "Exécuter du code",
+      "Traduire un texte",
+      "Vérifier des faits"
+    ],
+    "correctAnswer": "Design plat moderne",
+    "explanation": "Les instructions de style visuel orientent l’apparence des images générées."
+  },
+  {
+    "id": "q76",
+    "chapterId": "chapitre-8",
+    "level": "difficile",
+    "question": "Pourquoi un workflow doit-il inclure une étape de révision ?",
+    "answers": [
+      "Pour détecter les erreurs et améliorer la qualité",
+      "Pour perdre du temps",
+      "Pour supprimer les exemples",
+      "Pour éviter les vérifications"
+    ],
+    "correctAnswer": "Pour détecter les erreurs et améliorer la qualité",
+    "explanation": "La révision améliore la fiabilité et la qualité du résultat final."
+  },
+  {
+    "id": "q77",
+    "chapterId": "chapitre-5",
+    "level": "moyen",
+    "question": "Que devriez-vous faire si l’IA fournit une statistique ?",
+    "answers": [
+      "Vérifier la source et la date",
+      "Supposer qu’elle est à jour",
+      "Ignorer le contexte",
+      "L’utiliser sans vérification"
+    ],
+    "correctAnswer": "Vérifier la source et la date",
+    "explanation": "Les statistiques peuvent être obsolètes ou inventées."
+  },
+  {
+    "id": "q78",
+    "chapterId": "chapitre-3",
+    "level": "difficile",
+    "question": "Qu’est-ce qui rend un prompt de réécriture performant ?",
+    "answers": [
+      "Préserver le sens tout en définissant le ton et la longueur",
+      "Dire seulement « change le texte »",
+      "Ne donner aucun objectif",
+      "Supprimer le public cible"
+    ],
+    "correctAnswer": "Préserver le sens tout en définissant le ton et la longueur",
+    "explanation": "Un bon prompt de réécriture conserve le sens tout en contrôlant le style."
+  },
+  {
+    "id": "q79",
+    "chapterId": "chapitre-4",
+    "level": "facile",
+    "question": "Qu’est-ce qu’un cas limite en programmation ?",
+    "answers": [
+      "Une situation particulière susceptible de casser la logique du programme",
+      "Une couleur de design",
+      "Une formule tarifaire",
+      "Un titre de diapositive"
+    ],
+    "correctAnswer": "Une situation particulière susceptible de casser la logique du programme",
+    "explanation": "Les cas limites permettent de vérifier que le programme fonctionne dans des situations inhabituelles."
+  },
+  {
+    "id": "q80",
+    "chapterId": "chapitre-8",
+    "level": "moyen",
+    "question": "Quelle est la meilleure étape finale d’un workflow utilisant l’IA ?",
+    "answers": [
+      "Relire et améliorer le résultat",
+      "Publier sans vérifier",
+      "Supprimer les sources",
+      "Ignorer les erreurs"
+    ],
+    "correctAnswer": "Relire et améliorer le résultat",
+    "explanation": "Le résultat final doit toujours être vérifié avant utilisation."
+  }
+]

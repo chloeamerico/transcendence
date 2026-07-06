@@ -1,0 +1,88 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Data {
+  id        Int     @id @default(autoincrement())
+  type      String? @unique
+  metadata  Json
+}
+
+model Llm_chats {
+  id            Int             @id @default(autoincrement())
+  title         String
+  messages      Message[]
+  createdAt     DateTime        @default(now())
+  userId        Int?
+  user          User?           @relation(fields: [userId], references: [id])
+  type_id       String          @default("false")
+}
+
+model Message {
+  id        Int       @id @default(autoincrement())
+  message   String    @db.LongText
+  role      String
+  chatId    Int
+  chat      Llm_chats  @relation(fields: [chatId], references: [id], onDelete: Cascade)
+}
+
+model User { 
+  id            Int       @id @default(autoincrement())
+  email         String    @unique
+  password      String?
+  first_name    String?
+  last_name     String?
+  type          String?
+  sub           String?
+  clientId      String?
+  clientSecret  String?
+  access_token  String?
+  sessionId     String?
+  gamesXP       Int?      @default(0)
+  langId        Int?      @default(0)
+  cursusId      Int?      @default(0)
+  createdAt     DateTime  @default(now())
+  apis          Api[]
+  apiTools      UserApiTool[]
+  llm_chats     Llm_chats[]
+  gdprRequests  GdprRequest[]
+}
+
+model Api {
+  id            Int @id @default(autoincrement())
+  apikey        String @unique
+  userId        Int
+  user          User    @relation(fields: [userId], references: [id])
+}
+
+model UserApiTool {
+  id        Int @id @default(autoincrement())
+  userId    Int
+  slug      String
+  metadata  Json
+  deleted   Boolean @default(false)
+  user      User    @relation(fields: [userId], references: [id])
+
+  @@unique([userId, slug])
+}
+
+model GdprRequest {
+  id        Int      @id @default(autoincrement())
+  token     String   @unique
+  type      String
+  userId    Int
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id])
+}

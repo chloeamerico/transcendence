@@ -1,0 +1,5049 @@
+[
+  {
+    "id": "ai_001",
+    "name": "ChatGPT",
+    "slug": "chatgpt",
+    "provider": "OpenAI",
+    "shortDescription": "Assistant IA généraliste pour texte, code, recherche, analyse et productivité.",
+    "longDescription": "ChatGPT est un assistant polyvalent capable d'aider à écrire, coder, apprendre, structurer des idées, analyser des documents et générer des réponses multimodales selon les versions utilisées.",
+    "categories": [
+      "chatbot",
+      "coding",
+      "education",
+      "productivity",
+      "research"
+    ],
+    "tags": [
+      "beginner-friendly",
+      "developer-friendly",
+      "multimodal",
+      "content-writing",
+      "coding-assistant",
+      "research"
+    ],
+    "strengths": [
+      "Très polyvalent",
+      "Bon pour le code",
+      "Bon pour l'explication pédagogique"
+    ],
+    "weaknesses": [
+      "Qualité dépendante du prompt",
+      "Fonctions avancées souvent payantes"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image",
+      "code",
+      "search"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "writing",
+      "email",
+      "research",
+      "summarization",
+      "study-help",
+      "brainstorming"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 10
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_002",
+    "name": "Claude",
+    "slug": "claude",
+    "provider": "Anthropic",
+    "shortDescription": "Assistant IA fort en rédaction, raisonnement, synthèse et documents longs.",
+    "longDescription": "Claude est particulièrement utile pour analyser de longs contenus, rédiger des textes structurés, expliquer des concepts et produire des réponses claires.",
+    "categories": [
+      "chatbot",
+      "research",
+      "education",
+      "writing"
+    ],
+    "tags": [
+      "accurate",
+      "content-writing",
+      "research",
+      "education"
+    ],
+    "strengths": [
+      "Très bon sur textes longs",
+      "Réponses structurées",
+      "Bon raisonnement"
+    ],
+    "weaknesses": [
+      "Moins orienté image",
+      "Fonctions avancées selon plan"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "writing",
+      "research",
+      "summarization",
+      "study-help",
+      "brainstorming",
+      "document-analysis"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_003",
+    "name": "Gemini",
+    "slug": "gemini",
+    "provider": "Google",
+    "shortDescription": "Assistant IA multimodal intégré à l'écosystème Google.",
+    "longDescription": "Gemini est utile pour recherche, productivité, multimodalité et intégration avec des outils Google selon les versions.",
+    "categories": [
+      "chatbot",
+      "productivity",
+      "research",
+      "education"
+    ],
+    "tags": [
+      "fast",
+      "multimodal",
+      "research",
+      "business"
+    ],
+    "strengths": [
+      "Bon pour productivité",
+      "Écosystème Google",
+      "Multimodal"
+    ],
+    "weaknesses": [
+      "Performance variable selon les tâches",
+      "Valeur forte surtout dans l'écosystème Google"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image",
+      "code",
+      "search"
+    ],
+    "useCases": [
+      "research",
+      "writing",
+      "email",
+      "summarization",
+      "brainstorming",
+      "presentation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 9
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_004",
+    "name": "Perplexity",
+    "slug": "perplexity",
+    "provider": "Perplexity",
+    "shortDescription": "Moteur de réponse orienté recherche, web et sources.",
+    "longDescription": "Perplexity est adapté à la recherche rapide, aux réponses sourcées et à la synthèse d'informations web.",
+    "categories": [
+      "research",
+      "search-engine",
+      "productivity"
+    ],
+    "tags": [
+      "research",
+      "accurate",
+      "fast",
+      "search"
+    ],
+    "strengths": [
+      "Très bon pour recherche",
+      "Réponses avec sources",
+      "Rapide"
+    ],
+    "weaknesses": [
+      "Moins créatif",
+      "Moins adapté aux workflows complexes"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "search"
+    ],
+    "useCases": [
+      "research",
+      "summarization",
+      "study-help",
+      "document-analysis"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 9,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_005",
+    "name": "Midjourney",
+    "slug": "midjourney",
+    "provider": "Midjourney",
+    "shortDescription": "Outil de génération d'images créatives et artistiques.",
+    "longDescription": "Midjourney est utilisé pour créer des visuels de haute qualité, concepts artistiques, illustrations et images stylisées.",
+    "categories": [
+      "image-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "creative",
+      "design",
+      "image-generation"
+    ],
+    "strengths": [
+      "Très bon rendu visuel",
+      "Style fort",
+      "Bon pour direction artistique"
+    ],
+    "weaknesses": [
+      "Moins adapté au texte",
+      "Courbe d'apprentissage selon workflow"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "image"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design",
+      "marketing-content",
+      "presentation"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 7,
+      "easeOfUse": 6,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_006",
+    "name": "GitHub Copilot",
+    "slug": "github-copilot",
+    "provider": "GitHub",
+    "shortDescription": "Assistant de code intégré aux environnements de développement.",
+    "longDescription": "GitHub Copilot aide les développeurs avec complétion, suggestions de code, explications et accélération des tâches de programmation.",
+    "categories": [
+      "coding",
+      "developer-tools",
+      "productivity"
+    ],
+    "tags": [
+      "developer-friendly",
+      "coding-assistant",
+      "debugging",
+      "fast"
+    ],
+    "strengths": [
+      "Très utile en développement",
+      "Intégration IDE",
+      "Gain de temps"
+    ],
+    "weaknesses": [
+      "Peut suggérer du code imparfait",
+      "Nécessite relecture et tests"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "automation",
+      "script-generation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 10,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_007",
+    "name": "Notion AI",
+    "slug": "notion-ai",
+    "provider": "Notion",
+    "shortDescription": "Assistant de productivité intégré à Notion.",
+    "longDescription": "Notion AI aide à rédiger, résumer, organiser des notes, créer des plans et améliorer la documentation dans Notion.",
+    "categories": [
+      "productivity",
+      "education",
+      "writing"
+    ],
+    "tags": [
+      "team-collaboration",
+      "content-writing",
+      "business",
+      "education"
+    ],
+    "strengths": [
+      "Bon pour notes",
+      "Simple",
+      "Intégré à Notion"
+    ],
+    "weaknesses": [
+      "Moins puissant hors Notion",
+      "Moins spécialisé code"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "writing",
+      "summarization",
+      "email",
+      "study-help",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_008",
+    "name": "Canva AI",
+    "slug": "canva-ai",
+    "provider": "Canva",
+    "shortDescription": "Suite IA pour design, visuels, présentations et contenus marketing.",
+    "longDescription": "Canva AI permet de générer des visuels, présentations, textes marketing et éléments graphiques dans une interface accessible.",
+    "categories": [
+      "presentation",
+      "marketing",
+      "design",
+      "image-generation"
+    ],
+    "tags": [
+      "beginner-friendly",
+      "design",
+      "presentation",
+      "marketing"
+    ],
+    "strengths": [
+      "Très accessible",
+      "Rapide pour slides",
+      "Bon pour marketing"
+    ],
+    "weaknesses": [
+      "Moins précis pour usages experts",
+      "Créativité parfois standardisée"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 12
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "presentation",
+      "image-generation",
+      "marketing-content",
+      "visual-design"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 9,
+      "easeOfUse": 10,
+      "priceValue": 8,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_009",
+    "name": "Runway",
+    "slug": "runway",
+    "provider": "Runway",
+    "shortDescription": "Plateforme IA pour génération et édition vidéo.",
+    "longDescription": "Runway est utilisée pour créer, éditer et transformer des vidéos avec des fonctionnalités IA avancées.",
+    "categories": [
+      "video-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "creative",
+      "design",
+      "video-generation"
+    ],
+    "strengths": [
+      "Vidéo IA",
+      "Créatif",
+      "Bon pour prototypes visuels"
+    ],
+    "weaknesses": [
+      "Payant pour usage intensif",
+      "Demande un peu de maîtrise"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 15
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "video",
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "video-generation",
+      "marketing-content",
+      "presentation",
+      "visual-design"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 7,
+      "easeOfUse": 6,
+      "priceValue": 6,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_010",
+    "name": "DeepL",
+    "slug": "deepl",
+    "provider": "DeepL",
+    "shortDescription": "Outil IA spécialisé dans la traduction et la reformulation.",
+    "longDescription": "DeepL est utile pour traduire, reformuler et améliorer des textes dans plusieurs langues avec une bonne précision linguistique.",
+    "categories": [
+      "translation",
+      "productivity",
+      "writing"
+    ],
+    "tags": [
+      "translation",
+      "accurate",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Très bon en traduction",
+      "Simple",
+      "Précis"
+    ],
+    "weaknesses": [
+      "Spécialisé",
+      "Moins polyvalent qu'un assistant généraliste"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 9
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "translation",
+      "writing",
+      "email"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 9,
+      "easeOfUse": 10,
+      "priceValue": 9,
+      "versatility": 4
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_011",
+    "name": "Jasper",
+    "slug": "jasper",
+    "provider": "Jasper",
+    "shortDescription": "Assistant IA orienté marketing, marque et copywriting.",
+    "longDescription": "Jasper aide les équipes marketing à créer des campagnes, textes publicitaires, contenus de marque et supports commerciaux.",
+    "categories": [
+      "marketing",
+      "writing",
+      "business"
+    ],
+    "tags": [
+      "marketing",
+      "business",
+      "content-writing",
+      "enterprise"
+    ],
+    "strengths": [
+      "Bon pour copywriting",
+      "Pensé pour marketing",
+      "Workflow business"
+    ],
+    "weaknesses": [
+      "Moins intéressant pour code",
+      "Coût plus élevé"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 39
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "marketing-content",
+      "writing",
+      "email",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 5,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_012",
+    "name": "Cursor",
+    "slug": "cursor",
+    "provider": "Cursor",
+    "shortDescription": "Éditeur de code assisté par IA pour développeurs.",
+    "longDescription": "Cursor permet de coder, refactoriser, comprendre une base de code et accélérer les workflows de développement.",
+    "categories": [
+      "coding",
+      "developer-tools",
+      "productivity"
+    ],
+    "tags": [
+      "developer-friendly",
+      "coding-assistant",
+      "debugging",
+      "ai-agent"
+    ],
+    "strengths": [
+      "Très bon pour code",
+      "Refactorisation pratique",
+      "Expérience développeur forte"
+    ],
+    "weaknesses": [
+      "Peu utile hors dev",
+      "Demande une base technique"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "automation",
+      "script-generation"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 9,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_013",
+    "name": "Gamma",
+    "slug": "gamma",
+    "provider": "Gamma",
+    "shortDescription": "Outil IA de génération de présentations et documents visuels.",
+    "longDescription": "Gamma aide à transformer une idée en présentation, document narratif ou support visuel rapidement.",
+    "categories": [
+      "presentation",
+      "productivity",
+      "education"
+    ],
+    "tags": [
+      "presentation",
+      "beginner-friendly",
+      "business"
+    ],
+    "strengths": [
+      "Très bon pour slides",
+      "Rapide",
+      "Simple pour pitch"
+    ],
+    "weaknesses": [
+      "Moins polyvalent",
+      "Personnalisation limitée"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "presentation",
+      "writing",
+      "study-help",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_014",
+    "name": "Synthesia",
+    "slug": "synthesia",
+    "provider": "Synthesia",
+    "shortDescription": "Création de vidéos avec avatars IA pour formation et entreprise.",
+    "longDescription": "Synthesia permet de produire des vidéos professionnelles avec avatars, scripts et voix pour formation, communication et onboarding.",
+    "categories": [
+      "video-generation",
+      "education",
+      "business"
+    ],
+    "tags": [
+      "business",
+      "enterprise",
+      "presentation",
+      "video-generation"
+    ],
+    "strengths": [
+      "Vidéo explicative rapide",
+      "Utile formation",
+      "Positionnement professionnel"
+    ],
+    "weaknesses": [
+      "Surtout B2B",
+      "Moins créatif que certains outils vidéo"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 22
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "video",
+      "text"
+    ],
+    "useCases": [
+      "presentation",
+      "study-help",
+      "marketing-content",
+      "video-generation"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 6,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_015",
+    "name": "ElevenLabs",
+    "slug": "elevenlabs",
+    "provider": "ElevenLabs",
+    "shortDescription": "Génération vocale IA et synthèse audio réaliste.",
+    "longDescription": "ElevenLabs est utilisé pour créer des voix off, narrations, doublages et contenus audio réalistes.",
+    "categories": [
+      "audio",
+      "marketing",
+      "education"
+    ],
+    "tags": [
+      "creative",
+      "api-access",
+      "audio-processing"
+    ],
+    "strengths": [
+      "Très bonne qualité vocale",
+      "Bon pour narration",
+      "API intéressante"
+    ],
+    "weaknesses": [
+      "Spécialisé audio",
+      "Moins utile pour texte généraliste"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 5
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "useCases": [
+      "voice-generation",
+      "marketing-content",
+      "presentation",
+      "audio-processing"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 8,
+      "versatility": 4
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_016",
+    "name": "Mistral Le Chat",
+    "slug": "mistral-le-chat",
+    "provider": "Mistral AI",
+    "shortDescription": "Assistant IA européen pour conversation, rédaction et productivité.",
+    "longDescription": "Le Chat de Mistral AI propose une expérience d'assistant généraliste avec un positionnement européen et des modèles performants.",
+    "categories": [
+      "chatbot",
+      "productivity",
+      "research",
+      "education"
+    ],
+    "tags": [
+      "beginner-friendly",
+      "business",
+      "privacy-focused",
+      "content-writing"
+    ],
+    "strengths": [
+      "Alternative européenne",
+      "Bon assistant généraliste",
+      "Simple à utiliser"
+    ],
+    "weaknesses": [
+      "Écosystème plus jeune",
+      "Moins connu du grand public"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 15
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "writing",
+      "research",
+      "summarization",
+      "coding",
+      "study-help"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_017",
+    "name": "Microsoft Copilot",
+    "slug": "microsoft-copilot",
+    "provider": "Microsoft",
+    "shortDescription": "Assistant IA intégré à l'écosystème Microsoft.",
+    "longDescription": "Microsoft Copilot aide à rédiger, résumer, rechercher et travailler dans les applications Microsoft selon les offres disponibles.",
+    "categories": [
+      "productivity",
+      "business",
+      "chatbot"
+    ],
+    "tags": [
+      "business",
+      "enterprise",
+      "productivity",
+      "collaboration"
+    ],
+    "strengths": [
+      "Fort pour entreprise",
+      "Intégration Microsoft",
+      "Productivité bureautique"
+    ],
+    "weaknesses": [
+      "Valeur surtout dans Microsoft 365",
+      "Peut être complexe selon offres"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image",
+      "search"
+    ],
+    "useCases": [
+      "writing",
+      "email",
+      "summarization",
+      "productivity",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_018",
+    "name": "Poe",
+    "slug": "poe",
+    "provider": "Quora",
+    "shortDescription": "Plateforme permettant d'accéder à plusieurs modèles IA.",
+    "longDescription": "Poe centralise différents assistants IA et permet aux utilisateurs de tester plusieurs modèles depuis une interface unique.",
+    "categories": [
+      "chatbot",
+      "productivity",
+      "research"
+    ],
+    "tags": [
+      "multimodal",
+      "workflow",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Accès multi-modèles",
+      "Simple pour tester",
+      "Bon pour comparaison"
+    ],
+    "weaknesses": [
+      "Dépend des modèles intégrés",
+      "Limites selon abonnement"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "writing",
+      "research",
+      "brainstorming",
+      "summarization"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_019",
+    "name": "Hugging Face",
+    "slug": "hugging-face",
+    "provider": "Hugging Face",
+    "shortDescription": "Plateforme de modèles IA, datasets et outils open source.",
+    "longDescription": "Hugging Face donne accès à de nombreux modèles, espaces de démonstration, datasets et outils pour développeurs et chercheurs.",
+    "categories": [
+      "developer-tools",
+      "research",
+      "coding"
+    ],
+    "tags": [
+      "open-source",
+      "developer-friendly",
+      "api-access",
+      "research"
+    ],
+    "strengths": [
+      "Très riche pour développeurs",
+      "Open source",
+      "Énorme écosystème"
+    ],
+    "weaknesses": [
+      "Moins simple pour débutants",
+      "Nécessite connaissances techniques"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 9
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "image",
+      "audio",
+      "code"
+    ],
+    "useCases": [
+      "research",
+      "coding",
+      "api-integration",
+      "data-analysis"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 7,
+      "easeOfUse": 5,
+      "priceValue": 9,
+      "versatility": 9
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_020",
+    "name": "Replit AI",
+    "slug": "replit-ai",
+    "provider": "Replit",
+    "shortDescription": "Assistant IA pour coder et prototyper dans Replit.",
+    "longDescription": "Replit AI aide à créer, expliquer, corriger et déployer des projets directement depuis l'environnement Replit.",
+    "categories": [
+      "coding",
+      "developer-tools",
+      "productivity"
+    ],
+    "tags": [
+      "developer-friendly",
+      "coding-assistant",
+      "workflow"
+    ],
+    "strengths": [
+      "Bon pour prototypes",
+      "Intégré à Replit",
+      "Accessible pour apprendre"
+    ],
+    "weaknesses": [
+      "Moins puissant hors Replit",
+      "Limité par l'environnement"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "learning",
+      "script-generation"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_021",
+    "name": "Lovable",
+    "slug": "lovable",
+    "provider": "Lovable",
+    "shortDescription": "Outil IA pour créer des applications web par prompt.",
+    "longDescription": "Lovable permet de générer des interfaces et applications web à partir d'instructions en langage naturel.",
+    "categories": [
+      "coding",
+      "developer-tools",
+      "automation"
+    ],
+    "tags": [
+      "ai-agent",
+      "workflow",
+      "developer-friendly",
+      "low-cost"
+    ],
+    "strengths": [
+      "Très rapide pour prototypes",
+      "Bon pour MVP",
+      "Accessible"
+    ],
+    "weaknesses": [
+      "Nécessite relecture technique",
+      "Peut générer du code à nettoyer"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "coding",
+      "workflow-building",
+      "script-generation",
+      "automation"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 9,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_022",
+    "name": "v0",
+    "slug": "v0",
+    "provider": "Vercel",
+    "shortDescription": "Génération d'interfaces web et composants UI par IA.",
+    "longDescription": "v0 est utile pour générer rapidement des composants front-end, interfaces et prototypes UI à partir de prompts.",
+    "categories": [
+      "coding",
+      "design",
+      "developer-tools"
+    ],
+    "tags": [
+      "developer-friendly",
+      "design",
+      "coding-assistant"
+    ],
+    "strengths": [
+      "Très bon pour UI",
+      "Rapide",
+      "Adapté aux développeurs front"
+    ],
+    "weaknesses": [
+      "Spécialisé front-end",
+      "Nécessite intégration manuelle"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "visual-design",
+      "script-generation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 9,
+      "easeOfUse": 7,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_023",
+    "name": "Bolt",
+    "slug": "bolt",
+    "provider": "StackBlitz",
+    "shortDescription": "Agent IA pour créer et modifier des applications web.",
+    "longDescription": "Bolt aide à générer, éditer et exécuter des applications web depuis un environnement browser-based.",
+    "categories": [
+      "coding",
+      "developer-tools",
+      "automation"
+    ],
+    "tags": [
+      "ai-agent",
+      "developer-friendly",
+      "workflow"
+    ],
+    "strengths": [
+      "Rapide pour prototypage",
+      "Exécution dans navigateur",
+      "Bon pour web apps"
+    ],
+    "weaknesses": [
+      "Peut nécessiter corrections",
+      "Moins adapté gros projets"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "automation",
+      "workflow-building",
+      "script-generation"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 9,
+      "easeOfUse": 7,
+      "priceValue": 7,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_024",
+    "name": "Adobe Firefly",
+    "slug": "adobe-firefly",
+    "provider": "Adobe",
+    "shortDescription": "Suite IA créative pour images, design et édition visuelle.",
+    "longDescription": "Adobe Firefly est utilisé pour générer et modifier des images dans des workflows créatifs et professionnels.",
+    "categories": [
+      "image-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "creative",
+      "design",
+      "enterprise",
+      "image-generation"
+    ],
+    "strengths": [
+      "Bon pour design",
+      "Écosystème Adobe",
+      "Usage professionnel"
+    ],
+    "weaknesses": [
+      "Valeur forte surtout avec Adobe",
+      "Moins généraliste"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_025",
+    "name": "DALL·E",
+    "slug": "dalle",
+    "provider": "OpenAI",
+    "shortDescription": "Modèle de génération et édition d'images par IA.",
+    "longDescription": "DALL·E permet de générer des images à partir de prompts et de créer des visuels pour concepts, présentations et contenus.",
+    "categories": [
+      "image-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "creative",
+      "image-generation",
+      "multimodal"
+    ],
+    "strengths": [
+      "Accessible",
+      "Bon pour concepts",
+      "Intégré à certains outils OpenAI"
+    ],
+    "weaknesses": [
+      "Rendu variable selon prompt",
+      "Moins spécialisé que certains outils image"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design",
+      "presentation",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_026",
+    "name": "Stable Diffusion",
+    "slug": "stable-diffusion",
+    "provider": "Stability AI",
+    "shortDescription": "Modèle open source populaire pour génération d'images.",
+    "longDescription": "Stable Diffusion est utilisé pour générer et personnaliser des images, souvent dans des workflows avancés ou open source.",
+    "categories": [
+      "image-generation",
+      "design"
+    ],
+    "tags": [
+      "open-source",
+      "creative",
+      "image-generation"
+    ],
+    "strengths": [
+      "Open source",
+      "Très personnalisable",
+      "Large communauté"
+    ],
+    "weaknesses": [
+      "Technique selon usage",
+      "Qualité dépend du setup"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "image"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design",
+      "creative-writing"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 6,
+      "easeOfUse": 5,
+      "priceValue": 9,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_027",
+    "name": "Leonardo AI",
+    "slug": "leonardo-ai",
+    "provider": "Leonardo AI",
+    "shortDescription": "Plateforme IA pour génération d'images, assets et contenus créatifs.",
+    "longDescription": "Leonardo AI aide à produire des visuels, assets de jeu, images marketing et concepts graphiques.",
+    "categories": [
+      "image-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "creative",
+      "image-generation",
+      "design"
+    ],
+    "strengths": [
+      "Bon pour assets visuels",
+      "Interface créative",
+      "Options variées"
+    ],
+    "weaknesses": [
+      "Moins généraliste",
+      "Peut demander expérimentation"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "image"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 8,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_028",
+    "name": "Descript",
+    "slug": "descript",
+    "provider": "Descript",
+    "shortDescription": "Outil IA pour montage audio, vidéo et transcription.",
+    "longDescription": "Descript permet de transcrire, éditer audio/vidéo, corriger et produire des contenus multimédias plus rapidement.",
+    "categories": [
+      "audio",
+      "video-generation",
+      "productivity"
+    ],
+    "tags": [
+      "audio-processing",
+      "video-generation",
+      "productivity"
+    ],
+    "strengths": [
+      "Très bon pour transcription",
+      "Édition audio/vidéo pratique",
+      "Workflow créateur"
+    ],
+    "weaknesses": [
+      "Spécialisé contenu média",
+      "Moins utile pour texte général"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 12
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "audio",
+      "video",
+      "text"
+    ],
+    "useCases": [
+      "transcription",
+      "video-generation",
+      "voice-generation",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_029",
+    "name": "Otter.ai",
+    "slug": "otter-ai",
+    "provider": "Otter.ai",
+    "shortDescription": "Assistant IA de transcription et notes de réunion.",
+    "longDescription": "Otter.ai est utile pour transcrire des réunions, générer des résumés et organiser les notes de discussion.",
+    "categories": [
+      "audio",
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "meeting-notes",
+      "productivity",
+      "collaboration"
+    ],
+    "strengths": [
+      "Très bon pour réunions",
+      "Notes automatiques",
+      "Simple"
+    ],
+    "weaknesses": [
+      "Spécialisé transcription",
+      "Qualité dépend de l'audio"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "useCases": [
+      "meeting-notes",
+      "transcription",
+      "summarization",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_030",
+    "name": "Grammarly",
+    "slug": "grammarly",
+    "provider": "Grammarly",
+    "shortDescription": "Assistant d'écriture, correction et amélioration de style.",
+    "longDescription": "Grammarly aide à corriger, clarifier et améliorer les textes en anglais, avec des suggestions de ton et style.",
+    "categories": [
+      "writing",
+      "productivity",
+      "education"
+    ],
+    "tags": [
+      "content-writing",
+      "beginner-friendly",
+      "productivity"
+    ],
+    "strengths": [
+      "Très bon pour correction",
+      "Simple",
+      "Utile au quotidien"
+    ],
+    "weaknesses": [
+      "Moins créatif qu'un chatbot",
+      "Très orienté écriture"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 12
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "writing",
+      "email",
+      "translation",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 9,
+      "easeOfUse": 10,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_031",
+    "name": "QuillBot",
+    "slug": "quillbot",
+    "provider": "QuillBot",
+    "shortDescription": "Outil IA de paraphrase, résumé et correction.",
+    "longDescription": "QuillBot aide à reformuler des textes, résumer, corriger et améliorer la fluidité de l'écriture.",
+    "categories": [
+      "writing",
+      "education",
+      "productivity"
+    ],
+    "tags": [
+      "content-writing",
+      "education",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Bon pour reformulation",
+      "Simple",
+      "Utile aux étudiants"
+    ],
+    "weaknesses": [
+      "Moins polyvalent",
+      "Peu adapté code ou image"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "writing",
+      "summarization",
+      "study-help",
+      "email"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_032",
+    "name": "Tome",
+    "slug": "tome",
+    "provider": "Tome",
+    "shortDescription": "Outil de storytelling et présentations assisté par IA.",
+    "longDescription": "Tome aide à créer des présentations narratives, pitchs et documents visuels avec assistance IA.",
+    "categories": [
+      "presentation",
+      "business",
+      "writing"
+    ],
+    "tags": [
+      "presentation",
+      "business",
+      "content-writing"
+    ],
+    "strengths": [
+      "Bon storytelling",
+      "Rapide pour pitch",
+      "Simple"
+    ],
+    "weaknesses": [
+      "Moins flexible que des outils design complets",
+      "Spécialisé présentation"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 16
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "presentation",
+      "business-planning",
+      "writing"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_033",
+    "name": "Beautiful.ai",
+    "slug": "beautiful-ai",
+    "provider": "Beautiful.ai",
+    "shortDescription": "Outil de création de présentations professionnelles assistées.",
+    "longDescription": "Beautiful.ai aide à créer des slides visuellement cohérentes, adaptées aux présentations professionnelles.",
+    "categories": [
+      "presentation",
+      "business",
+      "design"
+    ],
+    "tags": [
+      "presentation",
+      "business",
+      "design"
+    ],
+    "strengths": [
+      "Slides propres",
+      "Bon pour entreprise",
+      "Design guidé"
+    ],
+    "weaknesses": [
+      "Moins orienté IA généraliste",
+      "Personnalisation limitée"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 12
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "presentation",
+      "business-planning",
+      "visual-design"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_034",
+    "name": "Zapier AI",
+    "slug": "zapier-ai",
+    "provider": "Zapier",
+    "shortDescription": "Fonctions IA pour automatiser des workflows entre applications.",
+    "longDescription": "Zapier AI aide à construire des automatisations, connecter des services et créer des workflows sans coder.",
+    "categories": [
+      "automation",
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "automation",
+      "workflow",
+      "business",
+      "api-access"
+    ],
+    "strengths": [
+      "Très bon pour automatisation",
+      "Connecte beaucoup d'apps",
+      "No-code"
+    ],
+    "weaknesses": [
+      "Dépend des intégrations",
+      "Peut devenir coûteux"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "automation",
+      "workflow-building",
+      "api-integration",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 7,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_035",
+    "name": "Make",
+    "slug": "make",
+    "provider": "Make",
+    "shortDescription": "Plateforme d'automatisation visuelle avec possibilités IA.",
+    "longDescription": "Make permet de créer des scénarios automatisés entre applications et d'intégrer des briques IA dans des workflows.",
+    "categories": [
+      "automation",
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "automation",
+      "workflow",
+      "api-access"
+    ],
+    "strengths": [
+      "Workflows visuels puissants",
+      "Flexible",
+      "Bon pour automatisation"
+    ],
+    "weaknesses": [
+      "Courbe d'apprentissage",
+      "Peut devenir complexe"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "automation",
+      "workflow-building",
+      "api-integration",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 7,
+      "easeOfUse": 6,
+      "priceValue": 8,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_036",
+    "name": "Airtable AI",
+    "slug": "airtable-ai",
+    "provider": "Airtable",
+    "shortDescription": "Fonctions IA pour bases collaboratives, données et workflows.",
+    "longDescription": "Airtable AI aide à enrichir, analyser et automatiser des données dans des bases collaboratives.",
+    "categories": [
+      "productivity",
+      "data-analysis",
+      "business"
+    ],
+    "tags": [
+      "collaboration",
+      "data-analysis",
+      "business",
+      "workflow"
+    ],
+    "strengths": [
+      "Bon pour bases de données simples",
+      "Collaboration",
+      "Automatisation légère"
+    ],
+    "weaknesses": [
+      "Dépend fortement d'Airtable",
+      "Moins adapté IA généraliste"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "data-analysis",
+      "workflow-building",
+      "productivity",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_037",
+    "name": "ChatPDF",
+    "slug": "chatpdf",
+    "provider": "ChatPDF",
+    "shortDescription": "Assistant IA pour discuter avec des documents PDF.",
+    "longDescription": "ChatPDF permet de poser des questions à des PDF, résumer des documents et extraire des informations.",
+    "categories": [
+      "research",
+      "education",
+      "productivity"
+    ],
+    "tags": [
+      "document-analysis",
+      "research",
+      "education"
+    ],
+    "strengths": [
+      "Simple pour PDF",
+      "Bon pour étudiants",
+      "Rapide"
+    ],
+    "weaknesses": [
+      "Spécialisé PDF",
+      "Vérification nécessaire"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "document-analysis",
+      "summarization",
+      "study-help",
+      "research"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_038",
+    "name": "Humata",
+    "slug": "humata",
+    "provider": "Humata",
+    "shortDescription": "IA pour analyse de documents, PDF et recherche dans fichiers.",
+    "longDescription": "Humata aide à interroger des documents, extraire des réponses et synthétiser des contenus longs.",
+    "categories": [
+      "research",
+      "education",
+      "productivity"
+    ],
+    "tags": [
+      "document-analysis",
+      "research",
+      "productivity"
+    ],
+    "strengths": [
+      "Bon pour documents longs",
+      "Recherche dans fichiers",
+      "Synthèse"
+    ],
+    "weaknesses": [
+      "Spécialisé document",
+      "Dépend qualité source"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "document-analysis",
+      "research",
+      "summarization",
+      "study-help"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_039",
+    "name": "Socratic",
+    "slug": "socratic",
+    "provider": "Google",
+    "shortDescription": "Assistant éducatif pour aide aux devoirs et explications.",
+    "longDescription": "Socratic aide les étudiants à comprendre des concepts, résoudre des exercices et apprendre avec des explications.",
+    "categories": [
+      "education",
+      "productivity"
+    ],
+    "tags": [
+      "education",
+      "beginner-friendly",
+      "learning"
+    ],
+    "strengths": [
+      "Bon pour apprentissage",
+      "Accessible",
+      "Explications pédagogiques"
+    ],
+    "weaknesses": [
+      "Moins adapté usage pro",
+      "Spécialisé éducation"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": false,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "study-help",
+      "learning",
+      "summarization"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 10,
+      "versatility": 4
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_040",
+    "name": "Khanmigo",
+    "slug": "khanmigo",
+    "provider": "Khan Academy",
+    "shortDescription": "Tuteur IA éducatif orienté apprentissage guidé.",
+    "longDescription": "Khanmigo aide les apprenants avec explications, accompagnement pédagogique et réflexion guidée.",
+    "categories": [
+      "education",
+      "chatbot"
+    ],
+    "tags": [
+      "education",
+      "learning",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Très pédagogique",
+      "Bon pour apprentissage",
+      "Approche guidée"
+    ],
+    "weaknesses": [
+      "Moins utile hors éducation",
+      "Accès selon disponibilité"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 4
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "study-help",
+      "learning",
+      "education"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_041",
+    "name": "Character.AI",
+    "slug": "character-ai",
+    "provider": "Character.AI",
+    "shortDescription": "Plateforme de chat avec personnages IA.",
+    "longDescription": "Character.AI permet de discuter avec des personnages IA personnalisés, utile pour roleplay, créativité et apprentissage conversationnel.",
+    "categories": [
+      "chatbot",
+      "education",
+      "creative-writing"
+    ],
+    "tags": [
+      "creative",
+      "beginner-friendly",
+      "conversation"
+    ],
+    "strengths": [
+      "Très interactif",
+      "Bon pour créativité",
+      "Accessible"
+    ],
+    "weaknesses": [
+      "Moins adapté usage professionnel",
+      "Fiabilité variable"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "creative-writing",
+      "brainstorming",
+      "learning"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_042",
+    "name": "Pi",
+    "slug": "pi",
+    "provider": "Inflection AI",
+    "shortDescription": "Assistant conversationnel centré sur dialogue naturel.",
+    "longDescription": "Pi est conçu pour des conversations fluides, personnelles et pédagogiques avec un ton naturel.",
+    "categories": [
+      "chatbot",
+      "education",
+      "productivity"
+    ],
+    "tags": [
+      "beginner-friendly",
+      "conversation",
+      "education"
+    ],
+    "strengths": [
+      "Conversation naturelle",
+      "Simple",
+      "Bon accompagnement"
+    ],
+    "weaknesses": [
+      "Moins orienté production professionnelle",
+      "Moins spécialisé code"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": false,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "brainstorming",
+      "study-help",
+      "writing"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 9,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_043",
+    "name": "You.com",
+    "slug": "you-com",
+    "provider": "You.com",
+    "shortDescription": "Moteur de recherche et assistant IA.",
+    "longDescription": "You.com combine recherche web, chat IA et productivité pour explorer des sujets et obtenir des réponses rapides.",
+    "categories": [
+      "search-engine",
+      "research",
+      "chatbot"
+    ],
+    "tags": [
+      "search",
+      "research",
+      "fast"
+    ],
+    "strengths": [
+      "Recherche rapide",
+      "Réponses synthétiques",
+      "Polyvalent"
+    ],
+    "weaknesses": [
+      "Moins spécialisé que certains outils dédiés",
+      "Qualité variable selon requête"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 15
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "search"
+    ],
+    "useCases": [
+      "research",
+      "summarization",
+      "brainstorming"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_044",
+    "name": "Phind",
+    "slug": "phind",
+    "provider": "Phind",
+    "shortDescription": "Moteur de réponse IA pour développeurs.",
+    "longDescription": "Phind est orienté recherche technique, questions de programmation et explications pour développeurs.",
+    "categories": [
+      "coding",
+      "research",
+      "developer-tools"
+    ],
+    "tags": [
+      "developer-friendly",
+      "research",
+      "coding-assistant"
+    ],
+    "strengths": [
+      "Très bon pour dev",
+      "Recherche technique",
+      "Réponses pratiques"
+    ],
+    "weaknesses": [
+      "Moins utile hors programmation",
+      "Peut nécessiter vérification"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text",
+      "code",
+      "search"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "research"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 8,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_045",
+    "name": "Tabnine",
+    "slug": "tabnine",
+    "provider": "Tabnine",
+    "shortDescription": "Assistant IA de complétion de code.",
+    "longDescription": "Tabnine aide les développeurs avec autocomplétion, suggestions et productivité dans l'éditeur.",
+    "categories": [
+      "coding",
+      "developer-tools",
+      "productivity"
+    ],
+    "tags": [
+      "coding-assistant",
+      "developer-friendly",
+      "privacy-focused"
+    ],
+    "strengths": [
+      "Bon pour complétion",
+      "Orienté équipes dev",
+      "Options privacy"
+    ],
+    "weaknesses": [
+      "Moins conversationnel",
+      "Spécialisé code"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 12
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 9,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_046",
+    "name": "Codeium",
+    "slug": "codeium",
+    "provider": "Codeium",
+    "shortDescription": "Assistant IA gratuit et rapide pour le code.",
+    "longDescription": "Codeium propose complétion, chat et aide au développement dans plusieurs environnements.",
+    "categories": [
+      "coding",
+      "developer-tools"
+    ],
+    "tags": [
+      "coding-assistant",
+      "developer-friendly",
+      "low-cost"
+    ],
+    "strengths": [
+      "Bon rapport qualité/prix",
+      "Rapide",
+      "Accessible"
+    ],
+    "weaknesses": [
+      "Moins connu que Copilot",
+      "Spécialisé développement"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "script-generation"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 9,
+      "easeOfUse": 8,
+      "priceValue": 9,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_047",
+    "name": "Sourcegraph Cody",
+    "slug": "sourcegraph-cody",
+    "provider": "Sourcegraph",
+    "shortDescription": "Assistant IA pour comprendre et modifier des bases de code.",
+    "longDescription": "Cody aide à explorer, expliquer, rechercher et modifier du code dans des projets complexes.",
+    "categories": [
+      "coding",
+      "developer-tools"
+    ],
+    "tags": [
+      "developer-friendly",
+      "coding-assistant",
+      "enterprise"
+    ],
+    "strengths": [
+      "Bon pour gros codebases",
+      "Recherche code",
+      "Contexte projet"
+    ],
+    "weaknesses": [
+      "Plus technique",
+      "Moins utile aux débutants"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 9
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "document-analysis"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 6,
+      "priceValue": 8,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_048",
+    "name": "Amazon Q Developer",
+    "slug": "amazon-q-developer",
+    "provider": "Amazon",
+    "shortDescription": "Assistant IA pour développement et cloud AWS.",
+    "longDescription": "Amazon Q Developer aide à coder, comprendre du code et travailler avec les services AWS.",
+    "categories": [
+      "coding",
+      "developer-tools",
+      "business"
+    ],
+    "tags": [
+      "developer-friendly",
+      "enterprise",
+      "coding-assistant"
+    ],
+    "strengths": [
+      "Fort pour AWS",
+      "Bon pour dev cloud",
+      "Usage entreprise"
+    ],
+    "weaknesses": [
+      "Surtout pertinent pour AWS",
+      "Moins généraliste"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 19
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "debugging",
+      "api-integration"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 6,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_049",
+    "name": "Suno",
+    "slug": "suno",
+    "provider": "Suno",
+    "shortDescription": "Génération de musique par IA.",
+    "longDescription": "Suno permet de générer des chansons, musiques et idées audio à partir de prompts.",
+    "categories": [
+      "audio",
+      "creative-writing",
+      "marketing"
+    ],
+    "tags": [
+      "creative",
+      "audio-processing",
+      "music-generation"
+    ],
+    "strengths": [
+      "Très créatif",
+      "Rapide",
+      "Bon pour idées musicales"
+    ],
+    "weaknesses": [
+      "Spécialisé musique",
+      "Contrôle fin limité"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "useCases": [
+      "voice-generation",
+      "marketing-content",
+      "creative-writing"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 4
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_050",
+    "name": "Udio",
+    "slug": "udio",
+    "provider": "Udio",
+    "shortDescription": "Outil IA de génération musicale.",
+    "longDescription": "Udio aide à créer des morceaux, styles musicaux et expérimentations audio génératives.",
+    "categories": [
+      "audio",
+      "creative-writing"
+    ],
+    "tags": [
+      "creative",
+      "audio-processing",
+      "music-generation"
+    ],
+    "strengths": [
+      "Bon rendu musical",
+      "Créatif",
+      "Accessible"
+    ],
+    "weaknesses": [
+      "Spécialisé musique",
+      "Usage pro à vérifier"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "useCases": [
+      "voice-generation",
+      "creative-writing",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 4
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_051",
+    "name": "Luma AI",
+    "slug": "luma-ai",
+    "provider": "Luma AI",
+    "shortDescription": "Génération vidéo et contenus visuels IA.",
+    "longDescription": "Luma AI permet de générer et transformer des vidéos, scènes et contenus créatifs à partir de prompts.",
+    "categories": [
+      "video-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "video-generation",
+      "creative",
+      "design"
+    ],
+    "strengths": [
+      "Bon pour vidéo créative",
+      "Rendu moderne",
+      "Expérimentation visuelle"
+    ],
+    "weaknesses": [
+      "Peut nécessiter essais",
+      "Spécialisé vidéo"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "video",
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "video-generation",
+      "visual-design",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 7,
+      "easeOfUse": 7,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_052",
+    "name": "Pika",
+    "slug": "pika",
+    "provider": "Pika",
+    "shortDescription": "Outil IA de génération vidéo accessible.",
+    "longDescription": "Pika aide à créer de courtes vidéos, animations et contenus visuels à partir de textes ou images.",
+    "categories": [
+      "video-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "video-generation",
+      "creative",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Accessible",
+      "Bon pour vidéos courtes",
+      "Créatif"
+    ],
+    "weaknesses": [
+      "Contrôle limité",
+      "Moins adapté production longue"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "video",
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "video-generation",
+      "marketing-content",
+      "visual-design"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_053",
+    "name": "HeyGen",
+    "slug": "heygen",
+    "provider": "HeyGen",
+    "shortDescription": "Génération de vidéos avatar et doublage IA.",
+    "longDescription": "HeyGen permet de créer des vidéos avec avatars, voix, traduction et présentations professionnelles.",
+    "categories": [
+      "video-generation",
+      "business",
+      "marketing"
+    ],
+    "tags": [
+      "video-generation",
+      "business",
+      "presentation"
+    ],
+    "strengths": [
+      "Bon pour vidéos pro",
+      "Avatars",
+      "Marketing et formation"
+    ],
+    "weaknesses": [
+      "Aspect parfois artificiel",
+      "Payant pour usage avancé"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 29
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "video",
+      "audio",
+      "text"
+    ],
+    "useCases": [
+      "video-generation",
+      "presentation",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 6,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_054",
+    "name": "Fliki",
+    "slug": "fliki",
+    "provider": "Fliki",
+    "shortDescription": "Création de vidéos et voix off à partir de texte.",
+    "longDescription": "Fliki transforme des scripts ou textes en vidéos avec voix off, utile pour contenu social, marketing et formation.",
+    "categories": [
+      "video-generation",
+      "audio",
+      "marketing"
+    ],
+    "tags": [
+      "video-generation",
+      "audio-processing",
+      "marketing"
+    ],
+    "strengths": [
+      "Texte vers vidéo",
+      "Voix off",
+      "Simple"
+    ],
+    "weaknesses": [
+      "Moins avancé pour montage complexe",
+      "Rendu parfois standard"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 8
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "video",
+      "audio",
+      "text"
+    ],
+    "useCases": [
+      "video-generation",
+      "voice-generation",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_055",
+    "name": "Krisp",
+    "slug": "krisp",
+    "provider": "Krisp",
+    "shortDescription": "IA de réduction de bruit et amélioration audio en réunion.",
+    "longDescription": "Krisp améliore l'audio des appels, réduit le bruit de fond et facilite les réunions en ligne.",
+    "categories": [
+      "audio",
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "audio-processing",
+      "meeting-notes",
+      "productivity"
+    ],
+    "strengths": [
+      "Très utile en réunions",
+      "Simple",
+      "Améliore qualité audio"
+    ],
+    "weaknesses": [
+      "Spécialisé audio",
+      "Pas un assistant généraliste"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 8
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "audio"
+    ],
+    "useCases": [
+      "meeting-notes",
+      "productivity",
+      "audio-processing"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 4
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_056",
+    "name": "Fireflies.ai",
+    "slug": "fireflies-ai",
+    "provider": "Fireflies.ai",
+    "shortDescription": "Assistant IA pour transcription, notes et analyse de réunions.",
+    "longDescription": "Fireflies.ai enregistre, transcrit et résume les réunions avec extraction d'actions et recherche dans conversations.",
+    "categories": [
+      "audio",
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "meeting-notes",
+      "transcription",
+      "collaboration"
+    ],
+    "strengths": [
+      "Bon pour réunions",
+      "Actions automatiques",
+      "Collaboration"
+    ],
+    "weaknesses": [
+      "Dépend qualité audio",
+      "Spécialisé réunions"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "useCases": [
+      "meeting-notes",
+      "transcription",
+      "summarization"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_057",
+    "name": "tl;dv",
+    "slug": "tldv",
+    "provider": "tl;dv",
+    "shortDescription": "Assistant IA pour enregistrer et résumer les réunions.",
+    "longDescription": "tl;dv aide à capturer les réunions, générer des notes, extraire les points importants et partager des résumés.",
+    "categories": [
+      "productivity",
+      "business",
+      "audio"
+    ],
+    "tags": [
+      "meeting-notes",
+      "collaboration",
+      "productivity"
+    ],
+    "strengths": [
+      "Bon pour comptes-rendus",
+      "Simple",
+      "Collaboration"
+    ],
+    "weaknesses": [
+      "Spécialisé réunions",
+      "Dépend intégrations"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "audio",
+      "text",
+      "video"
+    ],
+    "useCases": [
+      "meeting-notes",
+      "summarization",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_058",
+    "name": "Mem",
+    "slug": "mem",
+    "provider": "Mem",
+    "shortDescription": "Application de notes augmentée par IA.",
+    "longDescription": "Mem aide à organiser, retrouver et exploiter des notes personnelles ou professionnelles avec des fonctions IA.",
+    "categories": [
+      "productivity",
+      "writing"
+    ],
+    "tags": [
+      "productivity",
+      "workflow",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Bon pour notes",
+      "Recherche intelligente",
+      "Organisation"
+    ],
+    "weaknesses": [
+      "Moins universel",
+      "Dépend usage régulier"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "productivity",
+      "writing",
+      "summarization"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_059",
+    "name": "Reflect",
+    "slug": "reflect",
+    "provider": "Reflect",
+    "shortDescription": "Outil de prise de notes avec assistance IA.",
+    "longDescription": "Reflect permet de structurer ses notes, relier des idées et exploiter l'IA pour résumer ou organiser la pensée.",
+    "categories": [
+      "productivity",
+      "writing",
+      "education"
+    ],
+    "tags": [
+      "productivity",
+      "education",
+      "workflow"
+    ],
+    "strengths": [
+      "Bon pour pensée structurée",
+      "Notes connectées",
+      "Simple"
+    ],
+    "weaknesses": [
+      "Spécialisé notes",
+      "Demande discipline d'usage"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 10
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "writing",
+      "study-help",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_060",
+    "name": "Rytr",
+    "slug": "rytr",
+    "provider": "Rytr",
+    "shortDescription": "Assistant IA de rédaction marketing et contenus courts.",
+    "longDescription": "Rytr aide à générer textes marketing, emails, descriptions produit et contenus courts rapidement.",
+    "categories": [
+      "writing",
+      "marketing",
+      "productivity"
+    ],
+    "tags": [
+      "content-writing",
+      "marketing",
+      "low-cost"
+    ],
+    "strengths": [
+      "Rapide",
+      "Accessible",
+      "Bon pour contenus courts"
+    ],
+    "weaknesses": [
+      "Moins puissant que grands modèles",
+      "Rendu parfois générique"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 9
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "writing",
+      "marketing-content",
+      "email",
+      "social-media"
+    ],
+    "scores": {
+      "quality": 6,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 8,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_061",
+    "name": "Writesonic",
+    "slug": "writesonic",
+    "provider": "Writesonic",
+    "shortDescription": "Plateforme IA pour rédaction, SEO et marketing.",
+    "longDescription": "Writesonic aide à créer articles, pages, publicités, contenus SEO et textes marketing.",
+    "categories": [
+      "writing",
+      "marketing",
+      "seo"
+    ],
+    "tags": [
+      "content-writing",
+      "marketing",
+      "seo"
+    ],
+    "strengths": [
+      "Bon pour SEO",
+      "Marketing",
+      "Templates nombreux"
+    ],
+    "weaknesses": [
+      "Qualité variable",
+      "Moins adapté code"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 16
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "writing",
+      "seo",
+      "marketing-content",
+      "social-media"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_062",
+    "name": "Copy.ai",
+    "slug": "copy-ai",
+    "provider": "Copy.ai",
+    "shortDescription": "Assistant IA pour copywriting et workflows commerciaux.",
+    "longDescription": "Copy.ai est utilisé pour créer des textes marketing, emails commerciaux, séquences de vente et workflows de contenu.",
+    "categories": [
+      "writing",
+      "marketing",
+      "business"
+    ],
+    "tags": [
+      "content-writing",
+      "marketing",
+      "business"
+    ],
+    "strengths": [
+      "Bon pour copywriting",
+      "Templates business",
+      "Simple"
+    ],
+    "weaknesses": [
+      "Moins polyvalent",
+      "Peut produire du générique"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 36
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "marketing-content",
+      "email",
+      "business-planning",
+      "social-media"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 6,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_063",
+    "name": "Surfer AI",
+    "slug": "surfer-ai",
+    "provider": "Surfer",
+    "shortDescription": "Outil IA orienté rédaction SEO.",
+    "longDescription": "Surfer AI aide à créer et optimiser des contenus pour le référencement naturel.",
+    "categories": [
+      "marketing",
+      "seo",
+      "writing"
+    ],
+    "tags": [
+      "seo",
+      "marketing",
+      "content-writing"
+    ],
+    "strengths": [
+      "Très orienté SEO",
+      "Optimisation contenu",
+      "Utile marketing"
+    ],
+    "weaknesses": [
+      "Spécialisé SEO",
+      "Peut être coûteux"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 29
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "seo",
+      "writing",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 6,
+      "versatility": 4
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_064",
+    "name": "Frase",
+    "slug": "frase",
+    "provider": "Frase",
+    "shortDescription": "Outil IA pour recherche et rédaction SEO.",
+    "longDescription": "Frase aide à préparer des briefs, analyser des concurrents SEO et rédiger du contenu optimisé.",
+    "categories": [
+      "marketing",
+      "seo",
+      "research"
+    ],
+    "tags": [
+      "seo",
+      "research",
+      "content-writing"
+    ],
+    "strengths": [
+      "Bon pour briefs SEO",
+      "Analyse contenu",
+      "Recherche marketing"
+    ],
+    "weaknesses": [
+      "Spécialisé SEO",
+      "Demande connaissances marketing"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": 15
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text",
+      "search"
+    ],
+    "useCases": [
+      "seo",
+      "research",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_065",
+    "name": "Looka",
+    "slug": "looka",
+    "provider": "Looka",
+    "shortDescription": "Générateur de logos et identité visuelle assisté par IA.",
+    "longDescription": "Looka aide à créer des logos, couleurs, typographies et éléments de marque pour projets ou entreprises.",
+    "categories": [
+      "design",
+      "marketing",
+      "business"
+    ],
+    "tags": [
+      "design",
+      "branding",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Simple pour logo",
+      "Rapide",
+      "Bon pour idées de marque"
+    ],
+    "weaknesses": [
+      "Résultat parfois standard",
+      "Moins flexible qu'un designer"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "visual-design",
+      "marketing-content",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 6,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 7,
+      "versatility": 4
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_066",
+    "name": "Uizard",
+    "slug": "uizard",
+    "provider": "Uizard",
+    "shortDescription": "Outil IA pour prototypage UI et wireframes.",
+    "longDescription": "Uizard permet de générer interfaces, wireframes et prototypes à partir de prompts, dessins ou captures.",
+    "categories": [
+      "design",
+      "developer-tools",
+      "productivity"
+    ],
+    "tags": [
+      "design",
+      "workflow",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Bon pour maquettes",
+      "Rapide",
+      "Accessible non-designers"
+    ],
+    "weaknesses": [
+      "Pas toujours production-ready",
+      "Personnalisation limitée"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 12
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "visual-design",
+      "presentation",
+      "workflow-building"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 9,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_067",
+    "name": "Durable",
+    "slug": "durable",
+    "provider": "Durable",
+    "shortDescription": "Créateur de site web assisté par IA pour petites entreprises.",
+    "longDescription": "Durable génère rapidement des sites, textes et contenus pour entrepreneurs ou petites entreprises.",
+    "categories": [
+      "business",
+      "marketing",
+      "automation"
+    ],
+    "tags": [
+      "business",
+      "workflow",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Très rapide",
+      "Simple pour business",
+      "Bon pour MVP site"
+    ],
+    "weaknesses": [
+      "Personnalisation limitée",
+      "Qualité variable"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 15
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "business-planning",
+      "marketing-content",
+      "workflow-building"
+    ],
+    "scores": {
+      "quality": 6,
+      "speed": 9,
+      "easeOfUse": 9,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_068",
+    "name": "Bubble AI",
+    "slug": "bubble-ai",
+    "provider": "Bubble",
+    "shortDescription": "Fonctions IA pour créer des apps no-code.",
+    "longDescription": "Bubble AI aide à concevoir et accélérer la création d'applications web no-code.",
+    "categories": [
+      "automation",
+      "developer-tools",
+      "business"
+    ],
+    "tags": [
+      "workflow",
+      "no-code",
+      "business"
+    ],
+    "strengths": [
+      "No-code puissant",
+      "Bon pour MVP",
+      "Flexible"
+    ],
+    "weaknesses": [
+      "Courbe d'apprentissage Bubble",
+      "Pas purement IA"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 29
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "workflow-building",
+      "automation",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 7,
+      "easeOfUse": 6,
+      "priceValue": 7,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_069",
+    "name": "Adept",
+    "slug": "adept",
+    "provider": "Adept",
+    "shortDescription": "IA orientée agents et automatisation d'actions.",
+    "longDescription": "Adept explore l'utilisation d'agents IA capables d'interagir avec des logiciels pour accomplir des tâches.",
+    "categories": [
+      "agent",
+      "automation",
+      "business"
+    ],
+    "tags": [
+      "ai-agent",
+      "automation",
+      "workflow"
+    ],
+    "strengths": [
+      "Vision agentique",
+      "Automatisation avancée",
+      "Intéressant pour futur"
+    ],
+    "weaknesses": [
+      "Moins accessible grand public",
+      "Disponibilité limitée selon offres"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "automation",
+      "workflow-building",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 6,
+      "easeOfUse": 4,
+      "priceValue": 5,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_070",
+    "name": "CrewAI",
+    "slug": "crewai",
+    "provider": "CrewAI",
+    "shortDescription": "Framework pour créer des agents IA collaboratifs.",
+    "longDescription": "CrewAI permet de concevoir des systèmes multi-agents pour automatiser des workflows complexes.",
+    "categories": [
+      "agent",
+      "developer-tools",
+      "automation"
+    ],
+    "tags": [
+      "ai-agent",
+      "developer-friendly",
+      "workflow",
+      "open-source"
+    ],
+    "strengths": [
+      "Très bon pour agents",
+      "Flexible",
+      "Open source"
+    ],
+    "weaknesses": [
+      "Technique",
+      "Nécessite compréhension architecture"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "automation",
+      "api-integration",
+      "workflow-building",
+      "coding"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 6,
+      "easeOfUse": 4,
+      "priceValue": 9,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_071",
+    "name": "Emergent.sh",
+    "slug": "emergent-sh",
+    "provider": "Emergent",
+    "shortDescription": "Plateforme IA pour générer des applications et prototypes à partir de prompts.",
+    "longDescription": "Emergent.sh permet de transformer des idées en prototypes et applications grâce à des prompts en langage naturel. L’outil accélère fortement la création de MVP et d’interfaces web.",
+    "categories": [
+      "coding",
+      "developer-tools",
+      "automation",
+      "productivity"
+    ],
+    "tags": [
+      "ai-agent",
+      "developer-friendly",
+      "workflow",
+      "automation",
+      "coding-assistant"
+    ],
+    "strengths": [
+      "Très bon pour prototypage rapide",
+      "Bon workflow produit",
+      "Permet de générer rapidement des apps"
+    ],
+    "weaknesses": [
+      "Le code doit être relu",
+      "Moins adapté aux architectures complexes",
+      "Qualité variable selon prompts"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "coding",
+      "automation",
+      "workflow-building",
+      "script-generation",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 9,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_072",
+    "name": "AutoGPT",
+    "slug": "autogpt",
+    "provider": "AutoGPT",
+    "shortDescription": "Framework d’agents autonomes IA.",
+    "longDescription": "AutoGPT permet de créer des agents capables d’exécuter plusieurs tâches automatiquement.",
+    "categories": [
+      "agent",
+      "automation",
+      "developer-tools"
+    ],
+    "tags": [
+      "ai-agent",
+      "automation",
+      "open-source"
+    ],
+    "strengths": [
+      "Automatisation avancée",
+      "Open source",
+      "Flexible"
+    ],
+    "weaknesses": [
+      "Configuration complexe",
+      "Peut être instable"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": false,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "automation",
+      "workflow-building",
+      "api-integration"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 6,
+      "easeOfUse": 4,
+      "priceValue": 9,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_073",
+    "name": "AgentGPT",
+    "slug": "agentgpt",
+    "provider": "AgentGPT",
+    "shortDescription": "Création d’agents IA directement dans le navigateur.",
+    "longDescription": "AgentGPT permet de lancer facilement des agents IA autonomes.",
+    "categories": [
+      "agent",
+      "automation"
+    ],
+    "tags": [
+      "ai-agent",
+      "beginner-friendly",
+      "automation"
+    ],
+    "strengths": [
+      "Simple",
+      "Accessible",
+      "Bon pour découverte agents"
+    ],
+    "weaknesses": [
+      "Moins puissant",
+      "Limitations web"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 15
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "automation",
+      "workflow-building"
+    ],
+    "scores": {
+      "quality": 6,
+      "speed": 7,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_074",
+    "name": "LangChain",
+    "slug": "langchain",
+    "provider": "LangChain",
+    "shortDescription": "Framework de développement d’applications IA.",
+    "longDescription": "LangChain permet de connecter LLM, mémoire, outils et agents.",
+    "categories": [
+      "developer-tools",
+      "automation",
+      "agent"
+    ],
+    "tags": [
+      "developer-friendly",
+      "open-source",
+      "ai-agent"
+    ],
+    "strengths": [
+      "Très flexible",
+      "Écosystème riche",
+      "Très utilisé"
+    ],
+    "weaknesses": [
+      "Technique",
+      "Courbe d’apprentissage"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": false,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "code",
+      "text"
+    ],
+    "useCases": [
+      "api-integration",
+      "workflow-building",
+      "automation"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 7,
+      "easeOfUse": 4,
+      "priceValue": 10,
+      "versatility": 10
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_075",
+    "name": "Pipedream",
+    "slug": "pipedream",
+    "provider": "Pipedream",
+    "shortDescription": "Plateforme d'automatisation et d'intégration orientée développeurs.",
+    "longDescription": "Pipedream permet de connecter des APIs, créer des workflows automatisés et intégrer des services avec du code ou des composants prêts à l'emploi. C'est utile pour automatiser des tâches, déclencher des actions et construire des workflows techniques.",
+    "categories": [
+      "automation",
+      "developer-tools",
+      "productivity"
+    ],
+    "tags": [
+      "automation",
+      "workflow",
+      "api-access",
+      "developer-friendly"
+    ],
+    "strengths": [
+      "Très bon pour workflows API",
+      "Flexible pour développeurs",
+      "Permet d'automatiser rapidement des tâches"
+    ],
+    "weaknesses": [
+      "Plus technique qu'un outil no-code pur",
+      "Nécessite parfois de comprendre les APIs"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "automation",
+      "workflow-building",
+      "api-integration",
+      "productivity"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 8,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_076",
+    "name": "n8n",
+    "slug": "n8n",
+    "provider": "n8n",
+    "shortDescription": "Automatisation open-source orientée workflows.",
+    "longDescription": "n8n permet de construire des workflows complexes avec IA.",
+    "categories": [
+      "automation",
+      "developer-tools"
+    ],
+    "tags": [
+      "open-source",
+      "workflow",
+      "automation"
+    ],
+    "strengths": [
+      "Open source",
+      "Flexible",
+      "Self-host"
+    ],
+    "weaknesses": [
+      "Technique",
+      "Configuration complexe"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": 20
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "automation",
+      "workflow-building",
+      "api-integration"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 7,
+      "easeOfUse": 5,
+      "priceValue": 9,
+      "versatility": 9
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_077",
+    "name": "NotebookLM",
+    "slug": "notebooklm",
+    "provider": "Google",
+    "shortDescription": "Assistant IA basé sur vos documents.",
+    "longDescription": "NotebookLM analyse et résume des documents personnels ou professionnels.",
+    "categories": [
+      "research",
+      "education",
+      "productivity"
+    ],
+    "tags": [
+      "document-analysis",
+      "research",
+      "education"
+    ],
+    "strengths": [
+      "Très bon sur documents",
+      "Recherche intelligente",
+      "Contexte"
+    ],
+    "weaknesses": [
+      "Moins généraliste",
+      "Dépend documents fournis"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": false,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "document"
+    ],
+    "useCases": [
+      "research",
+      "document-analysis",
+      "study-help"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 9,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_078",
+    "name": "Cohere",
+    "slug": "cohere",
+    "provider": "Cohere",
+    "shortDescription": "Plateforme IA orientée modèles de langage pour entreprises.",
+    "longDescription": "Cohere propose des modèles de langage et outils IA pour recherche, génération, classification et applications d'entreprise.",
+    "categories": [
+      "business",
+      "developer-tools",
+      "automation"
+    ],
+    "tags": [
+      "enterprise",
+      "api-access",
+      "developer-friendly"
+    ],
+    "strengths": [
+      "Bon pour entreprise",
+      "API solide",
+      "Cas d’usage NLP"
+    ],
+    "weaknesses": [
+      "Plus technique",
+      "Moins grand public"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "api-integration",
+      "automation",
+      "research"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 5,
+      "priceValue": 7,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_079",
+    "name": "Groq",
+    "slug": "groq",
+    "provider": "Groq",
+    "shortDescription": "Plateforme d’inférence IA très rapide pour développeurs.",
+    "longDescription": "Groq est utilisé pour exécuter rapidement des modèles IA via API, notamment dans des applications nécessitant faible latence.",
+    "categories": [
+      "developer-tools",
+      "automation"
+    ],
+    "tags": [
+      "fast",
+      "api-access",
+      "developer-friendly"
+    ],
+    "strengths": [
+      "Très rapide",
+      "API utile",
+      "Bon pour prototypes"
+    ],
+    "weaknesses": [
+      "Technique",
+      "Pas un outil grand public"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "api-integration",
+      "automation",
+      "coding"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 10,
+      "easeOfUse": 5,
+      "priceValue": 8,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_080",
+    "name": "OpenRouter",
+    "slug": "openrouter",
+    "provider": "OpenRouter",
+    "shortDescription": "Plateforme d’accès à plusieurs modèles IA via API unique.",
+    "longDescription": "OpenRouter permet de tester et intégrer différents modèles IA depuis une interface/API centralisée.",
+    "categories": [
+      "developer-tools",
+      "automation",
+      "productivity"
+    ],
+    "tags": [
+      "api-access",
+      "developer-friendly",
+      "workflow"
+    ],
+    "strengths": [
+      "Accès multi-modèles",
+      "Pratique pour tests",
+      "Flexible"
+    ],
+    "weaknesses": [
+      "Technique",
+      "Dépend des modèles disponibles"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "api-integration",
+      "coding",
+      "automation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 6,
+      "priceValue": 8,
+      "versatility": 9
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_081",
+    "name": "Replicate",
+    "slug": "replicate",
+    "provider": "Replicate",
+    "shortDescription": "Plateforme pour exécuter des modèles IA via API.",
+    "longDescription": "Replicate permet de lancer facilement des modèles open source pour image, audio, vidéo et texte via API.",
+    "categories": [
+      "developer-tools",
+      "image-generation",
+      "automation"
+    ],
+    "tags": [
+      "api-access",
+      "open-source",
+      "developer-friendly"
+    ],
+    "strengths": [
+      "Large choix de modèles",
+      "API simple",
+      "Bon pour prototypes"
+    ],
+    "weaknesses": [
+      "Technique",
+      "Coûts selon usage"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "code"
+    ],
+    "useCases": [
+      "api-integration",
+      "image-generation",
+      "automation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 7,
+      "easeOfUse": 6,
+      "priceValue": 7,
+      "versatility": 9
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_082",
+    "name": "Together AI",
+    "slug": "together-ai",
+    "provider": "Together AI",
+    "shortDescription": "Plateforme IA pour modèles open source et inférence.",
+    "longDescription": "Together AI permet d’utiliser, entraîner ou déployer des modèles IA, surtout pour développeurs et équipes techniques.",
+    "categories": [
+      "developer-tools",
+      "automation",
+      "research"
+    ],
+    "tags": [
+      "api-access",
+      "open-source",
+      "developer-friendly"
+    ],
+    "strengths": [
+      "Bon pour modèles open source",
+      "Flexible",
+      "API"
+    ],
+    "weaknesses": [
+      "Technique",
+      "Moins adapté débutants"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "api-integration",
+      "research",
+      "automation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 5,
+      "priceValue": 8,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_083",
+    "name": "Grok",
+    "slug": "grok",
+    "provider": "xAI",
+    "shortDescription": "Assistant conversationnel IA orienté recherche et actualité.",
+    "longDescription": "Grok est un assistant IA conversationnel utile pour questions, rédaction, analyse et exploration d’informations.",
+    "categories": [
+      "chatbot",
+      "research",
+      "productivity"
+    ],
+    "tags": [
+      "chatbot",
+      "research",
+      "fast"
+    ],
+    "strengths": [
+      "Assistant généraliste",
+      "Bon pour questions rapides",
+      "Recherche et discussion"
+    ],
+    "weaknesses": [
+      "Dépend de l’écosystème associé",
+      "Qualité variable selon cas"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "research",
+      "writing",
+      "brainstorming"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_084",
+    "name": "Meta AI",
+    "slug": "meta-ai",
+    "provider": "Meta",
+    "shortDescription": "Assistant IA intégré à l’écosystème Meta.",
+    "longDescription": "Meta AI permet d’échanger avec un assistant généraliste et d’accéder à des capacités de génération et d’aide conversationnelle.",
+    "categories": [
+      "chatbot",
+      "productivity",
+      "image-generation"
+    ],
+    "tags": [
+      "beginner-friendly",
+      "multimodal",
+      "chatbot"
+    ],
+    "strengths": [
+      "Accessible",
+      "Grand public",
+      "Multimodal"
+    ],
+    "weaknesses": [
+      "Dépend des plateformes Meta",
+      "Moins spécialisé professionnel"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": false,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "useCases": [
+      "writing",
+      "brainstorming",
+      "image-generation"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 9,
+      "priceValue": 9,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_085",
+    "name": "Ideogram",
+    "slug": "ideogram",
+    "provider": "Ideogram",
+    "shortDescription": "Génération d’images IA avec bon rendu typographique.",
+    "longDescription": "Ideogram est utile pour créer des visuels, affiches, logos et images contenant du texte stylisé.",
+    "categories": [
+      "image-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "creative",
+      "image-generation",
+      "design"
+    ],
+    "strengths": [
+      "Bon pour texte dans image",
+      "Créatif",
+      "Accessible"
+    ],
+    "weaknesses": [
+      "Spécialisé image",
+      "Nécessite essais"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_086",
+    "name": "Krea AI",
+    "slug": "krea-ai",
+    "provider": "Krea",
+    "shortDescription": "Outil IA créatif pour génération et amélioration visuelle.",
+    "longDescription": "Krea AI permet de générer, améliorer et explorer des styles visuels pour designers, créateurs et marketeurs.",
+    "categories": [
+      "image-generation",
+      "design"
+    ],
+    "tags": [
+      "creative",
+      "design",
+      "image-generation"
+    ],
+    "strengths": [
+      "Bon pour exploration visuelle",
+      "Créatif",
+      "Interface moderne"
+    ],
+    "weaknesses": [
+      "Spécialisé visuel",
+      "Contrôle variable"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_087",
+    "name": "Freepik AI",
+    "slug": "freepik-ai",
+    "provider": "Freepik",
+    "shortDescription": "Suite IA pour images, design et ressources graphiques.",
+    "longDescription": "Freepik AI aide à générer images, ressources graphiques et contenus visuels pour design et marketing.",
+    "categories": [
+      "image-generation",
+      "design",
+      "marketing"
+    ],
+    "tags": [
+      "creative",
+      "design",
+      "image-generation"
+    ],
+    "strengths": [
+      "Bon pour ressources graphiques",
+      "Accessible",
+      "Orienté design"
+    ],
+    "weaknesses": [
+      "Moins adapté texte ou code",
+      "Qualité variable selon prompt"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 8,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_088",
+    "name": "Remove.bg",
+    "slug": "remove-bg",
+    "provider": "Kaleido",
+    "shortDescription": "Outil IA de suppression automatique d’arrière-plan.",
+    "longDescription": "Remove.bg permet de supprimer rapidement l’arrière-plan d’images, utile pour design, e-commerce et contenu marketing.",
+    "categories": [
+      "image-generation",
+      "design",
+      "productivity"
+    ],
+    "tags": [
+      "image-editing",
+      "beginner-friendly",
+      "fast"
+    ],
+    "strengths": [
+      "Très simple",
+      "Rapide",
+      "Très utile pour images produit"
+    ],
+    "weaknesses": [
+      "Fonction très spécialisée",
+      "Moins polyvalent"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "image"
+    ],
+    "useCases": [
+      "image-generation",
+      "visual-design",
+      "marketing-content"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 10,
+      "easeOfUse": 10,
+      "priceValue": 8,
+      "versatility": 3
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_089",
+    "name": "ComfyUI",
+    "slug": "comfyui",
+    "provider": "ComfyUI",
+    "shortDescription": "Interface node-based pour workflows Stable Diffusion.",
+    "longDescription": "ComfyUI permet de construire des workflows visuels avancés pour génération d’images IA avec un contrôle fin.",
+    "categories": [
+      "image-generation",
+      "developer-tools",
+      "design"
+    ],
+    "tags": [
+      "open-source",
+      "workflow",
+      "image-generation"
+    ],
+    "strengths": [
+      "Très puissant",
+      "Très personnalisable",
+      "Open source"
+    ],
+    "weaknesses": [
+      "Technique",
+      "Courbe d’apprentissage importante"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": false,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "image",
+      "code"
+    ],
+    "useCases": [
+      "image-generation",
+      "workflow-building",
+      "visual-design"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 6,
+      "easeOfUse": 3,
+      "priceValue": 10,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_090",
+    "name": "Julius AI",
+    "slug": "julius-ai",
+    "provider": "Julius AI",
+    "shortDescription": "Assistant IA pour analyse de données.",
+    "longDescription": "Julius AI aide à analyser des fichiers, créer graphiques, interpréter données et générer des insights.",
+    "categories": [
+      "data-analysis",
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "data-analysis",
+      "business",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Bon pour data",
+      "Graphiques",
+      "Accessible"
+    ],
+    "weaknesses": [
+      "Données à vérifier",
+      "Moins généraliste"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "data-analysis",
+      "research",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_091",
+    "name": "Akkio",
+    "slug": "akkio",
+    "provider": "Akkio",
+    "shortDescription": "Plateforme IA no-code pour analyse et prédiction de données.",
+    "longDescription": "Akkio permet de créer des modèles prédictifs et analyser des données sans expertise technique avancée.",
+    "categories": [
+      "data-analysis",
+      "business",
+      "automation"
+    ],
+    "tags": [
+      "data-analysis",
+      "no-code",
+      "business"
+    ],
+    "strengths": [
+      "No-code data",
+      "Prédiction",
+      "Business friendly"
+    ],
+    "weaknesses": [
+      "Spécialisé data",
+      "Nécessite données propres"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "data-analysis",
+      "business-planning",
+      "automation"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_092",
+    "name": "DataRobot",
+    "slug": "datarobot",
+    "provider": "DataRobot",
+    "shortDescription": "Plateforme IA entreprise pour machine learning et data.",
+    "longDescription": "DataRobot aide les entreprises à construire, déployer et gérer des modèles IA prédictifs.",
+    "categories": [
+      "data-analysis",
+      "business",
+      "enterprise"
+    ],
+    "tags": [
+      "enterprise",
+      "data-analysis",
+      "business"
+    ],
+    "strengths": [
+      "Très entreprise",
+      "ML avancé",
+      "Gouvernance"
+    ],
+    "weaknesses": [
+      "Complexe",
+      "Moins adapté petits usages"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "data-analysis",
+      "business-planning",
+      "automation"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 7,
+      "easeOfUse": 5,
+      "priceValue": 5,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_093",
+    "name": "Dataiku",
+    "slug": "dataiku",
+    "provider": "Dataiku",
+    "shortDescription": "Plateforme data et IA pour équipes entreprise.",
+    "longDescription": "Dataiku permet de construire des workflows data, modèles IA et projets analytiques en collaboration.",
+    "categories": [
+      "data-analysis",
+      "business",
+      "enterprise"
+    ],
+    "tags": [
+      "enterprise",
+      "data-analysis",
+      "collaboration"
+    ],
+    "strengths": [
+      "Très complet",
+      "Collaboration data",
+      "Entreprise"
+    ],
+    "weaknesses": [
+      "Complexe",
+      "Nécessite maturité data"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "useCases": [
+      "data-analysis",
+      "automation",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 9,
+      "speed": 7,
+      "easeOfUse": 5,
+      "priceValue": 5,
+      "versatility": 8
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_094",
+    "name": "Tableau AI",
+    "slug": "tableau-ai",
+    "provider": "Salesforce",
+    "shortDescription": "Fonctions IA pour analyse et visualisation de données.",
+    "longDescription": "Tableau AI aide à explorer des données, générer des insights et améliorer les tableaux de bord.",
+    "categories": [
+      "data-analysis",
+      "business",
+      "productivity"
+    ],
+    "tags": [
+      "data-analysis",
+      "business",
+      "enterprise"
+    ],
+    "strengths": [
+      "Très bon pour BI",
+      "Visualisation",
+      "Entreprise"
+    ],
+    "weaknesses": [
+      "Dépend de Tableau",
+      "Moins utile sans data structurée"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "data-analysis",
+      "business-planning",
+      "presentation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 6,
+      "priceValue": 6,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_095",
+    "name": "Power BI Copilot",
+    "slug": "power-bi-copilot",
+    "provider": "Microsoft",
+    "shortDescription": "Assistant IA pour rapports et visualisation Power BI.",
+    "longDescription": "Power BI Copilot aide à créer, comprendre et améliorer des rapports analytiques dans l’écosystème Microsoft.",
+    "categories": [
+      "data-analysis",
+      "business",
+      "productivity"
+    ],
+    "tags": [
+      "data-analysis",
+      "business",
+      "enterprise"
+    ],
+    "strengths": [
+      "Fort dans Microsoft",
+      "BI",
+      "Rapports"
+    ],
+    "weaknesses": [
+      "Dépend Power BI",
+      "Moins utile hors Microsoft"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "data-analysis",
+      "presentation",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 6,
+      "versatility": 6
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_096",
+    "name": "Salesforce Einstein",
+    "slug": "salesforce-einstein",
+    "provider": "Salesforce",
+    "shortDescription": "IA intégrée à Salesforce pour CRM, ventes et service client.",
+    "longDescription": "Salesforce Einstein aide les équipes commerciales et support à générer insights, automatisations et recommandations CRM.",
+    "categories": [
+      "business",
+      "customer-support",
+      "automation"
+    ],
+    "tags": [
+      "enterprise",
+      "business",
+      "automation"
+    ],
+    "strengths": [
+      "Très fort CRM",
+      "Entreprise",
+      "Automatisation commerciale"
+    ],
+    "weaknesses": [
+      "Dépend Salesforce",
+      "Complexe et coûteux"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "advanced",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "customer-support",
+      "business-planning",
+      "automation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 5,
+      "priceValue": 5,
+      "versatility": 7
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_097",
+    "name": "Intercom Fin",
+    "slug": "intercom-fin",
+    "provider": "Intercom",
+    "shortDescription": "Agent IA pour support client.",
+    "longDescription": "Intercom Fin répond aux clients, automatise une partie du support et aide les équipes service client.",
+    "categories": [
+      "customer-support",
+      "business",
+      "automation"
+    ],
+    "tags": [
+      "customer-support",
+      "business",
+      "automation"
+    ],
+    "strengths": [
+      "Bon support client",
+      "Automatisation",
+      "Intégration Intercom"
+    ],
+    "weaknesses": [
+      "Dépend base de connaissance",
+      "Usage spécialisé"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "customer-support",
+      "automation",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 9,
+      "easeOfUse": 7,
+      "priceValue": 6,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_098",
+    "name": "Zendesk AI",
+    "slug": "zendesk-ai",
+    "provider": "Zendesk",
+    "shortDescription": "IA pour support client et helpdesk.",
+    "longDescription": "Zendesk AI aide à automatiser les réponses, analyser les tickets et améliorer l’efficacité du support client.",
+    "categories": [
+      "customer-support",
+      "business",
+      "automation"
+    ],
+    "tags": [
+      "customer-support",
+      "business",
+      "enterprise"
+    ],
+    "strengths": [
+      "Bon pour tickets support",
+      "Entreprise",
+      "Automatisation"
+    ],
+    "weaknesses": [
+      "Dépend Zendesk",
+      "Spécialisé support"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "customer-support",
+      "automation"
+    ],
+    "scores": {
+      "quality": 8,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 6,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_099",
+    "name": "Ada",
+    "slug": "ada",
+    "provider": "Ada",
+    "shortDescription": "Plateforme IA d’automatisation du service client.",
+    "longDescription": "Ada permet de créer des agents conversationnels pour automatiser le support client et améliorer les réponses utilisateurs.",
+    "categories": [
+      "customer-support",
+      "automation",
+      "business"
+    ],
+    "tags": [
+      "customer-support",
+      "automation",
+      "business"
+    ],
+    "strengths": [
+      "Automatisation support",
+      "No-code relatif",
+      "Entreprise"
+    ],
+    "weaknesses": [
+      "Spécialisé support",
+      "Dépend qualité connaissances"
+    ],
+    "pricing": {
+      "free": false,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "intermediate",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "customer-support",
+      "automation"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 7,
+      "priceValue": 6,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  },
+  {
+    "id": "ai_100",
+    "name": "Tidio AI",
+    "slug": "tidio-ai",
+    "provider": "Tidio",
+    "shortDescription": "Assistant IA pour chat client et e-commerce.",
+    "longDescription": "Tidio AI aide les sites web et e-commerces à répondre aux clients, automatiser le support et qualifier les demandes.",
+    "categories": [
+      "customer-support",
+      "business",
+      "automation"
+    ],
+    "tags": [
+      "customer-support",
+      "business",
+      "beginner-friendly"
+    ],
+    "strengths": [
+      "Simple pour PME",
+      "Chat client",
+      "E-commerce"
+    ],
+    "weaknesses": [
+      "Moins puissant pour grandes entreprises",
+      "Spécialisé support"
+    ],
+    "pricing": {
+      "free": true,
+      "paid": true,
+      "startingPriceUsdMonthly": null
+    },
+    "difficulty": "beginner",
+    "modalities": [
+      "text"
+    ],
+    "useCases": [
+      "customer-support",
+      "automation",
+      "business-planning"
+    ],
+    "scores": {
+      "quality": 7,
+      "speed": 8,
+      "easeOfUse": 8,
+      "priceValue": 7,
+      "versatility": 5
+    },
+    "lastUpdated": "2026-05-14"
+  }
+]

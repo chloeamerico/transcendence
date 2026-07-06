@@ -1,0 +1,113 @@
+import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { images } from "../components/images";
+import './Home.css';
+
+function Home() {
+  return (
+    <main className="main-container">
+      <Bloc_intro_1 />
+      <Line />
+      <Bloc_content_1 />
+      <Carrousel />
+    </main>
+  );
+}
+
+function Bloc_intro_1() {
+  const { t } = useTranslation();
+
+  return (
+    <section className="w-full max-w-[50%] p-8">
+      <div className="px-4 py-2 rounded-3xl text-dark-blue bg-light-blue font-arimo font-bold text-sm inline-flex">
+        {t('home.bloc1.conseiller')}
+      </div>
+
+      <div className="font-medium pt-5 text-[50px] font-prompt tracking-[-3px]">
+        {t('home.bloc1.gros-titre1')}{' '}
+        <span className="text-dark-blue">{t('home.bloc1.gros-titre2')}</span>{' '}
+        {t('home.bloc1.gros-titre3')}
+      </div>
+
+      <p className="pt-7 pr-18 text-[#5d6680] font-prompt text-base">
+        {t('home.bloc1.description')}
+      </p>
+
+      <div className="mt-10 flex gap-6">
+        <Link
+          to="/listing"
+          className="inline-block font-prompt text-[#ffffff] bg-dark-blue p-4 rounded-md"
+        >
+          {t('home.bloc1.button-discover')}
+        </Link>
+
+        <Link
+          to="/listing"
+          className="inline-block font-prompt p-4 border rounded-md border-[#b5b6b9] shadow-sm shadow-[#dddddd]"
+        >
+          {t('home.bloc1.button-discover')}
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+function Line() {
+  return (
+    <div className="mt-10 w-full flex justify-center">
+      <div className="w-5/6 h-px bg-[#cfcfcf]"></div>
+    </div>
+  );
+}
+
+function Bloc_content_1() {
+  const { t } = useTranslation();
+
+  return (
+    <div className="px-10 py-5 m-5 flex">
+      <h2 className="flex-1 font-prompt text-[23px] font-medium">
+        {t('home.bloc2.title-tools')}
+      </h2>
+      <Link
+        to="/listing"
+        className="font-prompt mr-20 text-dark-blue font-medium underline underline-offset-4"
+      >
+        {t('home.bloc2.view-all')}
+      </Link>
+    </div>
+  );
+}
+
+function Carrousel() {
+  return (
+    <div className="flex flex-nowrap px-10">
+      <CardChatGPT />
+    </div>
+  );
+}
+
+function CardChatGPT() {
+  const { t } = useTranslation();
+
+  return (
+    <div className="shrink-0 border p-8 w-[280px] rounded-3xl border-[#d3d3d3] shadow-sm shadow-[#dddddd] bg-white">
+      <div className="flex">
+        <img
+          src={images.chatgptLogo}
+          alt="ChatGPT"
+          className="w-13 h-13 rounded-md"
+        />
+        <div className="ml-6">
+          <p className="font-semibold text-xl">ChatGPT</p>
+          <p className="text-[#5d6680]">Open AI</p>
+        </div>
+      </div>
+
+      <div className="mt-10 inline-block px-3 py-1.5 font-semibold text-[#187c63] bg-[#beeee2] rounded-sm w-fit">
+        {t('home.carrousel.conversationnel')}
+      </div>
+    </div>
+  );
+}
+
+export default Home;

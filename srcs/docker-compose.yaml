@@ -1,0 +1,101 @@
+services:
+  nginx:
+    build: ./nginx
+    image: nginx:latest
+    container_name: nginx
+    restart: unless-stopped
+    stop_signal: SIGTERM
+    ports: 
+      - "8203:8203"
+      - "8083:8443"
+      - "8025:8025"
+    networks:
+      - transcendance_net
+    depends_on:
+      - front
+
+  front:
+    build: ./front
+    image: front:latest
+    container_name: front
+    restart: unless-stopped
+    networks:
+      - transcendance_net
+    environment:
+      VAULT_ADDR: https://vault:8200
+    depends_on:
+      - back
+    volumes:
+      - trans:/volume/
+
+  back:
+    build: ./back
+    image: back:latest
+    container_name: back
+    restart: unless-stopped
+    networks:
+      - transcendance_net
+    environment:
+      VAULT_ADDR: https://vault:8200
+    volumes:
+      - trans:/volume/
+      - prisma:/app/prisma
+    depends_on:
+      mariadb:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+
+  mailpit:
+    image: docker.io/axllent/mailpit:latest
+    container_name: mailpit
+    restart: unless-stopped
+    environment:
+      MP_TRUST_PROXY: "true"
+    networks:
+      - transcendance_net
+
+  mariadb:
+    build: ./mariadb
+    image: mariadb:latest
+    container_name: mariadb
+    restart: unless-stopped
+    networks:
+      - transcendance_net
+    environment:
+      VAULT_ADDR: https://vault:8200
+    depends_on:
+      vault:
+        condition: service_healthy
+    volumes: 
+      - db_data:/var/lib/mysql
+      - trans:/volume/
+  vault:
+    build: ./vault
+    image: vault:latest
+    container_name: vault
+    restart: unless-stopped
+    networks:
+      - transcendance_net
+    env_file:
+      - ../.env
+    environment:
+      VAULT_ADDR: https://vault:8200
+      VAULT_SKIP_VERIFY: true #pour autoriser les certificat autosigne
+    cap_add:
+      - IPC_LOCK      # empêche le swap mémoire des secrets en gros ca autorise le processus a verrouiller des block de memoire
+    volumes:
+      - vault1_data:/vault1/data
+      - vault_logs:/vault/logs
+      - trans:/volume/
+
+networks:
+  transcendance_net:
+    driver: bridge
+
+volumes:
+  trans: {}
+  vault1_data: {}
+  vault_logs: {}
+  prisma: {}
+  db_data: {}

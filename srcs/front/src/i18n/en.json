@@ -1,0 +1,274 @@
+{
+  "chloe_part": {},
+  "sideBar": {
+    "comp": "AI Comparator",
+    "courses": "Courses",
+    "games": "Games",
+    "advisor": "AI Advisor"
+  },
+  "header": {
+    "connexion": "Login",
+    "compte_connecte": "Connected account",
+    "profil": "My profile",
+    "settings": "Settings",
+    "deconnexion": "Logout"
+  },
+  "footer": {
+    "terms_of_service": "Terms of Service",
+    "privacy_policy": "Privacy Policy"
+  },
+  "home": {
+    "bloc1": {
+      "conseiller": "AI ADVISOR",
+      "gros-titre1": "Finding the right AI for",
+      "gros-titre2": " your project",
+      "gros-titre3": " is finally possible.",
+      "description": "Compare the best AI models, get personalized recommendations, and improve your skills.",
+      "button-compare": "+ Compare AI",
+      "button-play": "+ Play"
+    },
+    "bloc2": {
+      "title-tools": "Popular AI",
+      "view-all": "See more"
+    },
+    "carrousel": {
+      "conversationnel": "Conversational",
+      "analyse": "Analysis",
+      "multimodal": "Multimodal",
+      "generation_dimage": "Image generation"
+    }
+  },
+  "connexion": {
+    "signup_page": {
+      "creer_compte": "Create an account",
+      "signup": "Sign up",
+      "firstname": "First name",
+      "lastname": "Last name",
+      "username": "Username",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Register",
+      "or": "or",
+      "google": "Continue with Google",
+      "github": "Continue with Github",
+      "ft": "Continue with 42",
+      "deja-inscrit": "Already have an account?",
+      "login": "Log in",
+      "email_format": "Invalid email format"
+    },
+    "login_page": {
+      "welcome_back": "Welcome back!",
+      "login": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "or": "or",
+      "google": "Continue with Google",
+      "github": "Continue with Github",
+      "ft": "Continue with 42",
+      "pas_de_compte": "Don't have an account?",
+      "signup": "Sign up"
+    },
+    "error_messages": {
+      "not_email": "Enter a valid email address",
+      "user_non_existent": "User does not exist",
+      "wrong_password": "Incorrect password",
+      "missing_data": "Missing data",
+      "technical_error": "A technical error occurred.",
+      "email_exists": "Email already exists.",
+      "server_error": "A server error occurred."
+    }
+  },
+  "profil": {
+    "loading": "Loading profile...",
+    "hello": "Hi",
+    "modif": "Edit my profile",
+    "reprendre_cours": "RESUME LEARNING",
+    "detail_dernier_cours": "You stopped at",
+    "bientot_fini": "Only a few lessons left to finish the program!",
+    "finished": "Completed courses",
+    "minutes": "min remaining",
+    "reprendre_cours2": "Resume course",
+    "Progression": "PROGRESSION",
+    "ur_points": "Your points",
+    "top": "You are in the top",
+    "apprenants": "of learners!",
+    "niveau": "Level",
+    "xp_restant": "XP before the next level"
+  },
+  "settings": {
+    "loading": "Loading...",
+    "compte": "ACCOUNT MANAGEMENT",
+    "parametres": "Account settings",
+    "description": "Find all the essential settings for your account here: personal information and API key management.",
+    "info": "Personal information",
+    "api": "API Key",
+    "delete_account": "Delete account",
+    "profil": {
+      "profil": "Profile",
+      "description_info": "Update your profile information.",
+      "mdp_diff": "Passwords do not match.",
+      "new_password": "New password",
+      "confirm_password": "Confirm password"
+    },
+    "api_part": {
+      "api_key": "Manage your API key",
+      "generate_api_key": "Generate an API key",
+      "regenerate_api_key": "Regenerate an API key",
+      "no_api_key": "You don't have an API key yet. Click the button above to generate one.",
+      "doc": "documentation"
+    },
+    "popUp": {
+      "message": "An email has been sent. Please confirm at",
+      "warning": "This action is irreversible."
+    }
+  },
+  "laurent_part": {},
+  "listing": {
+    "header": {
+      "title": "AI Comparator",
+      "sub_title": "Add AI tools to compare their strengths"
+    },
+    "bottons": {
+      "categories": "All categories",
+      "go_to": "Go to comparison",
+      "tri_0": "Sort by: Best ratings",
+      "tri_1": "Alphabetical order",
+      "Prix": "Price",
+      "Gratuit": "Free",
+      "Payant": "Paid"
+    },
+    "search": "Search an AI",
+    "detail": {
+      "Details": "Details",
+      "Forces": "Strengths",
+      "Faiblesses": "Weaknesses",
+      "Utilisation": "Usage",
+      "Modalites": "Features",
+      "go_to_site": "Go to website"
+    }
+  },
+  "comparaisonView": {
+    "header": {
+      "title": "AI Comparator",
+      "sub_title": "Compare selected AIs side by side"
+    },
+    "bottons": {
+      "goBack": "Back to list",
+      "free_all": "Free all"
+    },
+    "type_note": {
+      "note_globale": "Overall rating",
+      "qualite_reponses": "Response quality",
+      "rapidite": "Speed",
+      "facilite_utilisation": "Ease of use",
+      "qualite_prix": "Value for money",
+      "adaptabilite": "Adaptability",
+      "prix": "Price"
+    }
+  },
+  "games": {
+    "over_title": "Play & Learn",
+    "title": "AI Games",
+    "tic_tac": {
+      "dire": "You play X. The AI plays O.",
+      "lvl": {
+        "easy": "Easy AI",
+        "mid": "Medium AI",
+        "hard": "Hard AI"
+      },
+      "start": {
+        "you": "You start",
+        "ai": "AI starts",
+        "ran": "Random"
+      },
+      "end": {
+        "win": "Winner",
+        "draw": "Draw"
+      },
+      "restart_btn": "Restart"
+    },
+    "quiz": {
+      "question": "Question",
+      "levels": {
+        "all": "All",
+        "Easy": "Easy",
+        "Medium": "Medium",
+        "Hard": "Hard"
+      },
+      "chapters": "All chapters",
+      "answer": {
+        "Correct": "Correct",
+        "Wrong": "Wrong"
+      },
+      "Answer": "Answer",
+      "Next_question": "Next question"
+    },
+    "prompts": {
+      "title": "Prompt Judge",
+      "good": "Good prompt",
+      "bad": "Bad prompt",
+      "next": "Next prompt",
+      "good_a": "Good answer",
+      "bad_a": "Bad answer"
+    }
+  },
+  "thoma_part": {},
+  "404": {
+    "error": "404 Error",
+    "page": "Page not found",
+    "explication": "The page you are looking for does not exist or has been moved.",
+    "home": "Back to home",
+    "outils": "Discover tools"
+  },
+  "advisor": {
+    "titre": "What's new today?",
+    "input_placeholder": "Send a message...",
+    "description": "Find the right AI for your project. Describe your idea, need, or goal, and our assistant will recommend the most relevant AI tools for every step of your project.",
+    "api_key": {
+      "error": "Tokens exhausted"
+    }
+  },
+  "courses": {
+    "objectives": {
+      "key": "objective",
+      "title": "What you will learn"
+    },
+    "lesson": {
+      "key": "course",
+      "title": "Chapter content"
+    },
+    "prompts": {
+      "key": "prompts",
+      "title": "Prompt templates"
+    },
+    "example": {
+      "key": "example",
+      "title": "Good vs bad prompt",
+      "bad": "Bad prompt",
+      "good": "Good prompt"
+    },
+    "exercises": {
+      "key": "exercises",
+      "title": "Practice"
+    },
+    "keyTakeaways": {
+      "key": "key",
+      "title": "Remember"
+    },
+    "commonMistakes": {
+      "key": "mistakes",
+      "title": "Things to avoid"
+    },
+    "redirect": {
+      "chapter": "intro",
+      "objectif": "objective",
+      "cours": "course",
+      "prompt": "prompt",
+      "exemple": "example",
+      "tain": "practice",
+      "remember": "remember",
+      "error": "things to avoid"
+    }
+  }
+}

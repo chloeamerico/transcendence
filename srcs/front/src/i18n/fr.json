@@ -1,0 +1,293 @@
+{
+    "chloe_part": {},
+    "sideBar": {
+        "comp": "Comparateur IA",
+        "courses": "Cours",
+        "games": "jeux",
+        "advisor": "AI Advisor"
+    },
+    "header": {
+        "connexion" : "Connexion",
+        "compte_connecte" : "Compte connecté",
+        "profil" : "Mon profil",
+        "settings" : "Paramètres",
+        "deconnexion" : "Déconnexion"
+    },
+
+    "footer" : {
+        "terms_of_service" : "Conditions générales d'utilisation",
+        "privacy_policy" : "Politique de confidentialité"
+    },
+
+
+    "home" : {
+        "bloc1" : {
+            "conseiller" : "CONSEILLER IA",
+            "gros-titre1" : "Trouver la bonne IA pour",
+            "gros-titre2" : " votre projet",
+            "gros-titre3" : " est enfin possible.",
+            "description" : "Comparez les meilleurs models IA, obtenez des recommandations personnalisées et améliorez vos compétences.",
+            "button-compare" : "+ Comparez les IA",
+            "button-play" : "+ Jouez" 
+
+        },
+        
+        "bloc2" : {
+            "title-tools" : "IA populaires",
+            "view-all" : "Voir plus"
+        },
+
+        "carrousel" : {
+            "conversationnel" : "Conversationnel",
+            "analyse" : "Analyse",
+            "multimodal" : "Multimodal",
+            "generation_dimage" : "generation d'image"
+        }
+    },
+
+    "connexion" : {
+
+        "signup_page": {
+            "creer_compte" : "Créer un compte", 
+            "signup" : "Sign up",
+            "firstname" : "Prénom",
+            "lastname" : "Nom",
+            "username" : "Nom d'utilisateur",
+            "email" : "Email",
+            "password" : "Mot de passe",
+            "submit" : "S'inscrire",
+            "or" : "ou",
+            "google" : "Continuer avec Google",
+            "github" : "Continuer avec Github",
+            "ft" : "Continuer avec 42",
+            "deja-inscrit" : "Tu as déjà un compte ?",
+            "login" : "Log in",
+            "email_format": "Mauvais format email"
+        },
+
+        "login_page" : {
+            "welcome_back" : "Content de te revoir !",
+            "login" : "Login",
+            "email" : "Email",
+            "password" : "Mot de passe",
+            "submit" : "Se connecter",
+            "or" : "ou",
+            "google" : "Continuer avec Google",
+            "github" : "Continuer avec Github",
+            "ft" : "Continuer avec 42",
+            "pas_de_compte" : "Pas de compte ?",
+            "signup" : "S'inscrire"
+        },
+
+        "error_messages" : {
+            "not_email": "Etree une vrai adresse mail",
+            "user_non_existent": "Utilisateur inexistant",
+            "wrong_password": "Mot de passe incorrect",
+            "missing_data": "Données manquantes",
+            "technical_error" : "Une erreur technique est survenue.",
+            "email_exists" : "L'email existe déjà.",
+            "server_error" : "Une erreur serveur est survenue."
+        }
+    },
+
+    "profil" : {
+        "loading" : "Chargement du profil...",
+        "hello" :"Salut",
+        "modif" : "Modifier mon profil",
+        "reprendre_cours" : "REPRENDRE L'APPRENTISSAGE",
+        "detail_dernier_cours" : "Vous vous êtes arrêté au",
+        "bientot_fini" : "Plus que quelques leçons pour derminer le programme !",
+        "finished" : "Cours terminés",
+        "minutes" : "min restantes",
+        "reprendre_cours2" : "Reprendre le cours",
+
+        "Progression" : "PROGRESSION",
+        "ur_points" : "Vos points",
+        "top" : "Vous êtes dans le top",
+        "apprenants" : "des apprenants !",
+        "niveau" : "Niveau",
+        "xp_restant" : "XP avant le Niveau suivant"
+    },
+
+    "settings": {
+
+        "loading" : "Chargement...",
+        "compte" : "GESTION DU COMPTE",
+        "parametres" : "Paramètres du compte",
+        "description" : "Retrouvez ici tous les réglages essentiels de votre compte : informations personnelles et gestion de votre clé API.",
+        "info" : "Informations personnelles",
+        "api" : "Clé API",
+        "delete_account": "Supprimer le compte",
+
+        "profil" : {
+            "profil": "Profil",
+            "description_info": "Mettez à jour les informations de votre profil.",
+            "mdp_diff": "Les mots de passe ne sont pas identiques.",
+
+            "new_password" : "Nouveau mot de passe",
+            "confirm_password" : "Confirmer le mot de passe"
+        },
+
+        "api_part" : {
+            "api_key" : "Gérez votre clé API",
+            "generate_api_key" : "Générer une clé API",
+            "regenerate_api_key" : "Regénérer une clé API",
+            "no_api_key" : "Vous n'avez pas encore de clé API. Cliquez sur le bouton ci-dessus pour en générer une.",
+            "doc": "documentation"
+        },
+
+        "popUp": {
+            "message": "Un email a ete envoye. Veuillez confirmer sur",
+            "warning": "Cette action est irréversible."
+        }
+    },
+
+    "laurent_part": {},
+    "listing": {
+        "header": {
+            "title": " Comparateur d'IA",
+            "sub_title": " AJouter des ia pour comparer leurs forces"
+        },
+        "bottons": {
+            "categories": " Toutes les categories ",
+            "go_to": "Aller a la comparaison",
+            "tri_0": " Trie par : Meilleure notes", 
+            "tri_1": "Ordre alphabetique",
+            "Prix":  " Prix ",
+            "Gratuit": " Gratuit ", 
+            "Payant": " Payant "
+        },
+        "search": " Rechercher une ia",
+        "detail": {
+            "Details": "Details",
+            "Forces":"Forces",
+            "Faiblesses": " Faiblesses ",
+            "Utilisation": " utilisation ",
+            "Modalites": " modalites ",
+            "go_to_site": " Aller sur le site "
+        }
+    },
+    "comparaisonView": {
+        "header": {
+            "title": " Comparteur IA ",
+            "sub_title": " comparez les ia selectionnes cote a cote "
+        },
+        "bottons": {
+            "goBack": " retour a la liste",
+            "free_all": " Free all "
+        },
+        "type_note": {
+            "note_globale": " note globale ",
+            "qualite_reponses": " qualite des reponses",
+            "rapidite": "rapidite",
+            "facilite_utilisation": " facilite d utilisation ",
+            "qualite_prix": " rapport qualite/prix ",
+            "adaptabilite": " adaptabilite ",
+            "prix": " prix "
+        }
+    },
+    "games": {
+      "over_title": "Jouer & Apprendre",
+      "title": "Jeux IA",
+      "tic_tac": {
+        "dire": "Vous jouez X. L'IA joue O.",
+        "lvl": {
+          "easy": "IA Facile",
+          "mid": "IA Moyenne",
+          "hard": "IA Difficile"
+        },
+        "start": {
+          "you": "Vous commencez",
+          "ai": "L'IA commence",
+          "ran": "Aléatoire"
+        },
+        "end": {
+          "win": "Gagnant",
+          "draw": "Match nul"
+        },
+        "restart_btn": "Recommencer"
+      },
+      "quiz": {
+        "question": "Question",
+        "levels": {
+          "all": "Tous",
+          "Easy": "Facile",
+          "Medium": "Moyen",
+          "Hard": "Difficile"
+        },
+        "chapters": "Tous les chapitres",
+        "answer": {
+          "Correct": "Correct",
+          "Wrong": "Faux"
+        },
+        "Answer": "Réponse",
+        "Next_question": "Question suivante"
+        },    
+        "prompts": {
+            "title": "Juge de prompt",
+            "good": "Bon prompt",
+            "bad": "Mauvais prompt",
+            "next": "Prompt suivant",
+            "good_a": "Bonne réponse",
+            "bad_a": "Mauvaise réponse"
+        } 
+    },
+    "thoma_part" : {},
+    "404": {
+        "error": "Erreur 404",
+        "page": "Page introuvable",
+        "explication": "La page que vous cherchez n'existe pas ou a été déplacée.",
+        "home": "Retour à l'accueil",
+        "outils": "Découvrir les outils"
+    },
+    "advisor"  : {
+        "titre": "Quoi de neuf ajd?",
+        "input_placeholder" : "Envoyer un message...",
+        "description": "Trouvez l’IA adaptée à votre projet. Décrivez votre idée, votre besoin ou votre objectif, et notre assistant vous recommandera les outils d’intelligence artificielle les plus pertinents pour chaque étape de votre projet.",
+        "api_key": {
+            "error": "Tokens épuisés"
+        }
+    },
+    "courses": {
+        "objectives": {
+            "key": "objectif",
+            "title": "Ce que vous apprendrez"
+        },
+        "lesson": {
+            "key": "cours",
+            "title": "Contenu du chapitre"
+        },
+        "prompts": {
+            "key": "pormpts",
+            "title": "prompt templates"
+        },
+        "example": {
+            "key": "example",
+            "title": "bon vs mauvais prompt",
+            "bad": "mauvais prompt",
+            "good": "bon prompt"
+        },
+        "exercises": {
+            "key": "exercices",
+            "title": "entraine toi"
+        },
+        "keyTakeaways": {
+            "key": "key",
+            "title": "rappele toi"
+        },
+        "commonMistakes": {
+            "key": "erreures",
+            "title": "a ne pas faire"
+        },
+        "redirect": {
+            "chapter": "intro",
+            "objectif": "objectif",
+            "cours": "cours",
+            "prompt": "prompt",
+            "exemple": "exemple",
+            "tain": "entraine toi",
+            "remember": "rappele toi",
+            "error": "a ne pas faire"
+        }
+    }
+}

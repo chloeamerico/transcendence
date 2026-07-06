@@ -1,0 +1,625 @@
+[
+  {
+    "id": "chapter-1",
+    "title": "Understanding AI: what it can and cannot do",
+    "level": "beginner",
+    "estimatedMinutes": 90,
+    "objectives": [
+      "Understand how modern AI systems work",
+      "Identify the main categories of AI tools",
+      "Recognize the strengths and weaknesses of AI",
+      "Understand hallucinations and false confidence",
+      "Learn responsible and professional AI usage"
+    ],
+    "intro": "Artificial Intelligence is one of the most transformative technologies of modern history. AI tools can generate text, create visuals, write code, summarize information, automate repetitive tasks and accelerate creativity. However, AI is not magic and it is not a replacement for human judgment. Understanding both the capabilities and limitations of AI is essential for using it effectively. The goal of this chapter is to build a realistic understanding of what AI actually does, how it works in practice and where human oversight remains critical.",
+    "sections": [
+      {
+        "title": "1. What AI actually is",
+        "content": "Modern AI systems are prediction engines trained on massive amounts of data. They analyze patterns from books, websites, code repositories, conversations, images and other sources to generate likely outputs based on prompts. AI does not think, feel or understand reality like humans do. Instead, it predicts what sequence of words, pixels or actions is most statistically probable based on context. This distinction is extremely important because many beginners mistakenly believe AI has human reasoning or consciousness. In reality, AI systems simulate intelligence through pattern recognition and probability."
+      },
+      {
+        "title": "2. The evolution of AI tools",
+        "content": "AI evolved from simple automation systems into advanced generative systems capable of creating content. Earlier AI systems focused on narrow tasks such as recommendation algorithms or spam filters. Modern generative AI models can produce essays, business plans, software code, marketing campaigns, videos and illustrations. This evolution has transformed AI from a background technology into a direct productivity tool accessible to everyone."
+      },
+      {
+        "title": "3. Main categories of AI",
+        "content": "There are several categories of AI tools. Text generation AI helps with writing, summarization, brainstorming and communication. Coding AI accelerates software development and debugging. Visual AI generates images, branding assets and designs. Audio AI can generate voices, music and podcasts. Video AI can automate editing and content creation. Automation AI connects systems and executes repetitive workflows. Each category specializes in different types of tasks and understanding these categories helps users choose the right tool for the right problem."
+      },
+      {
+        "title": "4. What AI is extremely good at",
+        "content": "AI performs extremely well when the task involves structure, patterns or repetition. It can summarize long texts in seconds, generate first drafts, organize information, create templates, classify ideas and explain concepts quickly. AI is also highly effective at accelerating workflows because it reduces the time required for repetitive cognitive tasks. Many professionals use AI to save hours every week on writing, analysis, coding and documentation."
+      },
+      {
+        "title": "5. What AI struggles with",
+        "content": "AI struggles with true understanding, deep reasoning and real-world awareness. It may misunderstand ambiguous instructions, invent facts or generate outputs that sound convincing but are inaccurate. AI often lacks context about recent events, emotional nuance and practical business constraints. It can also fail silently by producing wrong answers with high confidence. Users must understand that fluent language does not guarantee correctness."
+      },
+      {
+        "title": "6. Hallucinations and misinformation",
+        "content": "One of the most important limitations of AI is hallucination. A hallucination occurs when an AI generates false or fabricated information presented as truth. This may include fake statistics, invented studies, nonexistent laws, incorrect code or imaginary references. Hallucinations happen because AI predicts likely outputs rather than verifying truth. Beginners often trust confident answers automatically, which can lead to dangerous mistakes in business, education, law, finance or medicine."
+      },
+      {
+        "title": "7. Human judgment and verification",
+        "content": "Professional AI usage always includes human verification. AI should be viewed as a collaborator or assistant, not an unquestionable authority. Users should verify facts, statistics, code outputs, financial information and legal claims before acting on them. Strong AI users develop critical thinking habits and actively challenge AI-generated answers instead of accepting them blindly."
+      },
+      {
+        "title": "8. The future of AI-assisted work",
+        "content": "The future of work will likely involve humans and AI collaborating together. AI will automate repetitive tasks and accelerate knowledge work, while humans focus on strategy, creativity, decision-making and ethics. Professionals who learn how to work effectively with AI will gain major productivity advantages across industries."
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "The AI Verification Framework",
+        "steps": [
+          "Verify factual claims",
+          "Verify sources and references",
+          "Verify numerical information",
+          "Test generated code",
+          "Review outputs critically before publishing"
+        ]
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "AI explanation prompt",
+        "template": "Explain how AI works to a beginner. Include practical examples, strengths, weaknesses, hallucination risks and professional use cases."
+      },
+      {
+        "name": "Critical thinking prompt",
+        "template": "Review your answer and identify which claims could be uncertain, outdated or require external verification."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Tell me about AI.",
+        "good": "Explain how modern AI systems work for a beginner. Include categories of AI tools, practical use cases, limitations and 5 major risks.",
+        "why": "The improved prompt defines audience, structure and depth."
+      }
+    ],
+    "commonMistakes": [
+      "Trusting AI blindly",
+      "Assuming AI understands reality",
+      "Using AI outputs without verification",
+      "Confusing confidence with accuracy",
+      "Ignoring hallucination risks"
+    ],
+    "exercises": [
+      "List 10 repetitive tasks AI could automate.",
+      "Identify 5 examples of hallucination risks.",
+      "Compare human strengths versus AI strengths.",
+      "Write a prompt asking AI to explain a difficult concept simply."
+    ],
+    "keyTakeaways": [
+      "AI is a prediction system, not human intelligence.",
+      "AI accelerates productivity but requires oversight.",
+      "Hallucinations are a critical limitation.",
+      "Verification and critical thinking remain essential."
+    ]
+  },
+  {
+    "id": "chapter-2",
+    "title": "Prompt engineering: mastering AI communication",
+    "level": "beginner",
+    "estimatedMinutes": 100,
+    "objectives": [
+      "Understand why prompts matter",
+      "Learn advanced prompt frameworks",
+      "Improve AI output quality",
+      "Master iterative prompting",
+      "Build reusable prompting systems"
+    ],
+    "intro": "Prompt engineering is the art of communicating effectively with AI systems. The same AI model can produce either weak or exceptional outputs depending on the clarity and structure of the prompt. Learning how to guide AI correctly is one of the highest leverage skills in the AI era because it directly improves productivity, quality and consistency.",
+    "sections": [
+      {
+        "title": "1. Why prompting changes everything",
+        "content": "AI systems depend entirely on instructions and context. A vague request usually produces vague outputs while a structured request generates targeted and useful results. Prompt engineering is not about tricks. It is about reducing ambiguity and guiding the AI clearly toward the desired outcome."
+      },
+      {
+        "title": "2. The psychology of AI prompting",
+        "content": "AI responds to context and patterns. When prompts define roles, objectives, audiences and formats clearly, the AI can infer expectations more accurately. Prompting works best when users think like communicators rather than simply typing random questions."
+      },
+      {
+        "title": "3. The RTFCC framework",
+        "content": "One of the most powerful prompt structures is ROLE + TASK + FORMAT + CONTEXT + CONSTRAINTS. The role defines expertise, the task defines the objective, the format defines structure, the context improves relevance and the constraints define limits."
+      },
+      {
+        "title": "4. Defining strong roles",
+        "content": "Roles shape the perspective of the answer. For example, asking AI to behave like a senior software architect produces very different results than asking it to behave like a beginner teacher. Roles help align the style, vocabulary and reasoning depth."
+      },
+      {
+        "title": "5. Creating precise tasks",
+        "content": "Strong prompts define one clear objective at a time. Good tasks include summarize, compare, explain, generate, optimize, rewrite or analyze. The more precise the task, the better the output quality."
+      },
+      {
+        "title": "6. Controlling output formats",
+        "content": "Specifying formats makes AI outputs easier to use directly. Professional formats include tables, bullet points, JSON structures, reports, email templates, scripts, slide outlines and checklists."
+      },
+      {
+        "title": "7. Adding business context",
+        "content": "Context dramatically improves relevance. Important context may include audience, industry, experience level, project goals, business constraints, technical stack or communication tone."
+      },
+      {
+        "title": "8. Using constraints effectively",
+        "content": "Constraints reduce unwanted outputs and improve focus. Examples include maximum word count, tone requirements, technical limitations, audience restrictions or style guidelines."
+      },
+      {
+        "title": "9. Iterative prompting",
+        "content": "The first AI answer is rarely perfect. Professionals improve outputs through iterative refinement by requesting examples, simplification, deeper analysis, stronger structure or alternative approaches."
+      },
+      {
+        "title": "10. Advanced prompting techniques",
+        "content": "Advanced methods include prompt chaining, few-shot prompting, self-critique prompting, role stacking and meta prompting. These techniques increase consistency and depth in complex workflows."
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "RTFCC Prompt Framework",
+        "steps": [
+          "Role",
+          "Task",
+          "Format",
+          "Context",
+          "Constraints"
+        ]
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Universal professional prompt",
+        "template": "You are [role]. Your task is to [task]. Context: [context]. Format: [format]. Constraints: [constraints]."
+      },
+      {
+        "name": "Prompt improvement prompt",
+        "template": "Improve this prompt by making it more specific, structured and professional."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Write email.",
+        "good": "Write a concise professional email to a recruiter requesting interview details. Keep it under 120 words. Tone: confident and polite.",
+        "why": "The improved prompt defines audience, objective, length and tone."
+      }
+    ],
+    "commonMistakes": [
+      "Giving vague instructions",
+      "No output format",
+      "No context",
+      "Combining too many tasks",
+      "Ignoring constraints"
+    ],
+    "exercises": [
+      "Rewrite weak prompts using the RTFCC framework.",
+      "Build a prompt chain for creating a blog article.",
+      "Ask AI to critique and improve one of your prompts."
+    ],
+    "keyTakeaways": [
+      "Prompt quality determines output quality.",
+      "Structured prompts dramatically improve reliability.",
+      "Professional prompting is iterative.",
+      "Context and constraints matter."
+    ]
+  },
+  {
+    "id": "chapter-3",
+    "title": "Using AI for writing, emails and summaries",
+    "level": "beginner",
+    "estimatedMinutes": 25,
+    "objectives": [
+      "Use AI to write better texts",
+      "Control tone and audience",
+      "Summarize documents effectively",
+      "Avoid generic AI writing"
+    ],
+    "intro": "AI is excellent for writing first drafts, improving clarity, changing tone and summarizing content. But the user must guide it precisely.",
+    "sections": [
+      {
+        "title": "1. Writing with AI",
+        "content": "AI can generate emails, summaries, reports, articles, messages, social posts and explanations. The best use is not to copy blindly, but to use AI as a drafting partner."
+      },
+      {
+        "title": "2. Tone control",
+        "content": "Tone changes everything. You can ask for a formal, friendly, concise, persuasive, neutral, warm or direct tone."
+      },
+      {
+        "title": "3. Audience",
+        "content": "An answer for a beginner is not the same as an answer for an expert. Always specify who will read the text."
+      },
+      {
+        "title": "4. Summaries",
+        "content": "For summaries, specify length and format: 5 bullet points, executive summary, action items, key risks, or table."
+      },
+      {
+        "title": "5. Rewriting",
+        "content": "When improving existing text, ask AI to preserve your meaning while changing clarity, tone, structure or length."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Professional email",
+        "template": "Write a [tone] email to [recipient] about [topic]. Context: [context]. Maximum [number] words."
+      },
+      {
+        "name": "Summary",
+        "template": "Summarize this text into [number] bullet points. Add 3 key takeaways and 3 action items."
+      },
+      {
+        "name": "Rewrite",
+        "template": "Rewrite this text to be clearer and more professional. Preserve the meaning. Maximum [number] words."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Make this better.",
+        "good": "Rewrite this message to make it more polite and professional, while keeping it short and friendly.",
+        "why": "The good prompt explains what 'better' means."
+      }
+    ],
+    "commonMistakes": [
+      "Not specifying tone",
+      "Not specifying audience",
+      "Asking for a summary without length",
+      "Using generic AI text without personalization"
+    ],
+    "exercises": [
+      "Write a prompt to turn a rough WhatsApp message into a professional email.",
+      "Write a prompt to summarize an article for a busy manager.",
+      "Write a prompt to make a text shorter without losing meaning."
+    ],
+    "keyTakeaways": [
+      "Tone, audience and format are critical.",
+      "AI is excellent for drafts and rewrites.",
+      "Always review before sending."
+    ]
+  },
+  {
+    "id": "chapter-4",
+    "title": "Using AI for coding, debugging and scripts",
+    "level": "intermediate",
+    "estimatedMinutes": 35,
+    "objectives": [
+      "Use AI to generate scripts",
+      "Debug more effectively",
+      "Ask for tests and edge cases",
+      "Avoid blindly copying generated code"
+    ],
+    "intro": "AI can accelerate coding, but code must be understood and tested. Good coding prompts need inputs, outputs and constraints.",
+    "sections": [
+      {
+        "title": "1. What AI can do for code",
+        "content": "AI can write functions, explain code, debug errors, generate tests, refactor, translate logic between languages and create scripts."
+      },
+      {
+        "title": "2. Good coding prompt structure",
+        "content": "Include language, goal, input, output, constraints, dependencies, edge cases and expected behavior."
+      },
+      {
+        "title": "3. Debugging",
+        "content": "A good debugging prompt includes the error message, the code, what you expected and what actually happened."
+      },
+      {
+        "title": "4. Testing",
+        "content": "Generated code should be tested with normal cases, edge cases and invalid inputs."
+      },
+      {
+        "title": "5. Security",
+        "content": "AI can generate unsafe code. Check authentication, input validation, secrets, API keys and file access."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Generate script",
+        "template": "Write a [language] script that [goal]. Input: [input]. Output: [output]. Constraints: [constraints]. Add comments and explain how to run it."
+      },
+      {
+        "name": "Debug code",
+        "template": "Here is my error: [error]. Here is my code: [code]. Expected behavior: [expected]. Actual behavior: [actual]. Explain the bug and fix it."
+      },
+      {
+        "name": "Test generation",
+        "template": "Generate test cases for this function, including normal cases, edge cases and invalid inputs."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Fix my code.",
+        "good": "I get this error in Node.js: [error]. Here is the function: [code]. Expected output: [output]. Explain the cause and give a corrected version.",
+        "why": "The good prompt gives the AI enough context to reason."
+      }
+    ],
+    "commonMistakes": [
+      "Copying code without understanding it",
+      "Not testing edge cases",
+      "Not giving the error message",
+      "Ignoring project constraints"
+    ],
+    "exercises": [
+      "Write a prompt to generate a JSON validator.",
+      "Write a prompt to debug a Node.js import error.",
+      "Ask AI to explain a function line by line."
+    ],
+    "keyTakeaways": [
+      "Code prompts need precise inputs and outputs.",
+      "Always test generated code.",
+      "AI is a coding assistant, not a replacement for understanding."
+    ]
+  },
+  {
+    "id": "chapter-5",
+    "title": "Using AI for research and fact-checking",
+    "level": "intermediate",
+    "estimatedMinutes": 30,
+    "objectives": [
+      "Use AI for research exploration",
+      "Detect hallucinations",
+      "Ask for verification",
+      "Separate facts from opinions"
+    ],
+    "intro": "AI is useful to explore a topic quickly, but research requires verification. This is especially true for recent or high-stakes information.",
+    "sections": [
+      {
+        "title": "1. Research exploration",
+        "content": "AI can explain a topic, identify key concepts, compare viewpoints and summarize documents."
+      },
+      {
+        "title": "2. Hallucinations",
+        "content": "A hallucination is a false answer presented confidently. AI can invent sources, statistics, names, dates or laws."
+      },
+      {
+        "title": "3. Source awareness",
+        "content": "Ask AI to mention what should be verified and which type of source is appropriate: official documentation, academic paper, legal source, company website or reliable news."
+      },
+      {
+        "title": "4. Fact vs opinion",
+        "content": "Ask AI to separate confirmed facts, assumptions, opinions and recommendations."
+      },
+      {
+        "title": "5. Verification workflow",
+        "content": "Use AI for overview, extract claims, verify key claims, then ask AI to update the answer."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Research overview",
+        "template": "Give me an overview of [topic]. Separate facts, assumptions and opinions. List the claims that should be verified."
+      },
+      {
+        "name": "Fact-check",
+        "template": "For each claim below, tell me if it is factual, uncertain, opinion-based or needs verification."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "What is the best AI tool?",
+        "good": "Compare 5 AI tools for research. Include strengths, weaknesses, source reliability and ideal user profile.",
+        "why": "The good prompt defines comparison criteria."
+      }
+    ],
+    "commonMistakes": [
+      "Trusting invented sources",
+      "Not checking dates",
+      "Mixing facts and opinions",
+      "Using AI alone for high-stakes decisions"
+    ],
+    "exercises": [
+      "Write a prompt to verify statistics.",
+      "Ask AI to separate facts and assumptions in a paragraph.",
+      "Create a research workflow for a presentation."
+    ],
+    "keyTakeaways": [
+      "AI is great for exploration, not final truth.",
+      "Recent or high-stakes claims must be verified.",
+      "Separate facts from opinions."
+    ]
+  },
+  {
+    "id": "chapter-6",
+    "title": "Generating visuals, graphs and presentations with AI",
+    "level": "intermediate",
+    "estimatedMinutes": 35,
+    "objectives": [
+      "Write strong image prompts",
+      "Use AI for graphs and data visualization",
+      "Create better presentations",
+      "Review visual outputs critically"
+    ],
+    "intro": "AI can help generate images, slides, charts and visual concepts. Good visual outputs require precise instructions.",
+    "sections": [
+      {
+        "title": "1. Image prompt structure",
+        "content": "A strong image prompt includes subject, style, composition, colors, lighting, camera angle and constraints."
+      },
+      {
+        "title": "2. Visual style",
+        "content": "Examples of visual styles: modern flat design, premium SaaS, photorealistic, cinematic, minimalist, 3D render, editorial illustration."
+      },
+      {
+        "title": "3. Graphs and charts",
+        "content": "Use bar charts for comparison, line charts for trends, scatter plots for relationships and tables for precise values."
+      },
+      {
+        "title": "4. Presentations",
+        "content": "A presentation prompt should include audience, objective, number of slides, tone, key messages and visual style."
+      },
+      {
+        "title": "5. Review visual output",
+        "content": "Check text inside images, data accuracy, brand consistency, chart readability and whether the visual supports the message."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Image generation",
+        "template": "Create an image of [subject]. Style: [style]. Composition: [composition]. Colors: [colors]. Mood: [mood]. Avoid: [constraints]."
+      },
+      {
+        "name": "Chart recommendation",
+        "template": "Given this data, recommend the best chart type. Explain why and warn about possible misleading visualizations."
+      },
+      {
+        "name": "Presentation outline",
+        "template": "Create a [number]-slide presentation for [audience] about [topic]. For each slide, give title, key message, 3 bullets and visual idea."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Make image AI.",
+        "good": "Create a modern flat illustration of a student using AI tools on a laptop, blue and white palette, clean SaaS style, educational platform hero image.",
+        "why": "The good prompt defines subject, style, colors and purpose."
+      }
+    ],
+    "commonMistakes": [
+      "Not specifying style",
+      "Using the wrong chart type",
+      "Trusting chart output without checking data",
+      "Making slides too text-heavy"
+    ],
+    "exercises": [
+      "Write a prompt for an AI education homepage visual.",
+      "Ask AI to choose the best chart for comparing 5 tools.",
+      "Create a 7-slide outline for a course on prompt engineering."
+    ],
+    "keyTakeaways": [
+      "Visual prompts need detailed direction.",
+      "Charts must match the data story.",
+      "Slides need audience, message and structure."
+    ]
+  },
+  {
+    "id": "chapter-7",
+    "title": "Evaluating AI answers like a professional",
+    "level": "intermediate",
+    "estimatedMinutes": 30,
+    "objectives": [
+      "Evaluate AI answer quality",
+      "Detect weak answers",
+      "Use follow-up prompts",
+      "Build a verification habit"
+    ],
+    "intro": "A professional AI user does not only ask questions. They evaluate, challenge and improve the answer.",
+    "sections": [
+      {
+        "title": "1. Quality criteria",
+        "content": "A good answer is relevant, accurate, specific, structured, adapted to the audience and honest about uncertainty."
+      },
+      {
+        "title": "2. Red flags",
+        "content": "Red flags include vague claims, no examples, fake confidence, missing constraints, unclear logic and unsupported facts."
+      },
+      {
+        "title": "3. Follow-up prompts",
+        "content": "Use follow-ups like: add examples, simplify, explain step by step, compare alternatives, identify risks, add limitations."
+      },
+      {
+        "title": "4. Evaluation checklist",
+        "content": "Ask: Does it answer the question? Is it specific? Are facts verifiable? Is the format correct? Are limitations mentioned?"
+      },
+      {
+        "title": "5. Professional use",
+        "content": "Before using AI output professionally, review and adapt it. AI can draft, but you are responsible for final quality."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Critique answer",
+        "template": "Review this answer. Identify weaknesses, missing context, unsupported claims and possible improvements."
+      },
+      {
+        "name": "Improve answer",
+        "template": "Rewrite this answer to be more precise, better structured and supported by examples."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Looks good, I will use it.",
+        "good": "Before using this, check whether it answers the question, includes examples and avoids unsupported claims.",
+        "why": "The good approach includes quality control."
+      }
+    ],
+    "commonMistakes": [
+      "Confusing confidence with correctness",
+      "Not asking follow-up questions",
+      "Ignoring missing context",
+      "Using vague answers professionally"
+    ],
+    "exercises": [
+      "Rate an AI answer on relevance, accuracy, clarity and usefulness.",
+      "Write 3 follow-up prompts to improve a weak answer.",
+      "Ask AI to list what could be wrong in its own answer."
+    ],
+    "keyTakeaways": [
+      "Evaluation is part of AI usage.",
+      "Confident answers can be wrong.",
+      "Follow-ups improve quality."
+    ]
+  },
+  {
+    "id": "chapter-8",
+    "title": "Building AI workflows with multiple tools",
+    "level": "advanced",
+    "estimatedMinutes": 40,
+    "objectives": [
+      "Design multi-tool AI workflows",
+      "Choose tools by strength",
+      "Combine research, writing, visuals and automation",
+      "Avoid unnecessary complexity"
+    ],
+    "intro": "Advanced users do not think in isolated prompts. They think in workflows: a sequence of steps where each AI tool is used for what it does best.",
+    "sections": [
+      {
+        "title": "1. Why workflows matter",
+        "content": "One tool is rarely best at everything. A workflow lets you combine research tools, writing tools, design tools, coding tools and automation tools."
+      },
+      {
+        "title": "2. Research workflow",
+        "content": "Example: Perplexity for research, ChatGPT or Claude for synthesis, Gamma for slides, Canva for visuals."
+      },
+      {
+        "title": "3. Coding workflow",
+        "content": "Example: ChatGPT to understand the problem, Copilot or Cursor to write code, AI to generate tests, manual review to validate."
+      },
+      {
+        "title": "4. Marketing workflow",
+        "content": "Example: ChatGPT for campaign ideas, Jasper or Copy.ai for copywriting, Midjourney or Canva for visuals, Zapier for automation."
+      },
+      {
+        "title": "5. Automation workflow",
+        "content": "Example: summarize meeting notes, extract action items, generate follow-up email, send it through an automation platform."
+      },
+      {
+        "title": "6. Keep it simple",
+        "content": "Too many tools can make the workflow slow and confusing. A good workflow is simple, repeatable and easy to explain."
+      }
+    ],
+    "promptTemplates": [
+      {
+        "name": "Build workflow",
+        "template": "I need to achieve [goal]. Suggest a workflow using AI tools. For each step, give objective, best tool type and example prompt."
+      },
+      {
+        "name": "Improve workflow",
+        "template": "Review this workflow. Identify unnecessary steps, missing verification and possible automation opportunities."
+      }
+    ],
+    "examples": [
+      {
+        "bad": "Use AI for my presentation.",
+        "good": "Create a workflow to build a presentation: research, outline, slide writing, visual generation and final review. Recommend an AI tool for each step.",
+        "why": "The good prompt asks for a structured process."
+      }
+    ],
+    "commonMistakes": [
+      "Using too many tools",
+      "Skipping review",
+      "Choosing tools randomly",
+      "Not matching the tool to the task"
+    ],
+    "exercises": [
+      "Design a 4-step workflow for a school presentation.",
+      "Design a coding workflow for debugging a project.",
+      "Design a marketing workflow for launching a product."
+    ],
+    "keyTakeaways": [
+      "Advanced AI usage is workflow-based.",
+      "Each tool should have a clear role.",
+      "Review and verification remain essential."
+    ]
+  }
+]

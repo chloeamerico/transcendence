@@ -1,0 +1,274 @@
+{
+  "chloe_part": {},
+  "sideBar": {
+    "comp": "Comparatore IA",
+    "courses": "Corsi",
+    "games": "Giochi",
+    "advisor": "Consulente IA"
+  },
+  "header": {
+    "connexion": "Accesso",
+    "compte_connecte": "Account connesso",
+    "profil": "Il mio profilo",
+    "settings": "Impostazioni",
+    "deconnexion": "Disconnetti"
+  },
+  "footer": {
+    "terms_of_service": "Termini di servizio",
+    "privacy_policy": "Politica sulla privacy"
+  },
+  "home": {
+    "bloc1": {
+      "conseiller": "CONSULENTE IA",
+      "gros-titre1": "Trovare la giusta IA per",
+      "gros-titre2": " il tuo progetto",
+      "gros-titre3": " è finalmente possibile.",
+      "description": "Confronta i migliori modelli IA, ottieni raccomandazioni personalizzate e migliora le tue competenze.",
+      "button-compare": "+ Confronta IA",
+      "button-play": "+ Gioca"
+    },
+    "bloc2": {
+      "title-tools": "IA popolari",
+      "view-all": "Vedi altro"
+    },
+    "carrousel": {
+      "conversationnel": "Conversazionale",
+      "analyse": "Analisi",
+      "multimodal": "Multimodale",
+      "generation_dimage": "Generazione di immagini"
+    }
+  },
+  "connexion": {
+    "signup_page": {
+      "creer_compte": "Crea un account",
+      "signup": "Registrati",
+      "firstname": "Nome",
+      "lastname": "Cognome",
+      "username": "Nome utente",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Registrati",
+      "or": "oppure",
+      "google": "Continua con Google",
+      "github": "Continua con Github",
+      "ft": "Continua con 42",
+      "deja-inscrit": "Hai già un account?",
+      "login": "Accedi",
+      "email_format": "Formato email non valido"
+    },
+    "login_page": {
+      "welcome_back": "Bentornato!",
+      "login": "Accesso",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Accedi",
+      "or": "oppure",
+      "google": "Continua con Google",
+      "github": "Continua con Github",
+      "ft": "Continua con 42",
+      "pas_de_compte": "Non hai un account?",
+      "signup": "Registrati"
+    },
+    "error_messages": {
+      "not_email": "Inserisci un indirizzo email valido",
+      "user_non_existent": "Utente inesistente",
+      "wrong_password": "Password errata",
+      "missing_data": "Dati mancanti",
+      "technical_error": "Si è verificato un errore tecnico.",
+      "email_exists": "L'email esiste già.",
+      "server_error": "Si è verificato un errore del server."
+    }
+  },
+  "profil": {
+    "loading": "Caricamento profilo...",
+    "hello": "Ciao",
+    "modif": "Modifica il mio profilo",
+    "reprendre_cours": "RIPRENDI L'APPRENDIMENTO",
+    "detail_dernier_cours": "Ti sei fermato a",
+    "bientot_fini": "Mancano solo poche lezioni per completare il programma!",
+    "finished": "Corsi completati",
+    "minutes": "min rimanenti",
+    "reprendre_cours2": "Riprendi il corso",
+    "Progression": "PROGRESSIONE",
+    "ur_points": "I tuoi punti",
+    "top": "Sei nella top",
+    "apprenants": "degli studenti!",
+    "niveau": "Livello",
+    "xp_restant": "XP prima del livello successivo"
+  },
+  "settings": {
+    "loading": "Caricamento...",
+    "compte": "GESTIONE ACCOUNT",
+    "parametres": "Impostazioni account",
+    "description": "Trova qui tutte le impostazioni essenziali del tuo account: informazioni personali e gestione della chiave API.",
+    "info": "Informazioni personali",
+    "api": "Chiave API",
+    "delete_account": "Elimina account",
+    "profil": {
+      "profil": "Profilo",
+      "description_info": "Aggiorna le informazioni del tuo profilo.",
+      "mdp_diff": "Le password non coincidono.",
+      "new_password": "Nuova password",
+      "confirm_password": "Conferma password"
+    },
+    "api_part": {
+      "api_key": "Gestisci la tua chiave API",
+      "generate_api_key": "Genera una chiave API",
+      "regenerate_api_key": "Rigenera una chiave API",
+      "no_api_key": "Non hai ancora una chiave API. Clicca sul pulsante sopra per generarne una.",
+      "doc": "documentazione"
+    },
+    "popUp": {
+      "message": "È stata inviata un'email. Conferma su",
+      "warning": "Questa azione è irreversibile."
+    }
+  },
+  "laurent_part": {},
+  "listing": {
+    "header": {
+      "title": "Comparatore IA",
+      "sub_title": "Aggiungi IA per confrontare i loro punti di forza"
+    },
+    "bottons": {
+      "categories": "Tutte le categorie",
+      "go_to": "Vai al confronto",
+      "tri_0": "Ordina per: Migliori valutazioni",
+      "tri_1": "Ordine alfabetico",
+      "Prix": "Prezzo",
+      "Gratuit": "Gratuito",
+      "Payant": "A pagamento"
+    },
+    "search": "Cerca un'IA",
+    "detail": {
+      "Details": "Dettagli",
+      "Forces": "Punti di forza",
+      "Faiblesses": "Debolezze",
+      "Utilisation": "Utilizzo",
+      "Modalites": "Funzionalità",
+      "go_to_site": "Vai al sito"
+    }
+  },
+  "comparaisonView": {
+    "header": {
+      "title": "Comparatore IA",
+      "sub_title": "Confronta le IA selezionate fianco a fianco"
+    },
+    "bottons": {
+      "goBack": "Torna alla lista",
+      "free_all": "Libera tutto"
+    },
+    "type_note": {
+      "note_globale": "Valutazione generale",
+      "qualite_reponses": "Qualità delle risposte",
+      "rapidite": "Velocità",
+      "facilite_utilisation": "Facilità d'uso",
+      "qualite_prix": "Rapporto qualità/prezzo",
+      "adaptabilite": "Adattabilità",
+      "prix": "Prezzo"
+    }
+  },
+  "games": {
+    "over_title": "Gioca & Impara",
+    "title": "Giochi IA",
+    "tic_tac": {
+      "dire": "Tu giochi X. L'IA gioca O.",
+      "lvl": {
+        "easy": "IA Facile",
+        "mid": "IA Media",
+        "hard": "IA Difficile"
+      },
+      "start": {
+        "you": "Inizi tu",
+        "ai": "Inizia l'IA",
+        "ran": "Casuale"
+      },
+      "end": {
+        "win": "Vincitore",
+        "draw": "Pareggio"
+      },
+      "restart_btn": "Ricomincia"
+    },
+    "quiz": {
+      "question": "Domanda",
+      "levels": {
+        "all": "Tutti",
+        "Easy": "Facile",
+        "Medium": "Medio",
+        "Hard": "Difficile"
+      },
+      "chapters": "Tutti i capitoli",
+      "answer": {
+        "Correct": "Corretto",
+        "Wrong": "Sbagliato"
+      },
+      "Answer": "Risposta",
+      "Next_question": "Domanda successiva"
+    },
+    "prompts": {
+      "title": "Giudice di prompt",
+      "good": "Buon prompt",
+      "bad": "Cattivo prompt",
+      "next": "Prompt successivo",
+      "good_a": "Buona risposta",
+      "bad_a": "Cattiva risposta"
+    }
+  },
+  "thoma_part": {},
+  "404": {
+    "error": "Errore 404",
+    "page": "Pagina non trovata",
+    "explication": "La pagina che stai cercando non esiste o è stata spostata.",
+    "home": "Torna alla home",
+    "outils": "Scopri gli strumenti"
+  },
+  "advisor": {
+    "titre": "Cosa c'è di nuovo oggi?",
+    "input_placeholder": "Invia un messaggio...",
+    "description": "Trova l'IA adatta al tuo progetto. Descrivi la tua idea, esigenza o obiettivo e il nostro assistente ti consiglierà gli strumenti di IA più pertinenti per ogni fase del tuo progetto.",
+    "api_key": {
+      "error": "Token esauriti"
+    }
+  },
+  "courses": {
+    "objectives": {
+      "key": "obiettivo",
+      "title": "Cosa imparerai"
+    },
+    "lesson": {
+      "key": "corso",
+      "title": "Contenuto del capitolo"
+    },
+    "prompts": {
+      "key": "prompt",
+      "title": "Template di prompt"
+    },
+    "example": {
+      "key": "esempio",
+      "title": "Buon prompt vs cattivo prompt",
+      "bad": "Cattivo prompt",
+      "good": "Buon prompt"
+    },
+    "exercises": {
+      "key": "esercizi",
+      "title": "Allenati"
+    },
+    "keyTakeaways": {
+      "key": "chiave",
+      "title": "Ricorda"
+    },
+    "commonMistakes": {
+      "key": "errori",
+      "title": "Da non fare"
+    },
+    "redirect": {
+      "chapter": "intro",
+      "objectif": "obiettivo",
+      "cours": "corso",
+      "prompt": "prompt",
+      "exemple": "esempio",
+      "tain": "allenati",
+      "remember": "ricorda",
+      "error": "da non fare"
+    }
+  }
+}

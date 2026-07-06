@@ -1,0 +1,170 @@
+.sidebar {
+    height: 100vh;
+    position: fixed;
+    width: 288px;
+  
+/* couleur degradee de haut en bas*/
+    background: linear-gradient(
+      180deg,
+      #eef3ff 0%,
+      #e7edff 100%
+    );
+
+/* bande de 1 pixel plus foncee a droite*/
+    border-right: 1px solid #d9e3ff;
+
+/* permet d ajuster flexible avec un espace de 28x18 le haut*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  
+    padding: 28px 18px;
+  }
+  
+/* met les element en collumn logo puis texte puis suivant */
+  .sidebar-top {
+    display: flex;
+    flex-direction: column;
+  }
+  
+/* met logo et texte sur mm ligne avec espace de 14pixels*/
+  .sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  
+    padding: 0 8px;
+    margin-bottom: 36px;
+  }
+  
+/* cree le carre autour logo projet couleur gradue hg vers bd*/
+/* align item vertical / justify content horizontal*/
+.sidebar-logo-icon {
+    width: 46px;
+    height: 46px;
+  
+    border-radius: 14px;
+  
+    background: linear-gradient(
+      135deg,
+      #6b7cff,
+      #3157f6
+    );
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    color: white;
+    font-size: 20px;
+    font-weight: 900;
+  }
+  
+  /* size et gras */
+  .sidebar-logo h1 {
+    font-size: 18px;
+    font-weight: 900;
+    color: #111111;
+  }
+  
+  .sidebar-logo p {
+    color: #7b8298;
+    font-size: 13px;
+    margin-top: 2px;
+  }
+  
+  /* espace entree boutons*/
+  .sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+/* taille espace animation... grace a navlink*/
+  .sidebar-link {
+    height: 52px;
+  
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  
+    padding: 0 16px;
+  
+    border-radius: 16px;
+  
+    color: #5d6680;
+    font-weight: 700;
+  
+    transition: all 0.2s ease;
+  }
+
+/* souris dessus sans cliquer reconnu par le navigateur */
+  .sidebar-link:hover {
+    background: rgba(49, 87, 246, 0.08);
+    color: #3157f6;
+  }
+
+/* Bouton selectionne actuel*/
+  .sidebar-link.active {
+    background: linear-gradient(
+      135deg,
+      #6b7cff,
+      #3157f6
+    );
+  
+    color: white;
+  
+    box-shadow: 0 14px 28px rgba(49, 87, 246, 0.2);
+  }
+  
+  .sidebar-bottom {
+    padding-top: 18px;
+  }
+
+@media (max-width: 767px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    width: 100%;
+    height: auto;
+    padding: 12px;
+    border-right: 0;
+    border-bottom: 1px solid #d9e3ff;
+  }
+
+  .sidebar-logo {
+    margin-bottom: 12px;
+    padding: 0;
+  }
+
+  .sidebar-logo-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+  }
+
+  .sidebar-logo h1 {
+    font-size: 16px;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .sidebar-link {
+    flex: 0 0 auto;
+    height: 42px;
+    padding: 0 12px;
+    border-radius: 12px;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+}

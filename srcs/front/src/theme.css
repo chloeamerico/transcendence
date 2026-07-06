@@ -1,0 +1,9 @@
+@theme {
+    --color-dark-blue: #3157f6;
+    --color-light-blue: #dde6fe;
+    --color-shadow: #efefef;
+    --color-dark-grey: #303030;
+
+    --font-arimo: "Arimo", sans-serif;
+    --font-prompt: "Prompt", sans-serif;
+}

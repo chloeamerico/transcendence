@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "q1",
+    "chapterId": "chapter-1",
+    "level": "easy",
+    "question": "What is AI mainly good at?",
+    "answers": [
+      "Pattern recognition and generation",
+      "Physical construction work",
+      "Cooking meals",
+      "Driving all vehicles autonomously"
+    ],
+    "correctAnswer": "Pattern recognition and generation",
+    "explanation": "AI is mainly useful for generation, recognition, analysis and assistance tasks."
+  },
+  {
+    "id": "q2",
+    "chapterId": "chapter-1",
+    "level": "easy",
+    "question": "Should AI outputs always be verified?",
+    "answers": [
+      "Yes, especially for important topics",
+      "No, AI is always correct",
+      "Only for images",
+      "Only for code"
+    ],
+    "correctAnswer": "Yes, especially for important topics",
+    "explanation": "AI can hallucinate or make mistakes, so verification is important."
+  },
+  {
+    "id": "q3",
+    "chapterId": "chapter-1",
+    "level": "medium",
+    "question": "Which task is a good use case for AI?",
+    "answers": [
+      "Summarizing a long report",
+      "Repairing a physical engine",
+      "Cooking food automatically without hardware",
+      "Driving a car manually"
+    ],
+    "correctAnswer": "Summarizing a long report",
+    "explanation": "AI is very effective for summarization and text analysis."
+  },
+  {
+    "id": "q4",
+    "chapterId": "chapter-2",
+    "level": "easy",
+    "question": "What makes a prompt better?",
+    "answers": [
+      "Adding context and constraints",
+      "Being as vague as possible",
+      "Using only one word",
+      "Removing all formatting"
+    ],
+    "correctAnswer": "Adding context and constraints",
+    "explanation": "Good prompts include objective, context, format and constraints."
+  },
+  {
+    "id": "q5",
+    "chapterId": "chapter-2",
+    "level": "medium",
+    "question": "Which prompt is stronger?",
+    "answers": [
+      "Write something",
+      "Help me",
+      "Write a professional 100-word email asking for a meeting",
+      "Explain"
+    ],
+    "correctAnswer": "Write a professional 100-word email asking for a meeting",
+    "explanation": "Specific prompts produce more useful outputs."
+  },
+  {
+    "id": "q6",
+    "chapterId": "chapter-2",
+    "level": "hard",
+    "question": "Which combination creates the best prompt structure?",
+    "answers": [
+      "Role + task + context + format + constraints",
+      "Only the topic",
+      "Question + emoji",
+      "Random keywords"
+    ],
+    "correctAnswer": "Role + task + context + format + constraints",
+    "explanation": "A structured prompt framework improves consistency and output quality."
+  },
+  {
+    "id": "q7",
+    "chapterId": "chapter-3",
+    "level": "easy",
+    "question": "Why specify a tone in a writing prompt?",
+    "answers": [
+      "To adapt the style to the audience",
+      "To confuse the AI",
+      "To make answers longer",
+      "It has no impact"
+    ],
+    "correctAnswer": "To adapt the style to the audience",
+    "explanation": "Tone strongly influences how the final text sounds."
+  },
+  {
+    "id": "q8",
+    "chapterId": "chapter-3",
+    "level": "medium",
+    "question": "What is a good way to improve an existing text?",
+    "answers": [
+      "Ask AI to rewrite it with constraints",
+      "Delete half the text randomly",
+      "Use no context",
+      "Avoid specifying goals"
+    ],
+    "correctAnswer": "Ask AI to rewrite it with constraints",
+    "explanation": "Providing constraints and objectives helps improve writing quality."
+  },
+  {
+    "id": "q9",
+    "chapterId": "chapter-3",
+    "level": "hard",
+    "question": "Why do AI-generated texts often feel generic?",
+    "answers": [
+      "Lack of context and specificity",
+      "Too many details",
+      "Too much formatting",
+      "Because AI cannot write"
+    ],
+    "correctAnswer": "Lack of context and specificity",
+    "explanation": "Generic prompts usually produce generic answers."
+  },
+  {
+    "id": "q10",
+    "chapterId": "chapter-4",
+    "level": "easy",
+    "question": "What should you include in a coding prompt?",
+    "answers": [
+      "Inputs, outputs and constraints",
+      "Only the language",
+      "Only the error message",
+      "Nothing specific"
+    ],
+    "correctAnswer": "Inputs, outputs and constraints",
+    "explanation": "Good coding prompts clearly define expected behavior."
+  },
+  {
+    "id": "q11",
+    "chapterId": "chapter-4",
+    "level": "medium",
+    "question": "Why is testing generated code important?",
+    "answers": [
+      "AI-generated code can contain bugs",
+      "AI code is always perfect",
+      "Testing is optional",
+      "Generated code cannot run"
+    ],
+    "correctAnswer": "AI-generated code can contain bugs",
+    "explanation": "AI-generated code must always be verified and tested."
+  },
+  {
+    "id": "q12",
+    "chapterId": "chapter-4",
+    "level": "hard",
+    "question": "What is the best debugging prompt?",
+    "answers": [
+      "It doesn't work",
+      "Fix my code",
+      "Here is the error, expected behavior and relevant code",
+      "Can you help?"
+    ],
+    "correctAnswer": "Here is the error, expected behavior and relevant code",
+    "explanation": "Debugging prompts require context and precision."
+  },
+  {
+    "id": "q13",
+    "chapterId": "chapter-5",
+    "level": "easy",
+    "question": "What is a hallucination?",
+    "answers": [
+      "AI inventing false information",
+      "An image generation mode",
+      "A coding language",
+      "A type of database"
+    ],
+    "correctAnswer": "AI inventing false information",
+    "explanation": "Hallucinations are incorrect outputs presented confidently."
+  },
+  {
+    "id": "q14",
+    "chapterId": "chapter-5",
+    "level": "medium",
+    "question": "What is a good research workflow?",
+    "answers": [
+      "Ask AI → verify key claims → refine",
+      "Copy everything directly",
+      "Never verify anything",
+      "Use only one source"
+    ],
+    "correctAnswer": "Ask AI → verify key claims → refine",
+    "explanation": "Verification is critical in research workflows."
+  },
+  {
+    "id": "q15",
+    "chapterId": "chapter-5",
+    "level": "hard",
+    "question": "Why should AI answers separate facts from opinions?",
+    "answers": [
+      "To improve clarity and reliability",
+      "To increase confusion",
+      "Because opinions are always facts",
+      "It has no value"
+    ],
+    "correctAnswer": "To improve clarity and reliability",
+    "explanation": "Separating facts from interpretation helps critical thinking."
+  },
+  {
+    "id": "q16",
+    "chapterId": "chapter-6",
+    "level": "easy",
+    "question": "What improves a visual AI prompt?",
+    "answers": [
+      "Style, subject and constraints",
+      "Only one adjective",
+      "No context",
+      "Random keywords"
+    ],
+    "correctAnswer": "Style, subject and constraints",
+    "explanation": "Visual prompts need detailed descriptions."
+  },
+  {
+    "id": "q17",
+    "chapterId": "chapter-6",
+    "level": "medium",
+    "question": "Which chart is usually best for comparing categories?",
+    "answers": [
+      "Bar chart",
+      "Random chart",
+      "3D exploding pie chart",
+      "Scatter without labels"
+    ],
+    "correctAnswer": "Bar chart",
+    "explanation": "Bar charts are usually the clearest for comparisons."
+  },
+  {
+    "id": "q18",
+    "chapterId": "chapter-6",
+    "level": "hard",
+    "question": "Why should visual AI outputs be reviewed carefully?",
+    "answers": [
+      "They can contain inaccuracies or inconsistencies",
+      "AI visuals are always perfect",
+      "Images cannot contain mistakes",
+      "Reviewing wastes time"
+    ],
+    "correctAnswer": "They can contain inaccuracies or inconsistencies",
+    "explanation": "Visual outputs can include incorrect text, proportions or branding."
+  },
+  {
+    "id": "q19",
+    "chapterId": "chapter-7",
+    "level": "easy",
+    "question": "What is a common red flag in AI answers?",
+    "answers": [
+      "Overconfidence without evidence",
+      "Clear explanations",
+      "Examples",
+      "Structured logic"
+    ],
+    "correctAnswer": "Overconfidence without evidence",
+    "explanation": "Confident but unsupported answers should be checked carefully."
+  },
+  {
+    "id": "q20",
+    "chapterId": "chapter-7",
+    "level": "medium",
+    "question": "What improves a weak AI answer?",
+    "answers": [
+      "Follow-up prompts",
+      "Blind trust",
+      "Ignoring mistakes",
+      "Removing context"
+    ],
+    "correctAnswer": "Follow-up prompts",
+    "explanation": "Iterative prompting improves answer quality."
+  },
+  {
+    "id": "q21",
+    "chapterId": "chapter-8",
+    "level": "easy",
+    "question": "Why combine multiple AI tools?",
+    "answers": [
+      "Different tools have different strengths",
+      "Because one tool cannot generate text",
+      "To make workflows slower",
+      "There is no reason"
+    ],
+    "correctAnswer": "Different tools have different strengths",
+    "explanation": "Combining specialized tools improves overall workflow quality."
+  },
+  {
+    "id": "q22",
+    "chapterId": "chapter-8",
+    "level": "medium",
+    "question": "Which workflow makes sense for creating a presentation?",
+    "answers": [
+      "Research → Writing → Visual generation",
+      "Visuals → Ignore research → Random slides",
+      "Only use one tool without planning",
+      "Start with animations only"
+    ],
+    "correctAnswer": "Research → Writing → Visual generation",
+    "explanation": "A structured workflow improves efficiency and quality."
+  },
+  {
+    "id": "q23",
+    "chapterId": "chapter-8",
+    "level": "hard",
+    "question": "Why should workflows remain simple?",
+    "answers": [
+      "Too many tools can reduce efficiency",
+      "Complexity always improves quality",
+      "More tools always means better output",
+      "Simple workflows are impossible"
+    ],
+    "correctAnswer": "Too many tools can reduce efficiency",
+    "explanation": "Good workflows should be repeatable and understandable."
+  },
+  {
+    "id": "q24",
+    "chapterId": "chapter-4",
+    "level": "medium",
+    "question": "What is an important risk when using AI-generated code?",
+    "answers": [
+      "Security vulnerabilities",
+      "Too much originality",
+      "Code always being too short",
+      "Perfect execution"
+    ],
+    "correctAnswer": "Security vulnerabilities",
+    "explanation": "Generated code may contain unsafe patterns or bad practices."
+  },
+  {
+    "id": "q25",
+    "chapterId": "chapter-4",
+    "level": "hard",
+    "question": "What is a strong way to ask AI for code explanation?",
+    "answers": [
+      "Explain this function line by line and identify edge cases",
+      "What is code?",
+      "Fix everything",
+      "Make this better"
+    ],
+    "correctAnswer": "Explain this function line by line and identify edge cases",
+    "explanation": "Precise educational prompts improve understanding."
+  },
+  {
+    "id": "q26",
+    "chapterId": "chapter-5",
+    "level": "medium",
+    "question": "Why is source verification important?",
+    "answers": [
+      "AI can invent facts",
+      "Sources reduce AI speed",
+      "Verification is unnecessary",
+      "Only students verify sources"
+    ],
+    "correctAnswer": "AI can invent facts",
+    "explanation": "AI hallucinations can produce incorrect information."
+  },
+  {
+    "id": "q27",
+    "chapterId": "chapter-5",
+    "level": "hard",
+    "question": "Which type of source is usually the most reliable?",
+    "answers": [
+      "Official documentation",
+      "Random social media comment",
+      "Unknown forum without evidence",
+      "Anonymous screenshot"
+    ],
+    "correctAnswer": "Official documentation",
+    "explanation": "Official sources are generally more trustworthy."
+  },
+  {
+    "id": "q28",
+    "chapterId": "chapter-2",
+    "level": "easy",
+    "question": "Why are constraints useful in prompts?",
+    "answers": [
+      "They guide the output",
+      "They confuse the AI",
+      "They remove structure",
+      "They reduce quality"
+    ],
+    "correctAnswer": "They guide the output",
+    "explanation": "Constraints improve relevance and precision."
+  },
+  {
+    "id": "q29",
+    "chapterId": "chapter-2",
+    "level": "hard",
+    "question": "Which prompt is the most complete?",
+    "answers": [
+      "You are a marketing expert. Create a 5-slide presentation outline for startup investors. Tone: professional. Include one KPI per slide.",
+      "Make slides",
+      "Help me present",
+      "Do marketing"
+    ],
+    "correctAnswer": "You are a marketing expert. Create a 5-slide presentation outline for startup investors. Tone: professional. Include one KPI per slide.",
+    "explanation": "Detailed prompts improve relevance and structure."
+  },
+  {
+    "id": "q30",
+    "chapterId": "chapter-3",
+    "level": "medium",
+    "question": "Why specify the audience in a prompt?",
+    "answers": [
+      "To adapt complexity and tone",
+      "It has no effect",
+      "Only for visual prompts",
+      "To reduce quality"
+    ],
+    "correctAnswer": "To adapt complexity and tone",
+    "explanation": "Audience strongly influences communication style."
+  },
+  {
+    "id": "q31",
+    "chapterId": "chapter-6",
+    "level": "medium",
+    "question": "What improves a presentation generated with AI?",
+    "answers": [
+      "Clear audience and objective",
+      "Random slide order",
+      "No structure",
+      "Only animations"
+    ],
+    "correctAnswer": "Clear audience and objective",
+    "explanation": "AI presentations improve when goals are defined clearly."
+  },
+  {
+    "id": "q32",
+    "chapterId": "chapter-7",
+    "level": "hard",
+    "question": "Which behavior shows strong critical thinking?",
+    "answers": [
+      "Checking assumptions and verifying claims",
+      "Copy-pasting immediately",
+      "Ignoring uncertainty",
+      "Trusting confident answers automatically"
+    ],
+    "correctAnswer": "Checking assumptions and verifying claims",
+    "explanation": "Critical thinking is essential when using AI."
+  },
+  {
+    "id": "q33",
+    "chapterId": "chapter-8",
+    "level": "medium",
+    "question": "What is the role of AI in automation workflows?",
+    "answers": [
+      "Reducing repetitive manual work",
+      "Replacing all human decisions",
+      "Making systems slower",
+      "Removing all verification"
+    ],
+    "correctAnswer": "Reducing repetitive manual work",
+    "explanation": "AI is very useful for repetitive and structured tasks."
+  },
+  {
+    "id": "q34",
+    "chapterId": "chapter-8",
+    "level": "hard",
+    "question": "Which workflow is strongest for coding?",
+    "answers": [
+      "Problem analysis → coding → testing → documentation",
+      "Coding without understanding",
+      "Skipping tests",
+      "Only generating code automatically"
+    ],
+    "correctAnswer": "Problem analysis → coding → testing → documentation",
+    "explanation": "Strong engineering workflows include verification and documentation."
+  },
+  {
+    "id": "q35",
+    "chapterId": "chapter-5",
+    "level": "easy",
+    "question": "Can AI outputs contain outdated information?",
+    "answers": [
+      "Yes",
+      "No"
+    ],
+    "correctAnswer": "Yes",
+    "explanation": "Some models may not have real-time information."
+  },
+  {
+    "id": "q36",
+    "chapterId": "chapter-6",
+    "level": "hard",
+    "question": "Why should charts generated with AI still be reviewed?",
+    "answers": [
+      "The wrong chart type may mislead users",
+      "Charts are always perfect",
+      "Data visualization never matters",
+      "Reviewing wastes time"
+    ],
+    "correctAnswer": "The wrong chart type may mislead users",
+    "explanation": "Good visualization improves understanding and prevents confusion."
+  },
+  {
+    "id": "q37",
+    "chapterId": "chapter-3",
+    "level": "medium",
+    "question": "What is a strong summarization prompt?",
+    "answers": [
+      "Summarize this article into 5 bullet points and 3 key takeaways",
+      "Summarize",
+      "Make shorter",
+      "Explain quickly"
+    ],
+    "correctAnswer": "Summarize this article into 5 bullet points and 3 key takeaways",
+    "explanation": "Specific formats improve summarization quality."
+  },
+  {
+    "id": "q38",
+    "chapterId": "chapter-7",
+    "level": "medium",
+    "question": "What should you do if an AI answer seems too confident?",
+    "answers": [
+      "Verify the claims",
+      "Trust it automatically",
+      "Ignore the topic",
+      "Delete everything"
+    ],
+    "correctAnswer": "Verify the claims",
+    "explanation": "Confidence is not proof of accuracy."
+  },
+  {
+    "id": "q39",
+    "chapterId": "chapter-4",
+    "level": "hard",
+    "question": "Why explain constraints in coding prompts?",
+    "answers": [
+      "To make generated code compatible with project requirements",
+      "To confuse the AI",
+      "Constraints are unnecessary",
+      "To reduce readability"
+    ],
+    "correctAnswer": "To make generated code compatible with project requirements",
+    "explanation": "Constraints are critical in software engineering."
+  },
+  {
+    "id": "q40",
+    "chapterId": "chapter-8",
+    "level": "hard",
+    "question": "What is the mindset of an advanced AI user?",
+    "answers": [
+      "Thinking in systems and workflows",
+      "Using random prompts only",
+      "Depending on one single tool",
+      "Avoiding verification"
+    ],
+    "correctAnswer": "Thinking in systems and workflows",
+    "explanation": "Advanced users optimize workflows rather than isolated prompts."
+  },
+  {
+    "id": "q41",
+    "chapterId": "chapter-1",
+    "level": "easy",
+    "question": "What is the safest way to use AI for important information?",
+    "answers": [
+      "Verify the output",
+      "Trust it blindly",
+      "Ignore sources",
+      "Copy everything"
+    ],
+    "correctAnswer": "Verify the output",
+    "explanation": "Important AI outputs should always be checked."
+  },
+  {
+    "id": "q42",
+    "chapterId": "chapter-1",
+    "level": "medium",
+    "question": "Why can AI give wrong answers?",
+    "answers": [
+      "It predicts likely outputs",
+      "It always knows facts",
+      "It never makes assumptions",
+      "It only uses verified sources"
+    ],
+    "correctAnswer": "It predicts likely outputs",
+    "explanation": "AI generates likely responses, which can sometimes be incorrect."
+  },
+  {
+    "id": "q43",
+    "chapterId": "chapter-1",
+    "level": "hard",
+    "question": "What is the best mindset when using AI?",
+    "answers": [
+      "Assistant plus verification",
+      "Blind trust",
+      "No review",
+      "Copy-paste only"
+    ],
+    "correctAnswer": "Assistant plus verification",
+    "explanation": "AI should be treated as an assistant, not an authority."
+  },
+  {
+    "id": "q44",
+    "chapterId": "chapter-2",
+    "level": "easy",
+    "question": "What does ROLE mean in prompt engineering?",
+    "answers": [
+      "The persona given to AI",
+      "The price of the tool",
+      "The output length",
+      "The language model version"
+    ],
+    "correctAnswer": "The persona given to AI",
+    "explanation": "A role tells the AI how it should behave, for example teacher, recruiter, developer or consultant."
+  },
+  {
+    "id": "q45",
+    "chapterId": "chapter-2",
+    "level": "medium",
+    "question": "Which prompt gives the clearest task?",
+    "answers": [
+      "Explain this code line by line",
+      "Help",
+      "Do it",
+      "Improve"
+    ],
+    "correctAnswer": "Explain this code line by line",
+    "explanation": "A clear task improves the usefulness of the answer."
+  },
+  {
+    "id": "q46",
+    "chapterId": "chapter-2",
+    "level": "hard",
+    "question": "Why is adding constraints useful?",
+    "answers": [
+      "It reduces ambiguity",
+      "It makes prompts worse",
+      "It removes context",
+      "It prevents structure"
+    ],
+    "correctAnswer": "It reduces ambiguity",
+    "explanation": "Constraints help the AI produce more precise and usable outputs."
+  },
+  {
+    "id": "q47",
+    "chapterId": "chapter-3",
+    "level": "easy",
+    "question": "What should you specify when asking AI to write an email?",
+    "answers": [
+      "Tone and audience",
+      "Only the word email",
+      "Nothing",
+      "Random keywords"
+    ],
+    "correctAnswer": "Tone and audience",
+    "explanation": "Tone and audience help the AI adapt the message."
+  },
+  {
+    "id": "q48",
+    "chapterId": "chapter-3",
+    "level": "medium",
+    "question": "Which prompt is best for improving text?",
+    "answers": [
+      "Rewrite this text to be clearer and more professional",
+      "Change it",
+      "Make better",
+      "Do text"
+    ],
+    "correctAnswer": "Rewrite this text to be clearer and more professional",
+    "explanation": "Specific rewrite instructions lead to better outputs."
+  },
+  {
+    "id": "q49",
+    "chapterId": "chapter-3",
+    "level": "hard",
+    "question": "What makes AI writing less generic?",
+    "answers": [
+      "Context, audience and examples",
+      "No context",
+      "Short vague prompt",
+      "Only one word"
+    ],
+    "correctAnswer": "Context, audience and examples",
+    "explanation": "Specific context and examples help personalize the answer."
+  },
+  {
+    "id": "q50",
+    "chapterId": "chapter-4",
+    "level": "easy",
+    "question": "Should generated code be tested?",
+    "answers": [
+      "Yes",
+      "No"
+    ],
+    "correctAnswer": "Yes",
+    "explanation": "AI-generated code can contain bugs, security issues or logic errors."
+  },
+  {
+    "id": "q51",
+    "chapterId": "chapter-4",
+    "level": "medium",
+    "question": "What should a debugging prompt include?",
+    "answers": [
+      "Error, code and expected behavior",
+      "Only 'fix it'",
+      "Only the language",
+      "Nothing"
+    ],
+    "correctAnswer": "Error, code and expected behavior",
+    "explanation": "Debugging requires precise context."
+  },
+  {
+    "id": "q52",
+    "chapterId": "chapter-4",
+    "level": "hard",
+    "question": "Why ask AI to identify edge cases?",
+    "answers": [
+      "To improve reliability",
+      "To make code shorter",
+      "To avoid testing",
+      "To remove logic"
+    ],
+    "correctAnswer": "To improve reliability",
+    "explanation": "Edge cases reveal situations where code may fail."
+  },
+  {
+    "id": "q53",
+    "chapterId": "chapter-5",
+    "level": "easy",
+    "question": "What should you ask AI to provide in research tasks?",
+    "answers": [
+      "Sources or verification guidance",
+      "Only opinions",
+      "No dates",
+      "Random answers"
+    ],
+    "correctAnswer": "Sources or verification guidance",
+    "explanation": "Research tasks require verification and source awareness."
+  },
+  {
+    "id": "q54",
+    "chapterId": "chapter-5",
+    "level": "medium",
+    "question": "What is a good way to handle AI claims?",
+    "answers": [
+      "Identify and verify key claims",
+      "Accept all claims",
+      "Ignore uncertainty",
+      "Remove context"
+    ],
+    "correctAnswer": "Identify and verify key claims",
+    "explanation": "Important claims should be checked."
+  },
+  {
+    "id": "q55",
+    "chapterId": "chapter-5",
+    "level": "hard",
+    "question": "Why separate facts, assumptions and opinions?",
+    "answers": [
+      "To improve reliability",
+      "To make the answer longer",
+      "To confuse users",
+      "To avoid clarity"
+    ],
+    "correctAnswer": "To improve reliability",
+    "explanation": "Separating these categories improves critical thinking."
+  },
+  {
+    "id": "q56",
+    "chapterId": "chapter-6",
+    "level": "easy",
+    "question": "What should an image prompt include?",
+    "answers": [
+      "Subject, style and composition",
+      "Only one word",
+      "No details",
+      "Only price"
+    ],
+    "correctAnswer": "Subject, style and composition",
+    "explanation": "Visual prompts need detailed creative direction."
+  },
+  {
+    "id": "q57",
+    "chapterId": "chapter-6",
+    "level": "medium",
+    "question": "Which chart is best for showing evolution over time?",
+    "answers": [
+      "Line chart",
+      "Random chart",
+      "Pie chart always",
+      "No chart"
+    ],
+    "correctAnswer": "Line chart",
+    "explanation": "Line charts are usually best for trends over time."
+  },
+  {
+    "id": "q58",
+    "chapterId": "chapter-6",
+    "level": "hard",
+    "question": "Why can a bad chart be dangerous?",
+    "answers": [
+      "It can mislead interpretation",
+      "It always improves clarity",
+      "It removes bias",
+      "It guarantees truth"
+    ],
+    "correctAnswer": "It can mislead interpretation",
+    "explanation": "Poor visualization choices can distort understanding."
+  },
+  {
+    "id": "q59",
+    "chapterId": "chapter-7",
+    "level": "easy",
+    "question": "What is a sign of a weak AI answer?",
+    "answers": [
+      "Vague claims",
+      "Clear examples",
+      "Honest uncertainty",
+      "Good structure"
+    ],
+    "correctAnswer": "Vague claims",
+    "explanation": "Vague claims are often less useful and harder to verify."
+  },
+  {
+    "id": "q60",
+    "chapterId": "chapter-7",
+    "level": "medium",
+    "question": "What follow-up can improve an answer?",
+    "answers": [
+      "Add examples and limitations",
+      "Be less precise",
+      "Ignore the question",
+      "Remove structure"
+    ],
+    "correctAnswer": "Add examples and limitations",
+    "explanation": "Follow-up prompts can improve depth and usefulness."
+  },
+  {
+    "id": "q61",
+    "chapterId": "chapter-7",
+    "level": "hard",
+    "question": "What should you do before using AI output professionally?",
+    "answers": [
+      "Review and validate it",
+      "Publish immediately",
+      "Ignore errors",
+      "Remove sources"
+    ],
+    "correctAnswer": "Review and validate it",
+    "explanation": "Professional use requires quality control."
+  },
+  {
+    "id": "q62",
+    "chapterId": "chapter-8",
+    "level": "easy",
+    "question": "What is an AI workflow?",
+    "answers": [
+      "A sequence of tool-assisted steps",
+      "A single random prompt",
+      "A login page",
+      "A database table"
+    ],
+    "correctAnswer": "A sequence of tool-assisted steps",
+    "explanation": "Workflows combine steps and tools to achieve a goal."
+  },
+  {
+    "id": "q63",
+    "chapterId": "chapter-8",
+    "level": "medium",
+    "question": "Which workflow is best for a blog post?",
+    "answers": [
+      "Research → Outline → Draft → Edit",
+      "Publish first → Research later",
+      "Ignore sources",
+      "Only generate images"
+    ],
+    "correctAnswer": "Research → Outline → Draft → Edit",
+    "explanation": "Structured workflows improve quality."
+  },
+  {
+    "id": "q64",
+    "chapterId": "chapter-8",
+    "level": "hard",
+    "question": "What is the biggest risk of using too many tools?",
+    "answers": [
+      "Workflow complexity",
+      "More clarity",
+      "Less confusion",
+      "Automatic accuracy"
+    ],
+    "correctAnswer": "Workflow complexity",
+    "explanation": "Too many tools can make the process harder to manage."
+  },
+  {
+    "id": "q65",
+    "chapterId": "chapter-2",
+    "level": "medium",
+    "question": "What is the best prompt for a beginner explanation?",
+    "answers": [
+      "Explain this like I am a beginner and give an example",
+      "Explain",
+      "Details",
+      "Say stuff"
+    ],
+    "correctAnswer": "Explain this like I am a beginner and give an example",
+    "explanation": "It defines audience level and requests an example."
+  },
+  {
+    "id": "q66",
+    "chapterId": "chapter-4",
+    "level": "hard",
+    "question": "Why should generated code respect project constraints?",
+    "answers": [
+      "To integrate correctly",
+      "To be random",
+      "To avoid compatibility",
+      "To remove logic"
+    ],
+    "correctAnswer": "To integrate correctly",
+    "explanation": "Constraints ensure the code fits the project."
+  },
+  {
+    "id": "q67",
+    "chapterId": "chapter-6",
+    "level": "medium",
+    "question": "What should a slide generation prompt include?",
+    "answers": [
+      "Audience, goal and number of slides",
+      "Only 'slides'",
+      "No audience",
+      "Only colors"
+    ],
+    "correctAnswer": "Audience, goal and number of slides",
+    "explanation": "Presentations need structure and audience awareness."
+  },
+  {
+    "id": "q68",
+    "chapterId": "chapter-5",
+    "level": "hard",
+    "question": "When is AI research most risky?",
+    "answers": [
+      "When facts are recent or high-stakes",
+      "When summarizing fiction",
+      "When brainstorming names",
+      "When changing tone"
+    ],
+    "correctAnswer": "When facts are recent or high-stakes",
+    "explanation": "Recent or high-stakes facts require strong verification."
+  },
+  {
+    "id": "q69",
+    "chapterId": "chapter-8",
+    "level": "medium",
+    "question": "Which tool combination makes sense?",
+    "answers": [
+      "Perplexity for research, ChatGPT for writing, Canva for visuals",
+      "Canva for code compilation",
+      "Midjourney for legal verification",
+      "DeepL for database hosting"
+    ],
+    "correctAnswer": "Perplexity for research, ChatGPT for writing, Canva for visuals",
+    "explanation": "Each tool is used according to its strength."
+  },
+  {
+    "id": "q70",
+    "chapterId": "chapter-3",
+    "level": "easy",
+    "question": "What does AI need to adapt writing style?",
+    "answers": [
+      "Tone instructions",
+      "Silence",
+      "No prompt",
+      "Only emojis"
+    ],
+    "correctAnswer": "Tone instructions",
+    "explanation": "Tone instructions guide the style of writing."
+  },
+  {
+    "id": "q71",
+    "chapterId": "chapter-1",
+    "level": "medium",
+    "question": "Why is AI useful for productivity?",
+    "answers": [
+      "It accelerates repetitive and structured tasks",
+      "It removes all human work",
+      "It guarantees truth",
+      "It replaces judgment"
+    ],
+    "correctAnswer": "It accelerates repetitive and structured tasks",
+    "explanation": "AI is useful for speeding up structured tasks, but human judgment remains important."
+  },
+  {
+    "id": "q72",
+    "chapterId": "chapter-2",
+    "level": "hard",
+    "question": "Which prompt best controls output quality?",
+    "answers": [
+      "You are a teacher. Explain AI hallucinations in 5 bullets with 2 examples and 1 warning.",
+      "Explain hallucination",
+      "AI thing",
+      "Tell me"
+    ],
+    "correctAnswer": "You are a teacher. Explain AI hallucinations in 5 bullets with 2 examples and 1 warning.",
+    "explanation": "It includes role, task, format and constraints."
+  },
+  {
+    "id": "q73",
+    "chapterId": "chapter-4",
+    "level": "medium",
+    "question": "What should you ask AI after it generates code?",
+    "answers": [
+      "Explain how it works and how to test it",
+      "Forget it",
+      "Make it longer",
+      "Remove comments"
+    ],
+    "correctAnswer": "Explain how it works and how to test it",
+    "explanation": "Understanding and testing generated code is essential."
+  },
+  {
+    "id": "q74",
+    "chapterId": "chapter-7",
+    "level": "hard",
+    "question": "What is the best way to evaluate an AI answer?",
+    "answers": [
+      "Check relevance, accuracy, structure and limitations",
+      "Only check length",
+      "Trust confidence",
+      "Ignore format"
+    ],
+    "correctAnswer": "Check relevance, accuracy, structure and limitations",
+    "explanation": "A complete evaluation looks at multiple quality criteria."
+  },
+  {
+    "id": "q75",
+    "chapterId": "chapter-6",
+    "level": "easy",
+    "question": "What is a visual style instruction?",
+    "answers": [
+      "Modern flat design",
+      "Run code",
+      "Translate text",
+      "Check facts"
+    ],
+    "correctAnswer": "Modern flat design",
+    "explanation": "Visual style instructions guide the appearance of generated images."
+  },
+  {
+    "id": "q76",
+    "chapterId": "chapter-8",
+    "level": "hard",
+    "question": "Why should workflows include a review step?",
+    "answers": [
+      "To catch errors and improve quality",
+      "To waste time",
+      "To remove examples",
+      "To avoid verification"
+    ],
+    "correctAnswer": "To catch errors and improve quality",
+    "explanation": "Review steps improve reliability and final quality."
+  },
+  {
+    "id": "q77",
+    "chapterId": "chapter-5",
+    "level": "medium",
+    "question": "What should you do if AI gives a statistic?",
+    "answers": [
+      "Verify the source and date",
+      "Assume it is current",
+      "Ignore context",
+      "Use it without checking"
+    ],
+    "correctAnswer": "Verify the source and date",
+    "explanation": "Statistics can be outdated or fabricated."
+  },
+  {
+    "id": "q78",
+    "chapterId": "chapter-3",
+    "level": "hard",
+    "question": "What makes a rewriting prompt strong?",
+    "answers": [
+      "It preserves meaning while defining tone and length",
+      "It says change text",
+      "It gives no goal",
+      "It removes audience"
+    ],
+    "correctAnswer": "It preserves meaning while defining tone and length",
+    "explanation": "A strong rewriting prompt protects meaning and controls style."
+  },
+  {
+    "id": "q79",
+    "chapterId": "chapter-4",
+    "level": "easy",
+    "question": "What is a code edge case?",
+    "answers": [
+      "A special situation that may break logic",
+      "A design color",
+      "A pricing plan",
+      "A slide title"
+    ],
+    "correctAnswer": "A special situation that may break logic",
+    "explanation": "Edge cases test whether code works in unusual situations."
+  },
+  {
+    "id": "q80",
+    "chapterId": "chapter-8",
+    "level": "medium",
+    "question": "What is the best final step in an AI workflow?",
+    "answers": [
+      "Review and improve the output",
+      "Publish without checking",
+      "Delete sources",
+      "Ignore errors"
+    ],
+    "correctAnswer": "Review and improve the output",
+    "explanation": "The final output should be reviewed before being used."
+  }
+]
